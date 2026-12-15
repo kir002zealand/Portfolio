@@ -1,0 +1,152 @@
+.projekt {
+    height: 3037px;
+}
+
+/* På Street Cut er den fælles navigation 645 px bred i Figma. */
+.projektnavigation {
+    left: 614px;
+    top: 3px;
+    transform-origin: top left;
+    transform: scale(calc(645 / 646));
+}
+
+.projektnavigation .lag:not(.kia) {
+    top: 0.04px;
+}
+
+/* Returbilletten er en anelse længere i denne instans. */
+.projektnavigation .til-forsiden {
+    width: 178.3534px;
+}
+
+.projektnavigation .til-forsiden img {
+    transform: translate(-13.0168px, -24.7035px) scale(0.1019651);
+}
+
+.projekt h1 {
+    text-align: left;
+}
+
+.projekt .tekst {
+    font-size: 19px;
+    line-height: 25px;
+}
+
+.projekt .hus-tekst {
+    font-size: 18px;
+    line-height: 23px;
+}
+
+.aabning-tekst,
+.guide-tekst {
+    font-weight: 700;
+}
+
+.aabning-tekst {
+    text-align: center;
+}
+
+/* Lagene følger rækkefølgen i Figma. */
+
+/* Baggrund og titel */
+
+.kork { width: 1383px; height: 978px; transform: translate(-37px, -42px); }
+
+.zigzag-top { width: 1809px; height: 1279px; transform: translate(0px, 2627px) rotate(-90deg); opacity: 0.4; }
+
+.zigzag-bund { width: 1792px; height: 1279px; transform: translate(0px, 4419px) rotate(-90deg); opacity: 0.4; }
+.zigzag-bund img { transform: translate(-0.0262px, 0px) scale(0.9045262, 0.9045262); }
+
+.tern-hjoerne { width: 803px; height: 353px; transform: translate(-14px, -14px); }
+.tern-hjoerne img { transform: translate(-59.3552px, -151.2857px) scale(0.4608552, 0.4606571); }
+
+.tern-bund { width: 1099px; height: 483px; transform: translate(1299px, 3073px) rotate(180deg); }
+.tern-bund img { transform: translate(-81.2345px, -207px) scale(0.6307346, 0.6303041); }
+
+.titel { width: 1080px; transform: translate(85px, 374px); }
+
+/* Telefoner */
+
+.guide-papir { width: 256.3128px; height: 66.9191px; transform: translate(846.0239px, 2456px) rotate(0.0204deg); }
+.guide-papir img { transform: translate(-18.9394px, -70.9835px) scale(0.1477271, 0.1477271); }
+
+.aabning-telefon { width: 297.9798px; height: 551.8144px; transform: translate(82px, 1263px); }
+.aabning-telefon img { transform: translate(-297.9798px, -55.7057px) scale(0.4690422, 0.4690422); }
+
+.aabning-papir { width: 207.0406px; height: 54.0549px; transform: translate(127px, 1801.8652px) rotate(-0.2394deg); }
+.aabning-papir img { transform: translate(-15.2986px, -57.338px) scale(0.1193288, 0.1193288); }
+
+.guide-telefon { width: 297.9798px; height: 551.8144px; transform: translate(613px, 2414px); }
+.guide-telefon img { transform: translate(-297.9798px, -55.7057px) scale(0.4690422, 0.4690422); }
+
+/* Hvad er det? */
+
+.intro-baggrund { width: 555px; height: 392px; transform: translate(29px, 918px); }
+
+.intro-papir { width: 729px; height: 526px; transform: translate(51px, 637px); }
+.intro-papir img { transform: translate(-430.2878px, -114.4061px) scale(0.7930098, 0.7932762); }
+
+.intro-titel { width: 665px; transform: translate(132.9321px, 671.1683px) rotate(2deg); }
+
+.intro-tekst { width: 590.7092px; transform: translate(130.897px, 733px) rotate(2deg); }
+
+.intro-naal { width: 71px; height: 85px; transform: translate(464px, 611px); }
+.intro-naal img { transform: translate(-23.2855px, 0px) scale(0.0599306, 0.0601132); }
+
+/* Et hus fuld af svar */
+
+.hus-baggrund { width: 555px; height: 266px; transform: translate(683px, 2179.1946px) rotate(-6.4342deg); }
+.hus-baggrund img { transform: translate(0px, -63.1925px) scale(0.2775, 0.2775); }
+
+.hus-papir { width: 729px; height: 575.2506px; transform: translate(491.0186px, 1782.957px) rotate(-1.5502deg); }
+.hus-papir img { transform: translate(-430.2878px, -114.4061px) scale(0.7930098, 0.7932762); }
+
+.hus-titel { width: 522.668px; transform: translate(569px, 1861.3542px) rotate(-3deg); }
+
+.hus-tekst { width: 595.4219px; transform: translate(565px, 1910.7253px) rotate(-3deg); }
+
+.hus-naal { width: 71px; height: 85px; transform: translate(840px, 1757px); }
+.hus-naal img { transform: translate(-23.2855px, 0px) scale(0.0599306, 0.0601132); }
+
+/* Mit bidrag */
+
+.bidrag-papir { width: 518px; height: 848px; transform: translate(1287px, 1204px) rotate(90deg); }
+.bidrag-papir img { transform: translate(-158.8137px, -105.5602px) scale(0.7642935, 0.763955); }
+
+.bidrag-titel { width: 314.4994px; transform: translate(516px, 1320px) rotate(-2deg); }
+
+.bidrag-tekst { width: 678.6367px; transform: translate(518px, 1367.6841px) rotate(-2deg); }
+
+.bidrag-naal { width: 71px; height: 85px; transform: translate(735.3545px, 1220.5681px); }
+.bidrag-naal img { transform: translate(-23.2855px, 0px) scale(0.0599306, 0.0601132); }
+
+.hjerte { width: 140px; height: 148px; transform: translate(1082px, 1625px); }
+.hjerte img { transform: translate(-36.2963px, -0.3466px) scale(0.105, 0.1051579); }
+
+/* Computer og dekoration */
+
+.computer { width: 379px; height: 346px; transform: translate(819px, 637px); }
+.computer img { transform: translate(-101.2672px, -33.3835px) scale(0.2912685, 0.2905); }
+
+.udrab { width: 217px; height: 180px; transform: translate(17px, 564px); }
+.udrab img { transform: translate(-38.3992px, -0.09px) scale(0.1276996, 0.1274257); }
+
+/* Hvad lærte jeg? */
+
+.laering-papir { width: 545.9974px; height: 659.7333px; transform: translate(6.0776px, 1921.7041px) rotate(2.1383deg); }
+.laering-papir img { transform: translate(-322.2716px, -85.6864px) scale(0.5939386, 0.5941382); }
+
+.laering-titel { width: 451.1368px; transform: translate(45.8442px, 2001.0608px) rotate(1.7075deg); }
+
+.laering-tekst { width: 470.0562px; transform: translate(41.6768px, 2044px) rotate(2.0196deg); }
+
+.laering-naal { width: 71px; height: 85px; transform: translate(244px, 1911px); }
+.laering-naal img { transform: translate(-23.2855px, 0px) scale(0.0599306, 0.0601132); }
+
+.diamant { width: 114.597px; height: 81.0201px; transform: translate(401px, 2589.6445px) rotate(-40.6446deg); }
+
+/* Billedtekster */
+
+.aabning-tekst { width: 182px; transform: translate(140px, 1815px); }
+
+.guide-tekst { width: 168px; transform: translate(911px, 2465px); }

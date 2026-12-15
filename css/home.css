@@ -1,0 +1,359 @@
+/* Sektionerne følger højderne i FORSIDE · Desktop. */
+.opslagstavle,
+.introduktion,
+.kompetencer {
+    position: relative;
+    overflow: hidden;
+}
+
+.opslagstavle {
+    height: 832px;
+    background: white;
+}
+
+.introduktion {
+    height: 879px;
+    font-size: 17px;
+    line-height: 22px;
+}
+
+.kompetencer {
+    height: 685px;
+    background: #f5e5b5;
+}
+
+/* Hvert lag har sit eget udsnit. Rotation sker om øverste venstre hjørne. */
+.lag,
+.noter p {
+    position: absolute;
+    transform-origin: top left;
+}
+
+.lag {
+    overflow: hidden;
+    object-fit: cover;
+    left: 0;
+    top: 0;
+}
+
+/* Flyt og skalér originalbilledet inde i det beskårne lag.
+   Ved placering mellem hele pixels bruger laget også translate. */
+.lag img {
+    position: absolute;
+    transform-origin: top left;
+    left: 0;
+    top: 0;
+}
+
+.brev {
+    position: absolute;
+    left: 270px;
+    top: 139px;
+    width: 740px;
+    height: 630px;
+    overflow: hidden;
+    padding: 58px 75px 0 65px;
+    background: #fff9f2;
+}
+
+.brev h1,
+.kompetencer h2 {
+    font-family: "Oi", serif;
+    font-weight: 400;
+}
+
+.brev h1 {
+    font-size: 25px;
+    line-height: 40px;
+    margin-bottom: 6px;
+}
+
+/* Bevar Figmas linjeskift på tværs af browsere. */
+.brev .events {
+    white-space: nowrap;
+}
+
+.brev p + p {
+    margin-top: 22px;
+}
+
+.brev .praesentation + p,
+.brev .hilsen {
+    margin-top: 23px;
+}
+
+.kompetencer h2 {
+    position: absolute;
+    left: 150px;
+    top: 75px;
+    width: 600px;
+    font-size: 29px;
+    line-height: 46px;
+}
+
+.noter {
+    position: absolute;
+    left: 130px;
+    top: 198px;
+    width: 1020px;
+    height: 347px;
+    overflow: hidden;
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 700;
+}
+
+/* Opslagstavle */
+
+.kork { left: -37px; top: -59px; width: 1349px; height: 954px; }
+
+.traeramme { left: -14px; top: -8px; width: 1307px; height: 850px; }
+
+.frimaerke-venstre { left: 54px; top: 248px; width: 72px; height: 81px; }
+.frimaerke-venstre img { transform: translate(-29.4618px, -4.6286px) scale(0.0648811, 0.0646494); }
+
+.frimaerke-hoejre { left: 131px; top: 251px; width: 68px; height: 78px; }
+.frimaerke-hoejre img { transform: translate(-29.9661px, -7.2627px) scale(0.0639661, 0.0646119); }
+
+.kia-badge { left: 584px; top: 37px; width: 108px; height: 97px; }
+.kia-badge img { transform: translate(-68.2642px, -38.4433px) scale(0.123283, 0.1222604); }
+
+.backstage { left: 629px; top: 624px; width: 145px; height: 180px; }
+.backstage img { transform: translate(-70.4066px, 0px) scale(0.1379066, 0.1379066); }
+
+.blaa-klemme { left: 645px; top: 582px; width: 109px; height: 77px; }
+
+.faellesspisning { left: 1102px; top: 396px; width: 318px; height: 54px; transform: rotate(90deg); }
+.faellesspisning img { transform: translate(-0.1231px, -99px) scale(0.1591231, 0.159123); }
+
+.naal-faellesspisning { left: 1064px; top: 402px; width: 29px; height: 40px; }
+.naal-faellesspisning img { transform: translate(-13.2885px, 0px) scale(0.0282885, 0.0282885); }
+
+.upcoming { left: 1149px; top: 396px; width: 317px; height: 47px; transform: rotate(90deg); }
+.upcoming img { transform: translate(-0.3523px, -88.5769px) scale(0.1588523, 0.1585246); }
+
+.naal-upcoming { left: 1113px; top: 399px; width: 26px; height: 43px; }
+.naal-upcoming img { transform: translate(-16.4102px, 0px) scale(0.0304102, 0.0304102); }
+
+.you-got-this { left: 178px; top: 24px; width: 236px; height: 75px; }
+.you-got-this img { transform: translate(0px, -44.0881px) scale(0.118, 0.1179878); }
+
+.billy-cross { width: 154px; height: 175px; transform: translate(26px, 79.9114px) rotate(-7.5585deg); }
+.billy-cross img { transform: translate(-76.4122px, -22.696px) scale(0.1551756, 0.1550336); }
+
+.klemme-billy-cross { width: 129px; height: 92px; transform: translate(29.2752px, 20.9684px) rotate(-7.5585deg); }
+
+.ternet-stjerne { left: 830px; top: 349px; width: 108px; height: 106px; }
+.ternet-stjerne img { transform: translate(-37.9931px, -8.5484px) scale(0.0945646, 0.0943104); }
+
+.naal-ternet-stjerne { left: 863px; top: 356px; width: 45px; height: 32px; }
+
+.kvittering { left: 831px; top: 474px; width: 149px; height: 227px; }
+.kvittering img { transform: translate(-104.7027px, -21.1074px) scale(0.1808135, 0.1807145); }
+
+.filmstrimmel { left: 938px; top: 340px; width: 83px; height: 345px; }
+.filmstrimmel img { transform: translate(-213.4787px, 0px) scale(0.2441527, 0.2439887); }
+
+.zach-bryan { left: 918px; top: 463px; width: 69px; height: 178px; }
+.zach-bryan img { transform: translate(0px, -14.076px) scale(0.0951724, 0.094761); }
+
+.lomme { left: 809px; top: 567px; width: 217px; height: 227px; }
+.lomme img { transform: translate(-67px, -0.053px) scale(0.179, 0.179); }
+
+.hoeretelefoner { left: 918px; top: 592px; width: 116px; height: 205px; }
+.hoeretelefoner img { transform: translate(-117.0545px, -24.4679px) scale(0.174, 0.1743557); }
+
+.brun-stjerne { width: 120px; height: 132px; transform: translate(595px, 303.0581px) rotate(-12.053deg); }
+.brun-stjerne img { transform: translate(-30.3917px, 0px) scale(0.0934133, 0.0933522); }
+
+.naal-brun-stjerne { width: 35px; height: 25px; transform: translate(638.9976px, 307.9791px) rotate(-12.053deg); }
+
+.street-cut-foto { width: 163px; height: 190px; transform: translate(658.3409px, 406.1808px) rotate(3.7241deg); }
+.street-cut-foto img { transform: translate(-71.0509px, -12px) scale(0.1520509, 0.1520509); }
+
+.blaa-tape { width: 110px; height: 77px; transform: translate(687.2975px, 377px) rotate(3.7241deg); }
+
+.sort-vinyl { width: 83.1205px; height: 84.2591px; transform: translate(584px, 147.7409px) scaleX(-1); }
+.sort-vinyl img { transform: translate(-29.8719px, -7.9705px) scale(0.0708628, 0.0708628); }
+
+.roed-vinyl { left: 470px; top: 147px; width: 83.1205px; height: 84.2591px; }
+.roed-vinyl img { transform: translate(-29.8719px, -7.9705px) scale(0.0708629, 0.0708628); }
+
+.eventkoordinering { width: 341px; height: 86px; transform: translate(588.2327px, 218.7222px) rotate(7.1439deg); }
+.eventkoordinering img { transform: translate(-25.4613px, -96.0172px) scale(0.1968707, 0.1959895); }
+
+/* Navigation */
+
+.street-cut { left: 1047px; top: 28px; width: 240px; height: 102px; transform: rotate(90deg); }
+.street-cut img { transform: translate(-28.0149px, -51px) scale(0.1485148, 0.1485149); }
+
+.jul-i-groennegade { left: 945px; top: 28px; width: 237px; height: 112px; transform: rotate(90deg); }
+.jul-i-groennegade img { transform: translate(-28.0149px, -48px) scale(0.1485149, 0.1485148); }
+
+.voksen-crap { left: 1259px; top: 30px; width: 235px; height: 109px; transform: rotate(90deg); }
+.voksen-crap img { transform: translate(-30.0149px, -49px) scale(0.1485149, 0.1485149); }
+
+.kulturnat { left: 1150px; top: 28px; width: 237px; height: 103px; transform: rotate(90deg); }
+.kulturnat img { transform: translate(-28.2425px, -53px) scale(0.1487425, 0.1485149); }
+
+.naal-jul { left: 904px; top: 32px; width: 35px; height: 25px; }
+
+.naal-voksen-crap { left: 1221px; top: 32px; width: 35px; height: 25px; }
+
+.naal-kulturnat { left: 1114px; top: 32px; width: 36px; height: 25px; }
+
+.naal-street-cut { left: 1012px; top: 32px; width: 35px; height: 25px; }
+
+.kia { left: 695px; top: 3px; width: 143px; height: 262px; }
+.kia img { transform: translate(-125.2418px, -0.1981px) scale(0.2018823, 0.2018594); }
+
+.naal-kia { left: 752px; top: 24px; width: 40px; height: 29px; }
+
+/* Postkort, kalender og rejser */
+
+.postkort { width: 206px; height: 285px; transform: translate(405.9463px, 537.4683px) rotate(2.6036deg); }
+.postkort img { transform: translate(-17px, -21px) scale(0.2209945, 0.2209945); }
+
+.naal-postkort { width: 45px; height: 32px; transform: translate(500.3668px, 537px); }
+
+.festivalarmbaand { left: 555px; top: 351px; width: 53px; height: 216px; }
+.festivalarmbaand img { transform: translate(-180.0641px, -42.0056px) scale(0.2116603, 0.2102625); }
+
+.naal-festival { left: 565px; top: 355px; width: 34px; height: 24px; }
+
+.kalender { left: 46px; top: 339px; width: 305px; height: 431px; }
+
+.naal-kalender { left: 40px; top: 338px; width: 38px; height: 27px; }
+
+.fotostrimmel { left: 286px; top: 315px; width: 162px; height: 300px; }
+.fotostrimmel img { transform: translate(-109.1641px, 0px) scale(0.2121641, 0.2121641); }
+
+.naal-fotostrimmel { left: 318px; top: 335px; width: 39px; height: 28px; }
+
+.noeglering { left: 1117px; top: 585px; width: 142px; height: 203px; }
+.noeglering img { transform: translate(-74px, -15.0945px) scale(0.1635, 0.1635); }
+
+.naal-noeglering { left: 1181px; top: 579px; width: 53px; height: 37px; }
+
+.smiley { left: 457px; top: 398px; width: 99px; height: 92px; }
+.smiley img { transform: translate(-36.1731px, -15.5403px) scale(0.0837692, 0.0843333); }
+
+.travel-the-world { left: 1047px; top: 300px; width: 218.9438px; height: 103.7103px; }
+.travel-the-world img { transform: translate(-0.0933px, -25.6075px) scale(0.1095652, 0.1095652); }
+
+.rejsefotos { width: 75.542px; height: 213.8224px; transform: translate(1177.598px, 360.1776px); }
+.rejsefotos img { transform: translate(-142.3134px, -20.486px) scale(0.1820049, 0.182005); }
+
+.naal-travel { width: 32.5979px; height: 23.0467px; transform: translate(1116.1402px, 302.5608px); }
+
+.naal-rejsefotos { width: 28.9759px; height: 20.486px; transform: translate(1200.6447px, 355.0561px); }
+
+.jordbaer { left: 465px; top: 302px; width: 67px; height: 82px; }
+.jordbaer img { transform: translate(-33.1853px, -5px) scale(0.0671853, 0.0671853); }
+
+.pow { left: 465px; top: 37px; width: 94px; height: 100px; }
+.pow img { transform: translate(-34.5588px, -8.3417px) scale(0.0801765, 0.0805556); }
+
+.hjerte { left: 1042px; top: 708px; width: 84px; height: 89px; }
+.hjerte img { transform: translate(-21.7778px, -0.2084px) scale(0.063, 0.0632368); }
+
+.eventpapir { width: 278px; height: 241px; transform: translate(184px, 81px); }
+.eventpapir img { transform: translate(-58.9824px, -13.8628px) scale(0.1958521, 0.1960797); }
+
+.tape-event { width: 108px; height: 77px; transform: translate(229px, 96.754px) rotate(-10deg); }
+
+.stjerner-event { left: 351px; top: 210px; width: 124px; height: 124px; }
+.stjerner-event img { transform: translate(-24px, -0.216px) scale(0.088, 0.088); }
+
+.diamant { width: 50px; height: 35px; transform: translate(199px, 187.2079px) rotate(-44.7615deg); }
+
+/* Introduktion */
+
+.kroellet-papir { width: 1280px; height: 879px; }
+.kroellet-papir img { transform: translate(-59.7746px, -106.713px) scale(0.6879227, 0.746479); }
+
+.kant-brev { left: 1040px; top: 818px; width: 778px; height: 179px; transform: rotate(180deg); }
+.kant-brev img { transform: translate(-63.2538px, -228.9535px) scale(0.4501736, 0.4504292); }
+
+.guldstjerne { width: 120.7213px; height: 116.8271px; transform: translate(935.462px, 87px) rotate(20.2637deg); }
+.guldstjerne img { transform: translate(-44.6736px, -15.5769px) scale(0.1037361, 0.1037361); }
+
+.klemme-brev { left: 522px; top: 24px; width: 236px; height: 167px; }
+
+.tegnet-hjerte { left: 847px; top: 615px; width: 176px; height: 173px; }
+.tegnet-hjerte img { transform: translate(-56.5128px, -17.0443px) scale(0.1462215, 0.1458532); }
+
+.stempel { left: 190px; top: 360px; width: 160px; height: 113px; }
+
+/* Kompetencer */
+
+.prikker-venstre { left: 2px; top: 0px; width: 972px; height: 687px; }
+
+.prikker-hoejre { left: 598px; top: 2px; width: 682px; height: 687px; }
+.prikker-hoejre img { transform: translate(0px, -0.102px) scale(0.486, 0.486); }
+
+.revet-papir { width: 607.251px; height: 313.86px; transform: translate(-159px, 156.1328px) rotate(-25.5737deg); }
+.revet-papir img { transform: translate(-75.1645px, -112.5802px) scale(0.37879, 0.3787899); }
+
+.rosa-prikker { left: -8px; top: -5px; width: 423px; height: 410px; }
+.rosa-prikker img { transform: translate(-153.5389px, -47.6744px) scale(0.3666291, 0.3663805); }
+
+.overskrift { left: 130px; top: 44px; width: 643px; height: 168px; }
+.overskrift img { transform: translate(-47.5123px, -178.2036px) scale(0.3705961, 0.3708679); }
+
+.tape-venstre { width: 120.4738px; height: 53.9622px; transform: translate(84px, 66.2847px) rotate(-20.5477deg); }
+.tape-venstre img { transform: translate(-8.1012px, -21.3339px) scale(0.0683381, 0.0683381); }
+
+.tape-hoejre { width: 120.4738px; height: 53.9622px; transform: translate(687.5173px, 18px) rotate(27.0226deg); }
+.tape-hoejre img { transform: translate(-8.1012px, -21.3339px) scale(0.0683381, 0.0683381); }
+
+/* Papirnoter */
+
+.blaat-papir { width: 302.8012px; height: 165.9799px; transform: translate(698.5397px, 28px) rotate(85.8261deg); }
+.blaat-papir img { transform: translate(-21.037px, -38.1305px) scale(0.1713161, 0.1713161); }
+
+.ternet-papir { width: 300.2131px; height: 132.0309px; transform: translate(121.8811px, 147.7264px) rotate(20.0139deg); }
+.ternet-papir img { transform: translate(-22.1908px, -56.5847px) scale(0.1722973, 0.1722973); }
+
+.roedt-gitter { width: 262px; height: 228px; transform: translate(697.1798px, 68.3855px) rotate(4.8255deg); }
+.roedt-gitter img { transform: translate(-67.3352px, -24.9863px) scale(0.1952162, 0.1954816); }
+
+.kvadreret-papir { width: 365px; height: 225px; transform: translate(39.8612px, 63.3146px) rotate(-4.0546deg); }
+.kvadreret-papir img { transform: translate(-27.6397px, -35.9043px) scale(0.2107381, 0.2107534); }
+
+.linjeret-papir { width: 262px; height: 220px; transform: translate(705.7665px, 38px) rotate(4.8255deg); }
+.linjeret-papir img { transform: translate(-60.3793px, -25.8101px) scale(0.1913793, 0.1912242); }
+
+.post-it { left: 696px; top: -13px; width: 340px; height: 343px; transform: scaleX(-1); }
+.post-it img { transform: translate(-112.888px, -25.6449px) scale(0.2812842, 0.2811141); }
+
+.projekter { left: 118.7685px; top: 125.4364px; width: 259.097px; transform: rotate(-4.0546deg); }
+
+.erfaring { left: 402.8544px; top: 94.22px; width: 266px; transform: rotate(2.1982deg); }
+
+.droemme { left: 713.6019px; top: 107.8357px; width: 241px; transform: rotate(4.8255deg); }
+
+.tegnede-stjerner { width: 205px; height: 145px; transform: translate(816.1977px, 213px) rotate(4.8255deg); }
+
+.naal-noter { width: 45px; height: 57px; transform: translate(195.1172px, 47.2966px) rotate(-4.0546deg); }
+.naal-noter img { transform: translate(-18.6207px, -0.3628px) scale(0.0411207, 0.0408243); }
+
+/* Dekorationer over noterne */
+
+.kant-kompetencer { width: 543.5142px; height: 124.9792px; transform: translate(1420.132px, 681.9937px) rotate(171.7426deg); }
+.kant-kompetencer img { transform: translate(-44.1894px, -159.8571px) scale(0.3144932, 0.3144932); }
+
+.hjerteclips { width: 68.4942px; height: 60.1071px; transform: translate(923.1095px, 219.3064px) rotate(13.337deg); }
+.hjerteclips img { transform: translate(-42.1626px, -22.3654px) scale(0.0771086, 0.0771086); }
+
+.stjerner-noter { left: 423px; top: 193px; width: 125px; height: 125px; }
+.stjerner-noter img { transform: translate(-24.1935px, -0.2177px) scale(0.0887097, 0.0887097); }
+
+.polaroid { width: 172.8773px; height: 208.8935px; transform: translate(729.3177px, 456px) rotate(7.2377deg); }
+.polaroid img { transform: translate(-95.2426px, -22.4216px) scale(0.17888, 0.1788801); }
+
+.naal-polaroid { left: 800px; top: 438px; width: 32px; height: 45px; }
+.naal-polaroid img { transform: translate(-16.0603px, 0px) scale(0.0320603, 0.0318246); }
+
+.diamanthjerte { left: 124px; top: 420px; width: 135px; height: 131px; }
+.diamanthjerte img { transform: translate(-52.4202px, -16.4706px) scale(0.1188431, 0.1184727); }

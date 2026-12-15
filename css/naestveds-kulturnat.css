@@ -1,0 +1,187 @@
+.projekt {
+    height: 3951px;
+}
+
+.projektnavigation {
+    left: 613px;
+    top: 3px;
+    height: 262px;
+}
+
+.projekt h1 {
+    text-align: left;
+}
+
+.projekt .tekst {
+    font-size: 19px;
+    line-height: 25px;
+}
+
+/* Bevar de faste linjeskift fra Figma i Open Mic-afsnittet. */
+.open-mic-tekst {
+    white-space: nowrap;
+}
+
+.rolle-tekst ul {
+    margin-bottom: 0;
+    padding-left: 28.5px;
+}
+
+.rolle-tekst li::marker {
+    font-size: 15px;
+}
+
+.aftermovie-tekst,
+.erfaringer-tekst,
+.underside {
+    font-weight: 700;
+}
+
+/* Lagene følger rækkefølgen i Figma. Alle mål er relative til projektets øverste venstre hjørne. */
+
+/* Baggrund og titel */
+
+.kork { width: 1350px; height: 954px; transform: translate(-35px, -44px); }
+
+.moenster-top { width: 1833px; height: 1296px; transform: translate(-8px, 2636px) rotate(-90deg); opacity: 0.5; }
+
+.moenster-bund { width: 1833px; height: 1296px; transform: translate(-5px, 4469px) rotate(-90deg); opacity: 0.5; }
+
+.titel { width: 793px; transform: translate(79px, 357px); }
+
+.tern-bund { width: 1336.1902px; height: 736.3594px; transform: translate(351.5269px, 3954.4736px) rotate(-43.1003deg); }
+.tern-bund img { transform: translate(-87.3964px, -172.3394px) scale(0.7566106, 0.7566106); }
+
+/* Polaroider og telefon */
+
+.promovering { width: 334px; height: 416px; transform: translate(881px, 353.8278px) rotate(-5.1234deg); }
+.promovering img { transform: translate(-197.8564px, -41.3567px) scale(0.353947, 0.3538439); }
+
+.tape-promovering { width: 243px; height: 87px; transform: translate(922px, 310.4623px) rotate(-5.0668deg); }
+.tape-promovering img { transform: translate(-0.1407px, -43px) scale(0.1216407, 0.1216407); }
+
+.program { width: 332px; height: 402px; transform: translate(921.0703px, 758px) rotate(7.0113deg); }
+.program img { transform: translate(-169.2403px, -33.076px) scale(0.3301522, 0.3301837); }
+
+.tape-program { width: 254.8298px; height: 91.2354px; transform: translate(968.438px, 741px) rotate(5.4594deg); }
+.tape-program img { transform: translate(-0.1476px, -45.0933px) scale(0.1275625, 0.1275625); }
+
+.open-mic { width: 396.9573px; height: 477.045px; transform: translate(255.0876px, 2647.9512px) rotate(7.7206deg); }
+.open-mic img { transform: translate(-214.3007px, -48.7491px) scale(0.4075562, 0.4075561); }
+
+.tape-open-mic { width: 247.0111px; height: 88.4361px; transform: translate(341.0024px, 2643px) rotate(6.5748deg); }
+.tape-open-mic img { transform: translate(-0.1431px, -43.7098px) scale(0.1236486, 0.1236486); }
+
+.telefon-aftermovie { width: 297.9798px; height: 551.8144px; transform: translate(84.9927px, 1128px) rotate(3.0117deg); }
+.telefon-aftermovie img { transform: translate(-297.9798px, -55.7057px) scale(0.4690422, 0.4690422); }
+
+/* Hvad er det? */
+
+.intro-tern { width: 893.2924px; height: 273.0588px; transform: translate(-160px, 789.558px) rotate(-7.1094deg); }
+.intro-tern img { transform: translate(-58.5126px, -218.6674px) scale(0.5051588, 0.5051588); }
+
+.intro-papir { width: 808.0479px; height: 343.0818px; transform: translate(20.1909px, 773px) rotate(1.7022deg); }
+.intro-papir img { transform: translate(-1.4271px, -117.3701px) scale(0.405451, 0.405451); }
+
+.intro-titel { width: 572.1075px; transform: translate(131.1409px, 836px) rotate(2deg); }
+
+.intro-tekst { width: 611.5148px; transform: translate(124.7449px, 878px) rotate(2deg); }
+
+.stjerner { width: 326px; height: 231px; transform: translate(597px, 956px); }
+
+.intro-naal { width: 111px; height: 78px; transform: translate(354px, 764px); }
+
+/* Min rolle */
+
+.rolle-tern { width: 718.1001px; height: 219.5066px; transform: translate(520px, 1467.0977px) rotate(-2.9613deg); }
+.rolle-tern img { transform: translate(-47.0371px, -175.7824px) scale(0.4060872, 0.4060871); }
+
+.rolle-papir { width: 705px; height: 390px; transform: translate(544px, 1188px); }
+.rolle-papir img { transform: translate(-416.122px, -110.6086px) scale(0.7669025, 0.7669451); }
+
+.rolle-titel { width: 319.7615px; transform: translate(608px, 1269.1597px) rotate(-2deg); }
+
+.rolle-tekst { width: 582.4344px; transform: translate(603px, 1318.3264px) rotate(-2deg); }
+
+.rolle-naal { width: 111px; height: 78px; transform: translate(836px, 1205px); }
+
+/* Idéer og initiativer */
+
+.ideer-baggrund { width: 692.2249px; height: 425.9325px; transform: translate(-140.2185px, 2138px) rotate(16.8946deg); }
+.ideer-baggrund img { transform: translate(0px, 0px) scale(0.3815259, 0.381526); }
+
+.ideer-papir { width: 705px; height: 812px; transform: translate(-3.2151px, 1720.8162px) rotate(2.1917deg); }
+.ideer-papir img { transform: translate(-416.122px, -110.6086px) scale(0.7669025, 0.7669451); }
+
+.ideer-tekst { width: 594.9999px; transform: translate(49.4722px, 1844.4788px) rotate(3deg); }
+
+.ideer-naal { width: 111px; height: 78px; transform: translate(246.0049px, 1720px); }
+
+.diamant { width: 131px; height: 92px; transform: translate(517px, 2487px); }
+
+.ideer-titel { width: 579.573px; transform: translate(68.3962px, 1790px) rotate(2deg); }
+
+/* Mit digitale arbejde */
+
+.laering-baggrund { width: 634.3242px; height: 390.3057px; transform: translate(-33.5144px, 3291.9688px) rotate(4.627deg); }
+.laering-baggrund img { transform: translate(0px, 0px) scale(0.3496135, 0.3496135); }
+
+.web-papir { width: 971px; height: 677px; transform: translate(1316.7549px, 1659px) rotate(90deg); }
+.web-papir img { transform: translate(-126.6076px, -84.2739px) scale(0.6093013, 0.6099027); }
+
+.markedsfoering-tern { width: 718.1001px; height: 219.5066px; transform: translate(705.3242px, 2850px) rotate(3.2826deg); }
+.markedsfoering-tern img { transform: translate(-47.0371px, -175.7824px) scale(0.4060872, 0.4060871); }
+
+.markedsfoering-papir { width: 455.8096px; height: 586.8077px; transform: translate(1325.1113px, 2571.4697px) rotate(94.273deg); }
+.markedsfoering-papir img { transform: translate(-109.9374px, -73.0466px) scale(0.5290756, 0.5286494); }
+
+.tape-markedsfoering { width: 181px; height: 79px; transform: translate(1025.5361px, 2529px) rotate(13.01deg); }
+.tape-markedsfoering img { transform: translate(-13.1979px, -34.5813px) scale(0.1036979, 0.1034524); }
+
+.digital-titel { width: 359.1311px; transform: translate(693.7549px, 1744.9026px) matrix(0.9983047, -0.0582031, 0.0470573, 0.9988922, 0, 0); }
+
+.link-papir { width: 169.7451px; height: 44.3177px; transform: translate(713.7549px, 2540.2527px) rotate(-3.801deg); }
+.link-papir img { transform: translate(-12.5427px, -47.0094px) scale(0.0978334, 0.0978334); }
+
+.webdesign { width: 542.3096px; transform: translate(698.751px, 1847.3823px) rotate(-3deg); }
+
+.markedsfoering { width: 487.1711px; transform: translate(793.5527px, 2618px) rotate(3.41deg); }
+
+.digital-naal { width: 111px; height: 78px; transform: translate(914.7549px, 1646px); }
+
+/* Papir i øverste hjørne */
+
+.tern-hjoerne { width: 920.0001px; height: 507.0017px; transform: translate(-362px, 108.0992px) rotate(-36.7998deg); }
+.tern-hjoerne img { transform: translate(-60.1746px, -118.66px) scale(0.5209452, 0.5209452); }
+
+/* Det tager jeg med */
+
+.laering-papir { width: 734.5381px; height: 526.3422px; transform: translate(-18px, 3274.8491px) rotate(-4.8301deg); }
+.laering-papir img { transform: translate(-433.5567px, -115.2429px) scale(0.7990341, 0.7990786); }
+
+.laering-titel { width: 555.7564px; transform: translate(55.8279px, 3327.1089px) rotate(-4.4427deg); }
+
+.laering-tekst { width: 609.2104px; transform: translate(59px, 3374.0161px) rotate(-4.1433deg); }
+
+.laering-naal { width: 191.8418px; height: 135.6321px; transform: translate(315px, 3174px); }
+
+.stjerne { width: 324.7905px; height: 347.8108px; transform: translate(595.0244px, 3579px) matrix(0.9880673, 0.1540223, -0.1553263, 0.9878632, 0, 0); }
+.stjerne img { transform: translate(-119.0635px, -27.4587px) scale(0.2814588, 0.2815783); }
+
+.aeble { width: 200.085px; height: 175.9202px; transform: translate(32px, 2636.1931px) rotate(-8.969deg); }
+.aeble img { transform: translate(-44.4633px, -15.5723px) scale(0.146439, 0.146439); }
+
+/* Videofelter og billedtekster */
+
+.erfaringer-papir { width: 332.8347px; height: 86.8977px; transform: translate(773.062px, 3392.2778px) rotate(0.7059deg); }
+.erfaringer-papir img { transform: translate(-24.5937px, -92.1755px) scale(0.1918308, 0.1918308); }
+
+.telefon-erfaringer { width: 297.9798px; height: 551.8144px; transform: translate(721px, 3433.98px) rotate(-90deg); }
+.telefon-erfaringer img { transform: translate(-297.9798px, -55.7057px) scale(0.4690422, 0.4690422); }
+
+.erfaringer-tekst { width: 307px; transform: translate(787px, 3421.0005px); }
+
+.aftermovie-papir { width: 218px; height: 57px; transform: translate(104.5393px, 1669px) rotate(1.5475deg); }
+.aftermovie-papir img { transform: translate(-16.1084px, -60.4619px) scale(0.1256453, 0.1258302); }
+
+.aftermovie-tekst { width: 162px; transform: translate(138.4084px, 1679.5911px) rotate(1.7082deg); }

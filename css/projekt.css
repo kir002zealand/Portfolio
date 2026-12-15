@@ -1,0 +1,91 @@
+/* Fælles opbygning af de lagdelte projektsider */
+.projekt {
+    position: relative;
+    overflow: hidden;
+}
+
+.projekt .lag,
+.projekt h1,
+.projekt h2,
+.projekt .tekst {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform-origin: top left;
+}
+
+/* Udsnittet ligger fast, mens originalbilledet flyttes og skaleres indeni. */
+.projekt .lag {
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.projekt .lag img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform-origin: top left;
+}
+
+.projekt h1,
+.projekt h2 {
+    font-family: "Oi", serif;
+    font-weight: 400;
+}
+
+.projekt h1 {
+    text-align: center;
+    font-size: 80px;
+    line-height: 126px;
+}
+
+.projekt h2 {
+    font-size: 35px;
+    line-height: 55px;
+}
+
+.projekt .tekst {
+    font-size: 18px;
+    line-height: 23px;
+}
+
+.projekt .tekst > * + * {
+    margin-top: 1lh;
+}
+
+/* Figma-komponenten Navigation / Projektbilletter / Desktop */
+.projektnavigation {
+    position: absolute;
+    width: 646px;
+    height: 266px;
+}
+
+.projektnavigation .street-cut { width: 239px; height: 108px; transform: translate(434px, 27px) rotate(90deg); }
+.projektnavigation .street-cut img { transform: translate(-30.0149px, -51.0005px) scale(0.1485149, 0.1485149); }
+
+.projektnavigation .jul-i-groennegade { width: 237px; height: 112px; transform: translate(332px, 25px) rotate(90deg); }
+.projektnavigation .jul-i-groennegade img { transform: translate(-28.0149px, -48px) scale(0.1485149, 0.1485149); }
+
+.projektnavigation .voksen-crap { width: 235px; height: 109px; transform: translate(646px, 27px) rotate(90deg); }
+.projektnavigation .voksen-crap img { transform: translate(-30.0149px, -49px) scale(0.1485149, 0.1485149); }
+
+.projektnavigation .kulturnat { width: 237px; height: 103px; transform: translate(537px, 25px) rotate(90deg); }
+.projektnavigation .kulturnat img { transform: translate(-28.2425px, -53.0002px) scale(0.1487425, 0.1485149); }
+
+.projektnavigation .naal-jul { width: 35.3607px; height: 25px; transform: translate(291px, 29px); }
+
+.projektnavigation .naal-voksen-crap { width: 35.3607px; height: 25px; transform: translate(608.0002px, 29px); }
+
+.projektnavigation .naal-kulturnat { width: 35.3607px; height: 25px; transform: translate(501px, 29px); }
+
+.projektnavigation .naal-street-cut { width: 35.3607px; height: 25px; transform: translate(399px, 29px); }
+
+.projektnavigation .kia { width: 143px; height: 262px; transform: translate(82px, 0px); }
+.projektnavigation .kia img { transform: translate(-125.2418px, -0.1981px) scale(0.2018823, 0.2018594); }
+
+.projektnavigation .naal-kia { width: 41.0184px; height: 29px; transform: translate(139.0002px, 21px); }
+
+.projektnavigation .til-forsiden { width: 178px; height: 95px; transform: translate(95px, 29px) rotate(90deg); }
+.projektnavigation .til-forsiden img { transform: translate(-12.991px, -24.7035px) scale(0.1017631, 0.1019651); }
+
+.projektnavigation .naal-forside { width: 35.3607px; height: 25px; transform: translate(31px, 23px); }

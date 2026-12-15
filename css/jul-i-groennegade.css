@@ -1,0 +1,207 @@
+.projekt {
+    height: 3740px;
+}
+
+.projektnavigation {
+    left: 613px;
+    top: 3px;
+}
+
+.projekt .intro-tekst {
+    font-size: 21px;
+    line-height: 27px;
+}
+
+.projekt .rolle-tekst,
+.projekt .ideer-tekst,
+.projekt .promo-tekst {
+    font-size: 19px;
+    line-height: 25px;
+}
+
+.promo-tekst,
+.undersider {
+    font-weight: 700;
+}
+
+.undersider {
+    white-space: pre;
+}
+
+/* Juster grundlinjen i DM Sans ved 18 og 21 px. */
+.intro-tekst,
+.webdesign,
+.markedsfoering,
+.design-tekst,
+.laering-tekst {
+    padding-top: 1px;
+}
+
+.rolle-tekst li::marker {
+    font-size: 15px;
+}
+
+.rolle-tekst ul {
+    white-space: nowrap;
+    padding-left: 28.5px;
+    margin: 0;
+}
+
+/* Placeringerne er målt fra projektets øverste venstre hjørne. */
+
+/* Baggrund */
+
+.striber-top { width: 1799.7899px; height: 1272.4514px; transform: translate(1272.438px, 780px) rotate(89.7379deg); opacity: 0.2; }
+
+.striber-bund { width: 1799.7899px; height: 1272.4514px; transform: translate(1280.438px, 2580px) rotate(89.7379deg); opacity: 0.2; }
+
+.kork { width: 1350px; height: 954px; transform: translate(1313px, 820px) rotate(-180deg); }
+
+.tern-bund { width: 1516px; height: 1072px; transform: translate(-134px, 2795px); }
+
+.tern-hjoerne { width: 670.0322px; height: 684.2857px; transform: translate(-37.5208px, -392px) rotate(29.5874deg); }
+.tern-hjoerne img { transform: translate(967.8722px, -342.3495px) rotate(90deg) scale(0.6844924, 0.6844924); }
+
+/* Titel */
+
+.titel { width: 1225px; transform: translate(28px, 370px); }
+
+/* Promovideo */
+
+.promo-papir { width: 316px; height: 82px; transform: translate(298px, 3280px); }
+.promo-papir img { transform: translate(-23.3498px, -86.9803px) scale(0.1821281, 0.1810189); }
+
+.promo-tekst { width: 227px; transform: translate(387px, 3296px); }
+
+.telefon { width: 297.9798px; height: 551.8144px; transform: translate(79px, 3179.6396px) rotate(-4.1645deg); }
+.telefon img { transform: translate(-297.9798px, -55.7057px) scale(0.4690422, 0.4690422); }
+
+/* Julemanden */
+
+.julemand { width: 357.4147px; height: 431.9887px; transform: translate(98.0862px, 973.7551px) rotate(3.1963deg); }
+.julemand img { transform: translate(-185.4381px, -42.3255px) scale(0.3634736, 0.3634741); }
+
+.tape-julemand { width: 231.3911px; height: 83.3363px; transform: translate(168.9363px, 933px) rotate(8.8413deg); }
+.tape-julemand img { transform: translate(-17.928px, -52.3069px) scale(0.1322937, 0.1322939); }
+
+/* Hvad er det? */
+
+.intro-papir { width: 697.8899px; height: 287.696px; transform: translate(30.7007px, 584.0677px) rotate(2.7266deg); }
+.intro-papir img { transform: translate(-487.3715px, -305.1695px) scale(0.6361265, 0.6351026); }
+
+.intro-titel { width: 590px; transform: translate(65.6021px, 631px) rotate(2deg); }
+
+.intro-tekst { width: 605px; transform: translate(65.6021px, 680px) rotate(2deg); }
+
+.intro-naal { width: 58px; height: 103px; transform: translate(509.2048px, 580px); }
+.intro-naal img { transform: translate(-43.5px, -0.1268px) scale(0.0725, 0.0730224); }
+
+/* Mit digitale arbejde */
+
+.digital-baggrund { width: 540.6802px; height: 275px; transform: translate(771.1353px, 1424px) rotate(8.3971deg); }
+.digital-baggrund img { transform: translate(-592.2755px, -291.7023px) scale(0.6080542, 0.6070755); }
+
+.web-papir { width: 1027px; height: 715px; transform: translate(1336px, 1443.9866px) rotate(90deg); }
+.web-papir img { transform: translate(-133.9094px, -89.0041px) scale(0.6444412, 0.6441366); }
+
+.markedsfoering-papir { width: 483.9265px; height: 570px; transform: translate(1281.356px, 2352.4563px) rotate(94.273deg); }
+.markedsfoering-papir img { transform: translate(-106.7885px, -70.9544px) scale(0.5139215, 0.5135075); }
+
+.papir-inspiration { width: 218px; height: 57px; transform: translate(704.501px, 2278.9741px) rotate(-2.5222deg); }
+.papir-inspiration img { transform: translate(-16.1084px, -60.4619px) scale(0.1256453, 0.1258302); }
+
+.papir-udendoers { width: 218px; height: 57px; transform: translate(1173.0647px, 2260.0493px) rotate(176.8149deg); }
+.papir-udendoers img { transform: translate(-16.1084px, -60.4619px) scale(0.1256453, 0.1258302); }
+
+.papir-om { width: 218px; height: 57px; transform: translate(949px, 2267.4382px) rotate(-3.801deg); }
+.papir-om img { transform: translate(-16.1084px, -60.4619px) scale(0.1256453, 0.1258302); }
+
+.papir-indendoers { width: 218px; height: 57px; transform: translate(921.197px, 2271.9368px) rotate(177.3605deg); }
+.papir-indendoers img { transform: translate(-16.1084px, -60.4619px) scale(0.1256453, 0.1258302); }
+
+.digital-titel { width: 556.1788px; transform: translate(674.0737px, 1571.3457px) matrix(0.9986988, -0.0509957, 0.039846, 0.9992058, 0, 0); }
+
+.webdesign { width: 533.9674px; transform: translate(688.0208px, 1619.0715px) matrix(0.999043, -0.0437384, 0.0325853, 0.999469, 0, 0); }
+
+.digital-naal { width: 66.283px; height: 111.0241px; transform: translate(986.72px, 1442.9866px) scaleX(-1); }
+.digital-naal img { transform: translate(-45.5696px, -0.1367px) scale(0.0787111, 0.0787111); }
+
+.markedsfoering { width: 443px; transform: translate(763.7356px, 2428px) rotate(1.8666deg); }
+
+/* Kamera */
+
+.gult-papir { width: 606.6276px; height: 373.2637px; transform: translate(950.3086px, 456.4204px) rotate(16.9507deg); }
+.gult-papir img { transform: translate(0px, 0px) scale(0.3343483, 0.3343483); }
+
+.kamera { width: 525.8908px; height: 285.4836px; transform: translate(739.9453px, 555px) rotate(3.8051deg); }
+.kamera img { transform: translate(-30.479px, -66.5413px) scale(0.2944976, 0.2944976); }
+
+/* Min rolle */
+
+.ternet-kant { width: 749px; height: 229px; transform: translate(1204px, 860px) scaleX(-1); }
+.ternet-kant img { transform: translate(-47.2169px, -181.7835px) scale(0.4264275, 0.4274195); }
+
+.rolle-papir { width: 705px; height: 447px; transform: translate(488px, 927px); }
+.rolle-papir img { transform: translate(-416.122px, -110.6086px) scale(0.7669025, 0.7669452); }
+
+.rolle-titel { width: 283.182px; transform: translate(654px, 984.0342px) rotate(-2deg); }
+
+.rolle-tekst { width: 603.0662px; transform: translate(542px, 1039.0466px) rotate(-2deg); }
+
+.rolle-naal { width: 65.1628px; height: 109.1477px; transform: translate(620.3247px, 916.0002px) rotate(-9.1998deg) scaleX(-1); }
+.rolle-naal img { transform: translate(-44.7994px, -0.1344px) scale(0.0773809, 0.0773808); }
+
+.stjerne { width: 179px; height: 169px; transform: translate(1003px, 1288.5874px) rotate(-7.8951deg); }
+.stjerne img { transform: translate(-57.3458px, -16.662px) scale(0.1468458, 0.146453); }
+
+/* Idéer og initiativer */
+
+.ideer-papir { width: 705px; height: 607.8718px; transform: translate(9.0269px, 1496.6929px) rotate(1.6994deg); }
+.ideer-papir img { transform: translate(-416.122px, -110.6086px) scale(0.7669025, 0.7669451); }
+
+.ideer-titel { width: 579.573px; transform: translate(74.8796px, 1554.981px) rotate(2deg); }
+
+.ideer-tekst { width: 584.9292px; transform: translate(64.8799px, 1611.981px) rotate(2deg); }
+
+.ideer-naal { width: 73.0823px; height: 117.9883px; transform: translate(375.4734px, 1453px) rotate(8.0275deg); }
+.ideer-naal img { transform: translate(-45.7865px, -0.1453px) scale(0.0836484, 0.0836485); }
+
+.smaragd { width: 140.1215px; height: 99.0659px; transform: translate(533.25px, 2017px) rotate(12.9793deg); }
+
+/* Det tager jeg med */
+
+.laering-papir { width: 648.8831px; height: 547.9899px; transform: translate(621.5745px, 2883px) rotate(1.6994deg); }
+.laering-papir img { transform: translate(-382.9993px, -101.8043px) scale(0.7058582, 0.7058975); }
+
+.laering-titel { width: 489.6534px; transform: translate(672.0759px, 2950px) rotate(3deg); }
+
+.laering-tekst { width: 549.094px; transform: translate(669.9958px, 3006px) rotate(3deg); }
+
+.laering-naal { width: 92px; height: 65px; transform: translate(894.9824px, 2885px); }
+
+.rubin { width: 96px; height: 103px; transform: translate(1113px, 3371px); }
+.rubin img { transform: translate(-44px, -18.251px) scale(0.093, 0.093); }
+
+/* Tape */
+
+.tape-markedsfoering { width: 181px; height: 79px; transform: translate(965.7847px, 2324px) rotate(13.01deg); }
+.tape-markedsfoering img { transform: translate(-13.1979px, -34.5813px) scale(0.1036979, 0.1034524); }
+
+/* Et design, jeg ville gentænke i dag */
+
+.design-papir { width: 648.8831px; height: 464.9651px; transform: translate(24.7888px, 2668.2813px) rotate(1.6994deg); }
+.design-papir img { transform: translate(-382.9993px, -101.8043px) scale(0.7058582, 0.7058975); }
+
+.design-titel { width: 523.1258px; transform: translate(100.3252px, 2705.835px) rotate(3deg); }
+
+.design-tekst { width: 504.0457px; transform: translate(95.5083px, 2811.2813px) rotate(3deg); }
+
+.design-naal { width: 131.1965px; height: 92.7559px; transform: translate(276.1333px, 2631px); }
+
+/* Stande */
+
+.stande { width: 384.0832px; height: 467.3948px; transform: translate(214.0117px, 2144.6284px) matrix(0.9944704, 0.1050168, -0.1049107, 0.9944816, 0, 0); }
+.stande img { transform: translate(-199.5359px, -45.0408px) scale(0.3929826, 0.3929301); }
+
+.tape-stande { width: 278.2697px; height: 78.3011px; transform: translate(276.9263px, 2122.3174px) rotate(4.7165deg); }
+.tape-stande img { transform: translate(-19.2741px, -60.3726px) scale(0.1578066, 0.1578069); }

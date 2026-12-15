@@ -1,0 +1,202 @@
+.projekt {
+    height: 3654px;
+}
+
+/* På Street Cut er den fælles navigation 645 px bred i Figma. */
+.projektnavigation {
+    left: 614px;
+    top: 3px;
+    transform-origin: top left;
+    transform: scale(calc(645 / 646));
+}
+
+/* Billetter og nåle beholder deres lodrette placering efter skalering. */
+.projektnavigation .lag:not(.kia) {
+    top: 0.04px;
+}
+
+/* Returbilletten er en anelse længere i denne instans. */
+.projektnavigation .til-forsiden {
+    width: 178.3534px;
+}
+
+.projektnavigation .til-forsiden img {
+    transform: translate(-13.0168px, -24.7035px) scale(0.1019651);
+}
+
+.projekt h1 {
+    text-align: left;
+}
+
+.projekt .tekst {
+    font-size: 19px;
+    line-height: 25px;
+}
+
+.projekt .intro-tekst {
+    font-size: 20px;
+    line-height: 26px;
+}
+
+/* De to afsnit med faste linjeskift følger Figma ved 1280 px. */
+.fast-ombrydning {
+    white-space: nowrap;
+}
+
+.kridt-tekst ul {
+    margin-bottom: 0;
+    padding-left: 28.5px;
+}
+
+.kridt-tekst li::marker {
+    font-size: 15px;
+}
+
+.aftermovie-tekst,
+.trailer-tekst {
+    font-weight: 700;
+}
+
+/* Lagene følger rækkefølgen i Figma. */
+
+/* Baggrund og titel */
+
+.kork { width: 1383px; height: 978px; transform: translate(-41px, -44px); }
+
+.papir-top { width: 2025px; height: 1432px; transform: translate(-76px, 2782px) rotate(-90deg); opacity: 0.8; }
+
+.papir-bund { width: 2025px; height: 1432px; transform: translate(-79px, 4723px) rotate(-90deg); opacity: 0.8; }
+
+.gul-bund { width: 1467.9664px; height: 1037.8523px; transform: translate(1504.98px, 3902.9873px) rotate(175.7416deg); }
+
+.gult-hjoerne { width: 895px; height: 632px; transform: translate(-124px, -156.2582px) rotate(-2.7373deg); }
+
+.titel { width: 803px; transform: translate(81px, 341px); }
+
+/* Trailer */
+
+.trailer-papir { width: 522.5119px; height: 136.4194px; transform: translate(686px, 2209.6584px) rotate(-0.8398deg); }
+.trailer-papir img { transform: translate(-38.6093px, -144.7049px) scale(0.3011522, 0.3011522); }
+
+.trailer-tern { width: 570.5576px; height: 153.96px; transform: translate(1279.4668px, 2076.1082px) rotate(-178.9784deg); }
+.trailer-tern img { transform: translate(-42.8784px, -156.9788px) scale(0.3266478, 0.3266478); }
+
+.trailer-telefon { width: 297.9798px; height: 551.8144px; transform: translate(661px, 2280.9792px) rotate(-90deg); }
+.trailer-telefon img { transform: translate(-297.9798px, -55.7057px) scale(0.4690422, 0.4690422); }
+
+/* Street Dinner */
+
+.dinner-tern { width: 570.5576px; height: 153.96px; transform: translate(69.7017px, 2348px) rotate(0.2611deg); }
+.dinner-tern img { transform: translate(-42.8784px, -156.9788px) scale(0.3266478, 0.3266478); }
+
+.dinner-papir { width: 633px; height: 647px; transform: translate(7px, 1779px); }
+.dinner-papir img { transform: translate(-373.6244px, -99.3567px) scale(0.6885805, 0.6889258); }
+
+.dinner-titel { width: 535px; transform: translate(93.9028px, 1824.9612px) rotate(3deg); }
+
+.dinner-tekst { width: 519.9999px; transform: translate(92.6528px, 1879.5334px) rotate(3deg); }
+
+.dinner-naal { width: 71px; height: 98px; transform: translate(299px, 1744px); }
+.dinner-naal img { transform: translate(-33.3069px, 0px) scale(0.0693069, 0.0693069); }
+
+/* Hvad lærte jeg? */
+
+.laering-tern { width: 570.5576px; height: 153.96px; transform: translate(495.7017px, 3475px) rotate(0.2611deg); }
+.laering-tern img { transform: translate(-42.8784px, -156.9788px) scale(0.3266478, 0.3266478); }
+
+.laering-papir { width: 633px; height: 555px; transform: translate(433px, 2998px); }
+.laering-papir img { transform: translate(-373.6244px, -99.3567px) scale(0.6885805, 0.6889258); }
+
+.laering-titel { width: 535px; transform: translate(519.9023px, 3043.9612px) rotate(3deg); }
+
+.laering-tekst { width: 519.9999px; transform: translate(502.5864px, 3098px) rotate(3deg); }
+
+.laering-naal { width: 71px; height: 98px; transform: translate(724.9995px, 2963px); }
+.laering-naal img { transform: translate(-33.3069px, 0px) scale(0.0693069, 0.0693069); }
+
+/* Filmstrimler */
+
+.filmstrimmel-bag { width: 186px; height: 893px; transform: translate(928px, 344.6061px) rotate(-8.847deg); }
+.filmstrimmel-bag img { transform: translate(-654.432px, -56px) scale(0.7118668, 0.7100425); }
+
+.filmstrimmel-front { width: 172px; height: 872px; transform: translate(904px, 341px); }
+.filmstrimmel-front img { transform: translate(-620.3279px, -63.4951px) scale(0.704918, 0.7055016); }
+
+.film-naal { width: 71px; height: 98px; transform: translate(978px, 300px); }
+.film-naal img { transform: translate(-33.3069px, 0px) scale(0.0693069, 0.0693069); }
+
+/* Grafisk og digitalt */
+
+.digital-papir { width: 635px; height: 640px; transform: translate(1280px, 2328px) rotate(90deg); }
+.digital-papir img { transform: translate(-119.9332px, -79.668px) scale(0.5771802, 0.5765698); }
+
+.digital-titel { width: 513.9501px; transform: translate(694px, 2445.8979px) rotate(-3deg); }
+
+.digital-tekst { width: 511.0589px; transform: translate(694px, 2495.6726px) rotate(-3deg); }
+
+.digital-naal { width: 71px; height: 98px; transform: translate(898px, 2328px); }
+.digital-naal img { transform: translate(-33.3069px, 0px) scale(0.0693069, 0.0693069); }
+
+.smiley { width: 162px; height: 150px; transform: translate(1099px, 2862px); }
+.smiley img { transform: translate(-59.1923px, -25.3375px) scale(0.1370769, 0.1375); }
+
+/* Kridtdagen */
+
+.kridt-papir { width: 541px; height: 848px; transform: translate(878px, 1143px) rotate(90deg); }
+.kridt-papir img { transform: translate(-158.8137px, -105.5602px) scale(0.7642934, 0.763955); }
+
+.kridt-titel { width: 730px; transform: translate(100.9902px, 1245.5181px) rotate(-2deg); }
+
+.kridt-tekst { width: 667.9501px; transform: translate(108px, 1295.311px) rotate(-2deg); }
+
+.kridt-naal { width: 71px; height: 98px; transform: translate(443px, 1127px); }
+.kridt-naal img { transform: translate(-33.3069px, 0px) scale(0.0693069, 0.0693069); }
+
+.rubin { width: 134.0586px; height: 94.7794px; transform: translate(657px, 1637.9412px) rotate(-27.0383deg); }
+
+/* Polaroider */
+
+.kridtdag { width: 333.3408px; height: 398.4585px; transform: translate(884px, 1346.1982px) rotate(-4.214deg); }
+.kridtdag img { transform: translate(-176.7482px, -40.5063px) scale(0.3379921, 0.3379921); }
+
+.tape-kridt { width: 208.8071px; height: 147.6266px; transform: translate(938.5674px, 1258px); }
+
+.smaragd { width: 148.6028px; height: 105.0622px; transform: translate(1154.6299px, 1613.0234px) rotate(21.313deg); }
+
+.promovering { width: 346px; height: 409px; transform: translate(184.147px, 2534px) rotate(3.104deg); }
+.promovering img { transform: translate(-176px, -38.001px) scale(0.343, 0.343); }
+
+.tape-promovering { width: 187px; height: 132px; transform: translate(238.0366px, 2469px) rotate(12.2629deg); }
+
+.blomst { width: 133px; height: 167px; transform: translate(415.4229px, 2821px) rotate(21.25deg); }
+.blomst img { transform: translate(-69px, -14.152px) scale(0.136, 0.136); }
+
+/* Hvad er det? */
+
+.intro-tern { width: 707.3255px; height: 190.8656px; transform: translate(85.7349px, 938px) rotate(1.1212deg); }
+.intro-tern img { transform: translate(-53.1567px, -194.6081px) scale(0.4049483, 0.4049483); }
+
+.intro-papir { width: 705px; height: 408px; transform: translate(58px, 632px); }
+.intro-papir img { transform: translate(-416.122px, -110.6086px) scale(0.7669025, 0.7669452); }
+
+.intro-titel { width: 685px; transform: translate(115.7451px, 661px) rotate(2deg); }
+
+.intro-tekst { width: 592.8354px; transform: translate(114.395px, 711.1881px) rotate(2deg); }
+
+.intro-naal { width: 71px; height: 98px; transform: translate(421px, 583px); }
+.intro-naal img { transform: translate(-33.3069px, 0px) scale(0.0693069, 0.0693069); }
+
+.pow { width: 189px; height: 200px; transform: translate(660.022px, 945px) rotate(8.6333deg); }
+.pow img { transform: translate(-69.4853px, -16.6833px) scale(0.1612059, 0.1611111); }
+
+/* Video og billedtekster */
+
+.aftermovie-papir { width: 294.9051px; height: 76.9949px; transform: translate(89px, 3564.5498px) rotate(-3.801deg); }
+.aftermovie-papir img { transform: translate(-21.791px, -81.6713px) scale(0.16997, 0.16997); }
+
+.trailer-tekst { width: 502px; transform: translate(699px, 2262px); }
+
+.aftermovie-telefon { width: 297.9798px; height: 551.8144px; transform: translate(31px, 3032.6396px) rotate(-4.1645deg); }
+.aftermovie-telefon img { transform: translate(-297.9798px, -55.7057px) scale(0.4690422, 0.4690422); }
+
+.aftermovie-tekst { width: 232px; transform: translate(122px, 3572.1655px) rotate(-3.5005deg); }

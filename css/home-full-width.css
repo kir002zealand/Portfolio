@@ -1,0 +1,103 @@
+/* Forsøg på forsiden. Åbn index.html?layout=original for det faste layout. */
+@media (width > 1280px) {
+    .forside-bred body {
+        width: 100%;
+        container-type: inline-size;
+    }
+
+    .forside-bred main,
+    .forside-bred .kontakt {
+        --ekstra: max(0px, 100cqw - 1280px);
+        --midt: calc(var(--ekstra) / 2);
+    }
+
+    .forside-bred .opslagstavle {
+        /* Beskær de gennemsigtige yderkanter i originalbilledet. */
+        background: url("../assets/images/opslagstavle/kork.png") center / 106% auto;
+    }
+
+    .forside-bred :is(.kork, .traeramme) {
+        display: none;
+    }
+
+    /* Genbrug trærammens hjørner. Gentag træet langs de vandrette sider. */
+    .forside-bred .opslagstavle::before {
+        content: "";
+        position: absolute;
+        inset: -8px -13px -10px -14px;
+        border: 46px solid transparent;
+        border-image: url("../assets/images/opslagstavle/traeramme.png") 55 round;
+        pointer-events: none;
+    }
+
+    /* Flyt hele grupper, så nåle, tape og billeder følges ad. */
+    .forside-bred .opslagstavle .lag {
+        translate: var(--midt);
+    }
+
+    .forside-bred .opslagstavle :is(
+        .frimaerke-venstre, .frimaerke-hoejre, .billy-cross, .klemme-billy-cross,
+        .kalender, .naal-kalender, .fotostrimmel, .naal-fotostrimmel,
+        .you-got-this, .eventpapir, .tape-event, .stjerner-event, .diamant
+    ) {
+        translate: calc(var(--ekstra) * 0.12);
+    }
+
+    .forside-bred .opslagstavle :is(.postkort, .naal-postkort, .jordbaer, .pow, .smiley) {
+        translate: calc(var(--ekstra) * 0.31);
+    }
+
+    .forside-bred .opslagstavle :is(
+        .ternet-stjerne, .naal-ternet-stjerne, .kvittering, .filmstrimmel,
+        .zach-bryan, .lomme, .hoeretelefoner
+    ) {
+        translate: calc(var(--ekstra) * 0.68);
+    }
+
+    .forside-bred .opslagstavle :is(
+        nav .lag, .faellesspisning, .naal-faellesspisning, .upcoming, .naal-upcoming,
+        .travel-the-world, .rejsefotos, .naal-travel, .naal-rejsefotos,
+        .noeglering, .naal-noeglering, .hjerte
+    ) {
+        translate: calc(var(--ekstra) * 0.9);
+    }
+
+    .forside-bred .introduktion .lag,
+    .forside-bred .introduktion .brev,
+    .forside-bred .kompetencer > :is(.lag, .noter, h2) {
+        translate: var(--midt);
+    }
+
+    .forside-bred .introduktion .kroellet-papir {
+        width: 100%;
+        translate: none;
+        background: url("../assets/images/introduktion/kroellet-papir.png") center / 106% auto;
+    }
+
+    .forside-bred .kroellet-papir img,
+    .forside-bred .kompetencer .prikker-venstre,
+    .forside-bred .kompetencer .prikker-hoejre img {
+        display: none;
+    }
+
+    .forside-bred .kompetencer .prikker-hoejre {
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        translate: none;
+        background: url("../assets/images/kompetencer/prikker.png") left top / 972px 687px repeat-x;
+    }
+
+    .forside-bred .kompetencer > :is(.revet-papir, .rosa-prikker) {
+        translate: none;
+    }
+
+    .forside-bred .kompetencer > .kant-kompetencer {
+        translate: var(--ekstra);
+    }
+
+    .forside-bred .kontaktkort {
+        width: min(1050px + var(--midt), 1370px);
+        left: calc((100% - min(1050px + var(--midt), 1370px)) / 2);
+    }
+}

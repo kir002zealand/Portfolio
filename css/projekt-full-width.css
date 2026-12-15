@@ -1,0 +1,238 @@
+/* Udvid kun undersiderne på skærme over deres oprindelige desktopbredde. */
+@media (width > 1280px) {
+    .projektbred body {
+        width: 100%;
+        container-type: inline-size;
+    }
+
+    .projektbred :is(.projekt, .kontakt) {
+        --ekstra: max(0px, 100cqw - 1280px);
+        --midt: calc(var(--ekstra) / 2);
+        --venstre: calc(var(--ekstra) * 0.18);
+        --hoejre: calc(var(--ekstra) * 0.82);
+        --breddeforhold: calc(1 + var(--ekstra) / 1280px);
+        --forskydning: var(--midt);
+    }
+
+    /* Flyt hele grupper uden at ændre deres rotation, størrelse eller overlap. */
+    .projektbred .projekt > :is(.lag, h1, .tekst, .introduktionspapir),
+    .projektbred main.projekt > :is(section, div):not(.introduktion, .anmeldelser) > :is(.lag, .tekst, h2) {
+        translate: var(--forskydning);
+    }
+
+    .projektbred .projektnavigation {
+        translate: calc(var(--ekstra) * 0.9);
+    }
+
+    .projektbred .projekt > .kork {
+        left: -60px;
+        width: calc(100% + 200px);
+        translate: none;
+        object-position: center calc(100% + var(--ekstra) * 0.1);
+    }
+
+    .projektbred .jul-i-groennegade .kork {
+        transform: translate(-37px, -134px) rotate(180deg);
+        transform-origin: center;
+        object-position: center;
+    }
+
+    .projektbred .projekt > :is(.tern-hjoerne, .gitter-hjoerne, .gult-hjoerne) {
+        translate: none;
+    }
+
+    .projektbred .kontaktkort {
+        width: min(1050px + var(--midt), 1370px);
+        left: calc((100% - min(1050px + var(--midt), 1370px)) / 2);
+    }
+
+    /* Store baggrundsbilleder skaleres ens i begge retninger.
+       Ved en rotation på -90 grader ligger billedets højre kant øverst. */
+    .projektbred .projekt > :is(.papir-top, .papir-bund, .kroellet-papir,
+                                .moenster-top, .moenster-bund, .zigzag-top, .zigzag-bund) {
+        translate: none;
+        transform: translate(var(--papir-x), calc(var(--papir-top) + var(--papir-laengde) * var(--baggrundsforhold)))
+                   rotate(-90deg) scale(var(--baggrundsforhold));
+    }
+
+    .projektbred .projekt > :is(.papir-top, .papir-bund, .kroellet-papir) {
+        --papir-x: -120px;
+        --papir-top: 757px;
+        --papir-laengde: 2025px;
+        --baggrundsforhold: calc((100cqw + 240px) / 1432px);
+    }
+
+    .projektbred .projekt > .papir-bund {
+        --papir-top: 2690px;
+    }
+
+    .projektbred .projekt > :is(.papir-top, .moenster-top, .zigzag-top) {
+        clip-path: inset(0 0 0 max(0px, var(--papir-laengde) - (var(--papir-slut) - var(--papir-top)) / var(--baggrundsforhold)));
+    }
+
+    .projektbred .projekt > .papir-top {
+        --papir-slut: 2750px;
+    }
+
+    .projektbred .projekt > .moenster-top {
+        --papir-slut: 2636px;
+    }
+
+    .projektbred .projekt > .zigzag-top {
+        --papir-slut: 2627px;
+    }
+
+    .projektbred .projekt > :is(.moenster-top, .moenster-bund) {
+        --papir-x: -8px;
+        --papir-top: 803px;
+        --papir-laengde: 1833px;
+        --baggrundsforhold: calc((100cqw + 16px) / 1296px);
+    }
+
+    .projektbred .projekt > .moenster-bund {
+        --papir-top: 2636px;
+    }
+
+    .projektbred .projekt > :is(.zigzag-top, .zigzag-bund) {
+        --papir-x: 0px;
+        --papir-top: 818px;
+        --papir-laengde: 1809px;
+        --baggrundsforhold: calc(100cqw / 1279px);
+    }
+
+    .projektbred .projekt > .zigzag-bund {
+        --papir-top: 2627px;
+        --papir-laengde: 1792px;
+    }
+
+    /* Jul i Grønnegade */
+    .projektbred .jul-i-groennegade :is(.striber-top, .striber-bund) {
+        translate: none;
+        --stribeforhold: calc(100cqw / 1272.4514px);
+        transform: translate(100cqw, var(--striber-top)) rotate(90deg) scale(var(--stribeforhold));
+        --striber-top: 780px;
+    }
+
+    .projektbred .jul-i-groennegade .striber-top {
+        clip-path: inset(0 max(0px, 1799.7899px - 1800px / var(--stribeforhold)) 0 0);
+    }
+
+    .projektbred .jul-i-groennegade .striber-bund {
+        --striber-top: 2579px;
+    }
+
+    .projektbred .jul-i-groennegade .tern-bund {
+        translate: none;
+        transform: translate(-134px, 2795px) scale(var(--breddeforhold));
+    }
+
+    .projektbred .jul-i-groennegade :is(
+        section:has(.intro-titel, .ideer-titel, .design-titel),
+        div:has(> .telefon, > .julemand, > .stande)
+    ) {
+        --forskydning: var(--venstre);
+    }
+
+    .projektbred .jul-i-groennegade :is(
+        section:has(.digital-titel, .rolle-titel, .laering-titel),
+        div:has(> .kamera)
+    ) {
+        --forskydning: var(--hoejre);
+    }
+
+    /* Næstveds Kulturnat */
+    .projektbred .naestveds-kulturnat :is(
+        section:has(.intro-titel, .ideer-titel, .laering-titel),
+        .titel, .open-mic, .tape-open-mic, .telefon-aftermovie, .aftermovie-papir, .aftermovie-tekst, .aeble
+    ) {
+        --forskydning: var(--venstre);
+    }
+
+    .projektbred .naestveds-kulturnat :is(
+        section:has(.rolle-titel, .digital-titel),
+        .promovering, .tape-promovering, .program, .tape-program,
+        .erfaringer-papir, .telefon-erfaringer, .erfaringer-tekst
+    ) {
+        --forskydning: var(--hoejre);
+    }
+
+    .projektbred .naestveds-kulturnat .projekt > .tern-bund {
+        --forskydning: var(--ekstra);
+    }
+
+    /* Street Cut */
+    .projektbred .street-cut :is(
+        section:has(.intro-titel, .kridt-titel, .dinner-titel),
+        .titel, .promovering, .tape-promovering, .blomst, .aftermovie-telefon, .aftermovie-papir, .aftermovie-tekst
+    ) {
+        --forskydning: var(--venstre);
+    }
+
+    .projektbred .street-cut :is(
+        section:has(.digital-titel, .laering-titel),
+        div:has(> .filmstrimmel-front, > .trailer-telefon),
+        .trailer-tekst, .kridtdag, .tape-kridt, .smaragd
+    ) {
+        --forskydning: var(--hoejre);
+    }
+
+    .projektbred .street-cut .projekt > .gul-bund {
+        --forskydning: var(--ekstra);
+    }
+
+    /* Voksen Crap */
+    .projektbred .voksen-crap :is(
+        section:has(.intro-titel, .laering-titel),
+        .titel, .udrab, .aabning-telefon, .aabning-papir, .aabning-tekst
+    ) {
+        --forskydning: var(--venstre);
+    }
+
+    .projektbred .voksen-crap :is(
+        section:has(.bidrag-titel, .hus-titel),
+        .computer, .guide-telefon, .guide-papir, .guide-tekst
+    ) {
+        --forskydning: var(--hoejre);
+    }
+
+    .projektbred .voksen-crap .projekt > .tern-bund {
+        --forskydning: var(--ekstra);
+    }
+
+    /* Om mig */
+    .projektbred .om-mig :is(.titel, .kontakt-stjerner, .anmeldelse-chef,
+                             .anmeldelse-mor, .anmeldelser-titel) {
+        --forskydning: var(--venstre);
+    }
+
+    .projektbred .om-mig :is(.portraet, .tape, .smiley, .avispapir,
+                             .anmeldelse-ven, .anmeldelse-kollega) {
+        --forskydning: var(--hoejre);
+    }
+
+    .projektbred .om-mig .gult-papir {
+        --forskydning: 0px;
+    }
+
+    .projektbred .om-mig .projekt > .gitter-bund {
+        --forskydning: var(--ekstra);
+    }
+
+    .projektbred .om-mig .anmeldelser,
+    .projektbred .om-mig .postkortsektion {
+        width: 100%;
+    }
+
+    .projektbred .om-mig .anmeldelser > :is(.lag, .anmeldelse, h2),
+    .projektbred .om-mig .postkortsektion > h2 {
+        translate: var(--forskydning);
+    }
+
+    .projektbred .om-mig .postkortsektion {
+        background: #9cb7e7 url("../assets/images/om-mig/blaat-gitter.png") left -5px / 847px 599px repeat-x;
+    }
+
+    .projektbred .om-mig .postkortsektion > :is(.gitter-hoejre, .gitter-venstre) {
+        display: none;
+    }
+}

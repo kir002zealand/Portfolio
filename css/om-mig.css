@@ -1,0 +1,425 @@
+@font-face {
+    font-family: Inter;
+    src: url("../assets/fonts/inter.ttf") format("truetype");
+    font-weight: 400 700;
+}
+
+main.projekt {
+    height: 2693px;
+}
+
+.projektnavigation {
+    left: 613px;
+    top: 3px;
+}
+
+.projekt h1 {
+    text-align: left;
+}
+
+.projekt .introduktion {
+    font-size: 21px;
+    line-height: 27px;
+}
+
+.introduktion h2 {
+    position: static;
+    font: 700 52.5px/68px "DM Sans", sans-serif;
+    font-variation-settings: "opsz" 52.5;
+}
+
+.projekt .introduktion h2 + p {
+    margin-top: 12px;
+}
+
+.introduktion p + p {
+    margin-top: 27px;
+}
+
+.projekt .anmeldelser {
+    font-family: Inter, sans-serif;
+    font-variation-settings: "opsz" 14;
+    color: #8c3d59;
+}
+
+.anmeldelser .anmeldelser-titel {
+    font: 700 36px/44px Inter, sans-serif;
+    font-variation-settings: "opsz" 14;
+}
+
+.anmeldelse {
+    border-radius: 10px;
+}
+
+.anmeldelse .stjerner {
+    font-size: 27px;
+    line-height: 33px;
+    font-weight: 700;
+    color: #9cb7e7;
+}
+
+.anmeldelse .citat {
+    font-size: 21px;
+    line-height: 25px;
+    font-weight: 700;
+}
+
+.anmeldelse .afsender {
+    font-size: 16px;
+    line-height: 19px;
+}
+
+.anmeldelse-ven .afsender,
+.anmeldelse-mor .citat,
+.anmeldelse-chef .citat {
+    color: #9a3f5c;
+}
+
+.projekt .postkort-titel {
+    font-size: 32px;
+    line-height: 51px;
+}
+
+.projekt .postkort-spoergsmaal {
+    font-size: 22px;
+    line-height: 35px;
+}
+
+.projekt .postkort-tekst,
+.projekt .mail,
+.projekt .mail-titel {
+    font-size: 22px;
+    line-height: 29px;
+}
+
+.mail {
+    text-decoration: underline;
+}
+
+.mail-titel {
+    font-weight: 700;
+}
+
+/* Lagene følger placering og beskæring fra Final. */
+
+.kork {
+    width: 1383px;
+    height: 978px;
+    transform: translate(-52px, -41px);
+}
+
+.kroellet-papir {
+    width: 2025px;
+    height: 1432px;
+    transform: translate(-76px, 2783px) rotate(-90deg);
+    opacity: 0.8;
+}
+
+.gitter-hjoerne {
+    width: 719.189209px;
+    height: 625.0096436px;
+    transform: translate(-335px, -22.1858521px) rotate(-35.2243998deg);
+}
+
+.gitter-hjoerne img {
+    transform: translate(-184.8350568px, -68.4942053px) scale(0.5358679, 0.5358679);
+}
+
+.gitter-bund {
+    width: 1164.9091797px;
+    height: 1012.3615112px;
+    transform: translate(482px, 2090.0068359px) rotate(-46.7874042deg);
+}
+
+.gitter-bund img {
+    transform: translate(-299.387215px, -110.9437238px) scale(0.8679739, 0.8679738);
+}
+
+.projekt .titel {
+    left: 109px;
+    top: 539px;
+    width: 729px;
+}
+
+.introduktionspapir {
+    position: absolute;
+    left: 157px;
+    top: 1019px;
+    width: 1003px;
+    height: 863px;
+    background: #f5e5b5;
+}
+
+.projekt .introduktion {
+    left: 201px;
+    top: 1042px;
+    width: 882px;
+}
+
+.guldstjerne {
+    width: 281px;
+    height: 199px;
+    transform: translate(985px, 959px);
+}
+
+.portraet {
+    width: 378px;
+    height: 457px;
+    transform: translate(838px, 493.1580811px) rotate(-6.5560324deg);
+}
+
+.portraet img {
+    transform: translate(-210.1746808px, -46.9999969px) scale(0.3896747, 0.3896747);
+}
+
+.tape {
+    width: 185px;
+    height: 70px;
+    transform: translate(919px, 456.0305176px) rotate(-7.1512777deg);
+}
+
+.tape img {
+    transform: translate(-12.5711311px, -40.833333px) scale(0.1060448, 0.1058856);
+}
+
+.anmeldelser {
+    position: absolute;
+    left: 0px;
+    top: 2063px;
+    width: 1280px;
+    height: 630px;
+    background: #f7c9d4;
+    overflow: hidden;
+}
+
+.anmeldelse-ven {
+    position: absolute;
+    left: 650px;
+    top: 136px;
+    width: 486px;
+    height: 208px;
+    background: #fffef9;
+    overflow: hidden;
+}
+
+.anmeldelse .stjerner {
+    left: 22px;
+    top: 14px;
+    width: 230px;
+}
+
+.anmeldelse .citat {
+    left: 22px;
+    top: 65px;
+    width: 440px;
+}
+
+.anmeldelse .afsender {
+    left: 22px;
+    top: 113px;
+    width: 435px;
+}
+
+.anmeldelse-mor {
+    position: absolute;
+    left: 144px;
+    top: 367px;
+    width: 486px;
+    height: 208px;
+    background: #fffef9;
+    overflow: hidden;
+}
+
+.anmeldelse-kollega {
+    position: absolute;
+    left: 650px;
+    top: 367px;
+    width: 486px;
+    height: 208px;
+    background: #fffef9;
+    overflow: hidden;
+}
+
+.gult-papir {
+    width: 895px;
+    height: 495.9067383px;
+    transform: translate(-139px, -200.6516113px) rotate(-3.8021286deg);
+}
+
+.gult-papir img {
+    transform: translate(0px, -0.3825px) scale(0.4475, 0.4475);
+}
+
+.anmeldelse-chef {
+    position: absolute;
+    left: 144px;
+    top: 136px;
+    width: 486px;
+    height: 208px;
+    background: #fffef9;
+    overflow: hidden;
+}
+
+.anmeldelse-chef .afsender {
+    left: 22px;
+    top: 129px;
+    width: 435px;
+}
+
+.projekt .anmeldelser-titel {
+    left: 144px;
+    top: 69px;
+    width: 850px;
+}
+
+.smiley {
+    width: 162px;
+    height: 150px;
+    transform: translate(1067px, 457px);
+}
+
+.smiley img {
+    transform: translate(-59.1923052px, -25.3375006px) scale(0.1370769, 0.1375);
+}
+
+.postkortsektion {
+    position: relative;
+    width: 1280px;
+    height: 585px;
+    background: #9cb7e7;
+    overflow: hidden;
+}
+
+.gitter-hoejre {
+    width: 847px;
+    height: 599px;
+    transform: translate(433px, -5px);
+}
+
+.gitter-venstre {
+    width: 847px;
+    height: 599px;
+    transform: translate(-397px, -5px);
+}
+
+.avispapir {
+    width: 188.6938171px;
+    height: 418.746521px;
+    transform: translate(1282.9980469px, 283px) rotate(33.9737415deg);
+}
+
+.avispapir img {
+    transform: translate(-261.0695198px, -36.2021896px) scale(0.3528316, 0.3528327);
+}
+
+.tern-venstre {
+    width: 503.7119751px;
+    height: 221.5277863px;
+    transform: translate(317.9072266px, 341px) rotate(16.4973558deg);
+}
+
+.tern-venstre img {
+    transform: translate(-37.2327697px, -94.9404877px) scale(0.2890888, 0.2890888);
+}
+
+.tern-hoejre {
+    width: 503.7119751px;
+    height: 221.5277863px;
+    transform: translate(957.1748047px, 248.0344238px) rotate(-162.0427743deg);
+}
+
+.tern-hoejre img {
+    transform: translate(-37.2327697px, -94.9404877px) scale(0.2890888, 0.2890888);
+}
+
+.postkort {
+    width: 696px;
+    height: 471px;
+    transform: translate(283px, 59px);
+}
+
+.postkort img {
+    transform: translate(-61.5126573px, -55.4117662px) scale(0.4674938, 0.467723);
+}
+
+.projekt .postkort-tekst {
+    left: 318px;
+    top: 261px;
+    width: 299px;
+}
+
+.projekt .postkort-spoergsmaal {
+    left: 318px;
+    top: 189px;
+    width: 307px;
+}
+
+.projekt .postkort-titel {
+    left: 303px;
+    top: 87px;
+    width: 317px;
+}
+
+.projekt .mail {
+    left: 662px;
+    top: 326px;
+    width: 253px;
+}
+
+.projekt .mail-titel {
+    left: 662px;
+    top: 290px;
+    width: 129px;
+}
+
+.kontakt-stjerner {
+    width: 139px;
+    height: 179px;
+    transform: translate(102px, 46px);
+    opacity: 0.9;
+}
+
+.kontakt-stjerner img {
+    transform: translate(-80.9149514px, -16.7289728px) scale(0.150415, 0.1502532);
+}
+
+.lyseroed-naal {
+    width: 52px;
+    height: 89px;
+    transform: translate(631px, 31px);
+}
+
+.lyseroed-naal img {
+    transform: translate(-37.1428582px, -0.0704583px) scale(0.0631429, 0.0630417);
+}
+
+.aeble {
+    width: 130px;
+    height: 114px;
+    transform: translate(497.3466797px, 382px) rotate(11.3042811deg);
+    opacity: 0.8;
+}
+
+.aeble img {
+    transform: translate(-28.9999998px, -10.1649998px) scale(0.095, 0.095);
+}
+
+.lilla-diamant {
+    width: 47.774929px;
+    height: 61.5561562px;
+    transform: translate(968.4521484px, 483.6635742px) rotate(165.755574deg);
+}
+
+.lilla-diamant img {
+    transform: translate(-29.399958px, -7.3555015px) scale(0.0532874, 0.0532874);
+}
+
+.turkis-diamant {
+    width: 43.2675552px;
+    height: 60.5745773px;
+    transform: translate(943.7666016px, 481.0214844px) rotate(113.3635101deg);
+}
+
+.turkis-diamant img {
+    transform: translate(-31.176507px, -7.7881599px) scale(0.053243, 0.053243);
+}
