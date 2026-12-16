@@ -1,0 +1,97 @@
+a.polaroid-link[data-polaroid] {
+    overflow: visible;
+    cursor: pointer;
+}
+
+/* Rammen og lightboxens startfelt vipper sammen inden for det faste link. */
+.polaroid-papir {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transform-origin: 50% 0;
+}
+
+.polaroid-link:focus-visible {
+    outline: 2px solid #632740;
+    outline-offset: 3px;
+}
+
+/* Billedfeltet måles inden for papirrammen og følger polaroidens rotation. */
+.polaroid-billedfelt {
+    position: absolute;
+    inset: var(--polaroid-billedfelt);
+    pointer-events: none;
+}
+
+[data-polaroid="programpunkt"] { --polaroid-billedfelt: 7% 8% 22% 5%; }
+[data-polaroid="plakat"] { --polaroid-billedfelt: 8% 9% 23% 9%; }
+[data-polaroid="open-mic"] { --polaroid-billedfelt: 7% 7% 22% 8%; }
+[data-polaroid="street-cut"] { --polaroid-billedfelt: 7% 9% 22% 9%; }
+
+.naestveds-kulturnat :is(.tape-promovering, .tape-program, .tape-open-mic),
+.street-cut .tape-promovering {
+    pointer-events: none;
+}
+
+html:has(.polaroid-lightbox[open]) {
+    overflow: hidden;
+    scrollbar-gutter: stable;
+}
+
+.polaroid-lightbox {
+    inset: 0;
+    width: max-content;
+    height: max-content;
+    max-width: none;
+    max-height: none;
+    margin: auto;
+    padding: 0;
+    border: 0;
+    overflow: visible;
+    background: transparent;
+}
+
+.polaroid-lightbox::backdrop {
+    background: rgb(255 249 242 / 82%);
+}
+
+.polaroid-lightbox img {
+    max-width: 85vw;
+    max-height: 85vh;
+    max-height: 85dvh;
+    object-fit: contain;
+    box-shadow: 0 10px 35px rgb(65 41 36 / 23%);
+}
+
+.polaroid-luk {
+    position: fixed;
+    z-index: 1;
+    top: max(8px, env(safe-area-inset-top));
+    right: max(8px, env(safe-area-inset-right));
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid #ddc9c4;
+    border-radius: 50%;
+    background: #fff9f2;
+    color: #632740;
+    font: 28px/1 sans-serif;
+    cursor: pointer;
+}
+
+.polaroid-luk:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .polaroid-lightbox[open]::backdrop {
+        animation: polaroid-baggrund 500ms ease-out;
+    }
+}
+
+@keyframes polaroid-baggrund {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
