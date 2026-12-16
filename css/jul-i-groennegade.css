@@ -205,3 +205,22 @@
 
 .tape-stande { width: 278.2697px; height: 78.3011px; transform: translate(276.9263px, 2122.3174px) rotate(4.7165deg); }
 .tape-stande img { transform: translate(-19.2741px, -60.3726px) scale(0.1578066, 0.1578069); }
+
+/* Klikområdet følger papirknappen. Teksten beholder sin placering ovenpå. */
+.ekstern-cta {
+    color: inherit;
+    text-decoration: none;
+}
+
+.ekstern-cta:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.webdesign {
+    pointer-events: none;
+}
+
+.webdesign p:not(.cta-tekst) {
+    pointer-events: auto;
+}
