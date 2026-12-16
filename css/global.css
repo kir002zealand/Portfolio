@@ -41,6 +41,102 @@ nav[aria-label="Portfolio"] > img[alt=""] {
     pointer-events: none;
 }
 
+/* Linket beholder placering og klikområde. Papirlaget står for beskæring og rotation. */
+nav[aria-label="Portfolio"] > a[data-billet] {
+    overflow: visible;
+    --billet-varighed: 900ms;
+    --billet-udsving: 5.5deg;
+}
+
+.billet-papir {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transform-origin: var(--billet-akse);
+}
+
+nav[aria-label="Portfolio"] > a[data-billet]:focus-visible {
+    outline: 2px solid #632740;
+    outline-offset: 2px;
+}
+
+/* Billetterne ligger drejet 90°. Akserne er målt i papirets egne koordinater. */
+[data-billet="street"] { --billet-akse: 19px 17.5px; }
+[data-billet="jul"] { --billet-akse: 21px 23px; }
+[data-billet="voksen"] { --billet-akse: 19px 20px; }
+[data-billet="kulturnat"] { --billet-akse: 21px 19px; }
+[data-billet="retur"] { --billet-akse: 11px 46px; }
+.opslagstavle [data-billet="street"] { --billet-akse: 21px 17.5px; }
+
+/* De kompakte billetinstanser har andre afstande fra kanten til tegnestiften. */
+.m-navigation [data-billet="street"] { --billet-akse: 10px 9px; }
+.m-navigation [data-billet="jul"] { --billet-akse: 11px 12px; }
+.m-navigation [data-billet="voksen"] { --billet-akse: 10px 11px; }
+.m-navigation [data-billet="kulturnat"] { --billet-akse: 11px 10px; }
+.m-navigation [data-billet="retur"] { --billet-akse: 6px 25px; }
+
+:is(.mobilforside, .jul-mobil, .kulturnat-mobil) [data-billet="street"] { --billet-akse: 6px 10px; }
+:is(.mobilforside, .jul-mobil, .kulturnat-mobil) [data-billet="jul"] { --billet-akse: 9.5px 13px; }
+:is(.mobilforside, .jul-mobil, .kulturnat-mobil) [data-billet="voksen"] { --billet-akse: 8.5px 11px; }
+:is(.mobilforside, .jul-mobil, .kulturnat-mobil) [data-billet="kulturnat"] { --billet-akse: 9.5px 11px; }
+:is(.jul-mobil, .kulturnat-mobil) [data-billet="retur"] { --billet-akse: 4.5px 26px; }
+
+@media (prefers-reduced-motion: no-preference) {
+    .billet-papir.gynger {
+        animation: billetgynge var(--billet-varighed) ease-in-out;
+    }
+}
+
+@keyframes billetgynge {
+    0%, 100% { rotate: 0deg; }
+    16% { rotate: var(--billet-udsving); }
+    40% { rotate: calc(var(--billet-udsving) * -0.55); }
+    63% { rotate: calc(var(--billet-udsving) * 0.26); }
+    83% { rotate: calc(var(--billet-udsving) * -0.09); }
+}
+
+/* Portrættets link bevarer sit klikområde og den oprindelige placering. */
+nav[aria-label="Portfolio"] > a.nav-portraet {
+    overflow: visible;
+    --portraet-skala: 1.04;
+    --portraet-varighed: 350ms;
+    --portraet-skygge: 0 5px 6px rgb(60 36 23 / 18%);
+}
+
+.nav-portraet-billede {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    /* Løftet tager udgangspunkt ved den separate grønne tegnestift. */
+    transform-origin: 53% 16%;
+}
+
+nav[aria-label="Portfolio"] > a.nav-portraet:focus-visible {
+    outline: 2px solid #632740;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .nav-portraet-billede {
+        transition: scale var(--portraet-varighed) ease-out,
+                    filter var(--portraet-varighed) ease-out;
+    }
+
+    .nav-portraet:focus-visible > .nav-portraet-billede {
+        scale: var(--portraet-skala);
+        filter: drop-shadow(var(--portraet-skygge));
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+        .nav-portraet:hover > .nav-portraet-billede {
+            scale: var(--portraet-skala);
+            filter: drop-shadow(var(--portraet-skygge));
+        }
+    }
+}
+
 /* Fælles kontaktkort */
 .kontakt {
     position: relative;

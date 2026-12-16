@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="../css/projekt-full-width.css">
     <script src="../js/projektbredde.js"></script>
     <link rel="stylesheet" href="../css/jul-i-groennegade-mobile.css">
+    <script defer src="../js/billetgynge.js"></script>
 </head>
 <body class="jul-i-groennegade">
     <main class="projekt">
@@ -29,17 +30,17 @@
         </div>
 
         <nav class="projektnavigation" aria-label="Portfolio">
-            <a class="lag street-cut" href="street-cut.html"><img src="../assets/images/opslagstavle/street-cut.png" alt="Street Cut"></a>
-            <a class="lag jul-i-groennegade" href="jul-i-groennegade.html" aria-current="page"><img src="../assets/images/opslagstavle/jul-i-groennegade.png" alt="Jul i Grønnegade"></a>
-            <a class="lag voksen-crap" href="voksen-crap.html"><img src="../assets/images/opslagstavle/voksen-crap.png" alt="Voksen Crap"></a>
-            <a class="lag kulturnat" href="naestveds-kulturnat.html"><img src="../assets/images/opslagstavle/kulturnat.png" alt="Kulturnat"></a>
+            <a class="lag street-cut" href="street-cut.html" data-billet="street"><span class="billet-papir"><img src="../assets/images/opslagstavle/street-cut.png" alt="Street Cut"></span></a>
+            <a class="lag jul-i-groennegade" href="jul-i-groennegade.html" aria-current="page" data-billet="jul"><span class="billet-papir"><img src="../assets/images/opslagstavle/jul-i-groennegade.png" alt="Jul i Grønnegade"></span></a>
+            <a class="lag voksen-crap" href="voksen-crap.html" data-billet="voksen"><span class="billet-papir"><img src="../assets/images/opslagstavle/voksen-crap.png" alt="Voksen Crap"></span></a>
+            <a class="lag kulturnat" href="naestveds-kulturnat.html" data-billet="kulturnat"><span class="billet-papir"><img src="../assets/images/opslagstavle/kulturnat.png" alt="Kulturnat"></span></a>
             <img class="lag naal-jul" src="../assets/images/opslagstavle/pink-naal.png" alt="">
             <img class="lag naal-voksen-crap" src="../assets/images/opslagstavle/lilla-naal.png" alt="">
             <img class="lag naal-kulturnat" src="../assets/images/opslagstavle/groen-naal.png" alt="">
             <img class="lag naal-street-cut" src="../assets/images/mint-naal.png" alt="">
-            <a class="lag kia" href="om-mig.html"><img src="../assets/images/opslagstavle/kia.png" alt="Om mig"></a>
+            <a class="lag kia nav-portraet" href="om-mig.html"><span class="nav-portraet-billede"><img src="../assets/images/opslagstavle/kia.png" alt="Om mig"></span></a>
             <img class="lag naal-kia" src="../assets/images/opslagstavle/groen-naal.png" alt="">
-            <a class="lag til-forsiden" href="../index.html"><img src="../assets/images/jul-i-groennegade/til-forsiden.png" alt="Til forsiden"></a>
+            <a class="lag til-forsiden" href="../index.html" data-billet="retur"><span class="billet-papir"><img src="../assets/images/jul-i-groennegade/til-forsiden.png" alt="Til forsiden"></span></a>
             <img class="lag naal-forside" src="../assets/images/opslagstavle/lilla-naal.png" alt="">
         </nav>
 
@@ -180,17 +181,17 @@
         </div>
 
         <nav class="mobil-navigation" aria-label="Portfolio">
-            <a class="mobillag mobilbillede street-billet" href="street-cut.html"><img src="../assets/images/opslagstavle/street-cut.png" alt="Street Cut"></a>
-            <a class="mobillag mobilbillede jul-billet" href="jul-i-groennegade.html" aria-current="page"><img src="../assets/images/opslagstavle/jul-i-groennegade.png" alt="Jul i Grønnegade"></a>
-            <a class="mobillag mobilbillede voksen-billet" href="voksen-crap.html"><img src="../assets/images/opslagstavle/voksen-crap.png" alt="Voksen Crap"></a>
-            <a class="mobillag mobilbillede kulturnat-billet" href="naestveds-kulturnat.html"><img src="../assets/images/opslagstavle/kulturnat.png" alt="Kulturnat"></a>
+            <a class="mobillag mobilbillede street-billet" href="street-cut.html" data-billet="street"><span class="billet-papir"><img src="../assets/images/opslagstavle/street-cut.png" alt="Street Cut"></span></a>
+            <a class="mobillag mobilbillede jul-billet" href="jul-i-groennegade.html" aria-current="page" data-billet="jul"><span class="billet-papir"><img src="../assets/images/opslagstavle/jul-i-groennegade.png" alt="Jul i Grønnegade"></span></a>
+            <a class="mobillag mobilbillede voksen-billet" href="voksen-crap.html" data-billet="voksen"><span class="billet-papir"><img src="../assets/images/opslagstavle/voksen-crap.png" alt="Voksen Crap"></span></a>
+            <a class="mobillag mobilbillede kulturnat-billet" href="naestveds-kulturnat.html" data-billet="kulturnat"><span class="billet-papir"><img src="../assets/images/opslagstavle/kulturnat.png" alt="Kulturnat"></span></a>
             <img class="mobillag mobilbillede naal-jul" src="../assets/images/opslagstavle/pink-naal.png" alt="">
             <img class="mobillag mobilbillede naal-voksen" src="../assets/images/opslagstavle/lilla-naal.png" alt="">
             <img class="mobillag mobilbillede naal-kulturnat" src="../assets/images/opslagstavle/groen-naal.png" alt="">
             <img class="mobillag mobilbillede naal-street" src="../assets/images/mint-naal.png" alt="">
-            <a class="mobillag mobilbillede kia" href="om-mig.html"><img src="../assets/images/opslagstavle/kia.png" alt="Om mig"></a>
+            <a class="mobillag mobilbillede kia nav-portraet" href="om-mig.html"><span class="nav-portraet-billede"><img src="../assets/images/opslagstavle/kia.png" alt="Om mig"></span></a>
             <img class="mobillag mobilbillede naal-kia" src="../assets/images/opslagstavle/groen-naal.png" alt="">
-            <a class="mobillag mobilbillede returbillet" href="../index.html"><img src="../assets/images/jul-i-groennegade/til-forsiden.png" alt="Til forsiden"></a>
+            <a class="mobillag mobilbillede returbillet" href="../index.html" data-billet="retur"><span class="billet-papir"><img src="../assets/images/jul-i-groennegade/til-forsiden.png" alt="Til forsiden"></span></a>
             <img class="mobillag mobilbillede naal-retur" src="../assets/images/opslagstavle/lilla-naal.png" alt="">
         </nav>
 
