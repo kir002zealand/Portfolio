@@ -1,0 +1,553 @@
+.om-mig-mobil {
+    display: none;
+}
+
+@media (width < 900px) {
+    body.om-mig {
+        width: 100%;
+    }
+
+    body.om-mig > :is(.projekt, .kontakt) {
+        display: none;
+    }
+
+    .om-mig-mobil {
+        display: block;
+        position: relative;
+        overflow: hidden;
+        width: 390px;
+        height: 3181px;
+        margin-inline: auto;
+        background: #fff9f2;
+        font-size: 16px;
+        line-height: 21px;
+    }
+
+    .om-mig-mobil .mobillag {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .om-mig-mobil .mobilbillede {
+        overflow: hidden;
+    }
+
+    .om-mig-mobil .mobilbillede img {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .om-mig-mobil .mobilfyld {
+        object-fit: cover;
+    }
+
+    .om-mig-mobil .mobilbillede:not(a) {
+        pointer-events: none;
+    }
+
+    .om-mig-mobil .m-afsnitsafstand {
+        margin-top: 21px;
+    }
+
+    .om-mig-mobil a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    .om-mig-mobil a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+
+    .om-mig-mobil .m-introduktion h2 {
+        font: inherit;
+        font-weight: 700;
+    }
+
+    .om-mig-mobil .m-postkort-spoergsmaal {
+        margin: 0;
+    }
+
+    .om-mig-mobil :is(.m-postkort-titel, .m-postkort-spoergsmaal) {
+        font-size: 16px;
+    }
+
+    /* Placeringer målt fra mobilframens øverste venstre hjørne på Final. */
+    .om-mig-mobil .m-kork {
+        width: 417px;
+        transform: translate(-16px, -11px);
+        height: 295px;
+    }
+
+    .om-mig-mobil .m-kroellet-papir-1 {
+        width: 867px;
+        transform: translate(-30px, 1090px) rotate(-90deg);
+        opacity: 0.8;
+        height: 613px;
+    }
+
+    .om-mig-mobil .m-kroellet-papir-2 {
+        width: 867px;
+        transform: translate(-30px, 1692px) rotate(-90deg);
+        opacity: 0.8;
+        height: 613px;
+    }
+
+    .om-mig-mobil .m-gitter-hjoerne {
+        width: 280px;
+        transform: translate(-110px, -30px) rotate(-35.2244deg);
+        height: 243.33333px;
+    }
+
+    .om-mig-mobil .m-gitter-hjoerne img {
+        transform: translate(-71.96134px, -26.66667px) scale(0.20862801, 0.20862799);
+    }
+
+    .om-mig-mobil .m-titel {
+        width: 355px;
+        transform: translate(20px, 169px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 38px;
+        font-size: 24px;
+    }
+
+    .om-mig-mobil .m-navigation {
+        width: 342.99997px;
+        transform: translate(47px, -11px);
+        height: 141.76625px;
+    }
+
+    .om-mig-mobil .m-street-billet {
+        width: 126.89938px;
+        transform: translate(230.43652px, 14.33591px) rotate(90deg);
+        height: 57.34365px;
+    }
+
+    .om-mig-mobil .m-street-billet img {
+        transform: translate(-15.93668px, -27.07921px) scale(0.07885541, 0.07885541);
+    }
+
+    .om-mig-mobil .m-jul-billet {
+        width: 125.83746px;
+        transform: translate(176.27863px, 13.27398px) rotate(90deg);
+        height: 59.46749px;
+    }
+
+    .om-mig-mobil .m-jul-billet img {
+        transform: translate(-14.87476px, -25.48607px) scale(0.07885541, 0.07885541);
+    }
+
+    .om-mig-mobil .m-voksen-billet {
+        width: 124.77554px;
+        transform: translate(342.99991px, 14.33589px) rotate(90deg);
+        height: 57.87461px;
+    }
+
+    .om-mig-mobil .m-voksen-billet img {
+        transform: translate(-15.93668px, -26.01703px) scale(0.07885541, 0.07885541);
+    }
+
+    .om-mig-mobil .m-kulturnat-billet {
+        width: 125.83746px;
+        transform: translate(285.12537px, 13.27399px) rotate(90deg);
+        height: 54.68885px;
+    }
+
+    .om-mig-mobil .m-kulturnat-billet img {
+        transform: translate(-14.99563px, -28.141px) scale(0.07897628, 0.0788554);
+    }
+
+    .om-mig-mobil .m-naal-jul {
+        width: 18.7751px;
+        transform: translate(154.50934px, 15.3978px);
+        height: 13.27399px;
+    }
+
+    .om-mig-mobil .m-naal-voksen {
+        width: 18.7751px;
+        transform: translate(322.82361px, 15.3978px);
+        height: 13.27399px;
+    }
+
+    .om-mig-mobil .m-naal-kulturnat {
+        width: 18.7751px;
+        transform: translate(266.01086px, 15.3978px);
+        height: 13.27399px;
+    }
+
+    .om-mig-mobil .m-naal-street {
+        width: 18.7751px;
+        transform: translate(211.85297px, 15.3978px);
+        height: 13.27399px;
+    }
+
+    .om-mig-mobil .m-kia {
+        width: 75.92724px;
+        transform: translate(43.5387px, -0.00001px);
+        height: 139.11145px;
+    }
+
+    .om-mig-mobil .m-kia img {
+        transform: translate(-66.49836px, -0.10519px) scale(0.10719139, 0.10717923);
+    }
+
+    .om-mig-mobil .m-naal-kia {
+        width: 21.77911px;
+        transform: translate(73.80347px, 11.15016px);
+        height: 15.39783px;
+    }
+
+    .om-mig-mobil .m-returbillet {
+        width: 94.69846px;
+        transform: translate(50.44117px, 15.39783px) rotate(90deg);
+        height: 50.44117px;
+    }
+
+    .om-mig-mobil .m-returbillet img {
+        transform: translate(-6.91141px, -13.11658px) scale(0.05413939, 0.05413938);
+    }
+
+    .om-mig-mobil .m-naal-retur {
+        width: 18.7751px;
+        transform: translate(16.45975px, 12.21207px);
+        height: 13.27399px;
+    }
+
+    .om-mig-mobil .m-introduktionspapir {
+        width: 355px;
+        transform: translate(15px, 414px);
+        height: 966px;
+        background: #f5e5b5;
+    }
+
+    .om-mig-mobil .m-introduktion {
+        width: 340px;
+        transform: translate(24px, 452px);
+    }
+
+    .om-mig-mobil .m-guldstjerne {
+        width: 96.44633px;
+        transform: translate(279px, 405px);
+        height: 68.18755px;
+    }
+
+    .om-mig-mobil .m-portraet {
+        width: 150.24338px;
+        transform: translate(218px, 236.90145px) rotate(-6.55603deg);
+        height: 181.64345px;
+    }
+
+    .om-mig-mobil .m-portraet img {
+        transform: translate(-83.53797px, -18.68105px) scale(0.15488371, 0.1548837);
+    }
+
+    .om-mig-mobil .m-tape {
+        width: 73.45509px;
+        transform: translate(250.19501px, 222.14438px) rotate(-7.15128deg);
+        height: 27.82239px;
+    }
+
+    .om-mig-mobil .m-tape img {
+        transform: translate(-4.99142px, -16.22973px) scale(0.04210557, 0.04208558);
+    }
+
+    .om-mig-mobil .m-anmeldelser {
+        width: 395px;
+        transform: translate(-2px, 1465px);
+        height: 1430px;
+        background: #f7c9d4;
+        overflow: hidden;
+    }
+
+    .om-mig-mobil .m-gult-papir {
+        width: 423.24225px;
+        transform: translate(-93px, -66.93439px) rotate(-3.80213deg);
+        height: 234.51251px;
+    }
+
+    .om-mig-mobil .m-gult-papir img {
+        transform: translate(0px, -0.18088px) scale(0.21162112, 0.21162114);
+    }
+
+    .om-mig-mobil .m-anmeldelser-titel {
+        width: 350px;
+        transform: translate(20px, 65px);
+        font-family: Inter, sans-serif;
+        line-height: 29px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #8c3d59;
+    }
+
+    .om-mig-mobil .m-anmeldelse-chef {
+        transform: translate(20px, 145px);
+    }
+
+    .om-mig-mobil .m-anmeldelse {
+        width: 350px;
+        height: 275px;
+        background: #fffef9;
+        overflow: hidden;
+        border-radius: 3.04688px;
+    }
+
+    .om-mig-mobil .m-stjerner {
+        width: 305px;
+        transform: translate(20px, 15px);
+        font-family: Inter, sans-serif;
+        line-height: 29px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #9cb7e7;
+    }
+
+    .om-mig-mobil .m-citat-chef {
+        width: 305px;
+        transform: translate(20px, 62px);
+        font-family: Inter, sans-serif;
+        line-height: 25px;
+        font-size: 21px;
+        font-weight: 700;
+    }
+
+    .om-mig-mobil .m-afsender-chef {
+        width: 305px;
+        transform: translate(20px, 155px);
+        font-family: Inter, sans-serif;
+        line-height: 19px;
+        color: #8c3d59;
+    }
+
+    .om-mig-mobil .m-anmeldelse-ven {
+        transform: translate(20px, 460px);
+    }
+
+    .om-mig-mobil .m-citat {
+        width: 305px;
+        transform: translate(20px, 62px);
+        font-family: Inter, sans-serif;
+        line-height: 25px;
+        font-size: 21px;
+        font-weight: 700;
+        color: #8c3d59;
+    }
+
+    .om-mig-mobil .m-afsender-pink {
+        width: 305px;
+        transform: translate(20px, 125px);
+        font-family: Inter, sans-serif;
+        line-height: 19px;
+    }
+
+    .om-mig-mobil .m-anmeldelse-mor {
+        transform: translate(20px, 775px);
+    }
+
+    .om-mig-mobil .m-citat-pink {
+        width: 305px;
+        transform: translate(20px, 62px);
+        font-family: Inter, sans-serif;
+        line-height: 25px;
+        font-size: 21px;
+        font-weight: 700;
+    }
+
+    .om-mig-mobil .m-afsender {
+        width: 305px;
+        transform: translate(20px, 125px);
+        font-family: Inter, sans-serif;
+        line-height: 19px;
+        color: #8c3d59;
+    }
+
+    .om-mig-mobil .m-anmeldelse-kollega {
+        transform: translate(20px, 1090px);
+    }
+
+    .om-mig-mobil .m-smiley {
+        width: 49.51172px;
+        transform: translate(325.10156px, 139.24219px);
+        height: 45.70313px;
+    }
+
+    .om-mig-mobil .m-smiley img {
+        transform: translate(-18.09082px, -7.72002px) scale(0.04189453, 0.04189453);
+    }
+
+    .om-mig-mobil .m-kontakt {
+        width: 390px;
+        transform: translate(0px, 2895px);
+        height: 286px;
+        background: #9cb7e7;
+        overflow: hidden;
+    }
+
+    .om-mig-mobil .m-gitter-hoejre {
+        width: 258.14398px;
+        transform: translate(131.92969px, -1.52344px);
+        height: 182.50781px;
+    }
+
+    .om-mig-mobil .m-gitter-venstre-bund {
+        width: 258.14398px;
+        transform: translate(-3px, 181px);
+        height: 182.50781px;
+    }
+
+    .om-mig-mobil .m-gitter-venstre {
+        width: 258.14398px;
+        transform: translate(-120.96094px, -1.52344px);
+        height: 182.50781px;
+    }
+
+    .om-mig-mobil .m-tern-venstre {
+        width: 153.47475px;
+        transform: translate(35.16713px, 201px) rotate(16.49736deg);
+        height: 67.49675px;
+    }
+
+    .om-mig-mobil .m-tern-venstre img {
+        transform: translate(-11.34436px, -28.92718px) scale(0.08808174, 0.08808174);
+    }
+
+    .om-mig-mobil .m-tern-hoejre {
+        width: 153.47475px;
+        transform: translate(341.99854px, 84.5261px) rotate(-162.04277deg);
+        height: 67.49675px;
+    }
+
+    .om-mig-mobil .m-tern-hoejre img {
+        transform: translate(-11.34436px, -28.92718px) scale(0.08808174, 0.08808174);
+    }
+
+    .om-mig-mobil .m-gitter-hoejre-bund {
+        width: 258.14398px;
+        transform: translate(253px, 181px);
+        height: 182.50781px;
+    }
+
+    .om-mig-mobil .m-avispapir {
+        width: 57.49265px;
+        transform: translate(379.29639px, 212px) rotate(33.97374deg);
+        height: 127.58683px;
+    }
+
+    .om-mig-mobil .m-avispapir img {
+        transform: translate(-79.54462px, -11.03035px) scale(0.10750337, 0.10750372);
+    }
+
+    .om-mig-mobil .m-postkort {
+        width: 350px;
+        transform: translate(20.00003px, 23px);
+        height: 236.7374px;
+    }
+
+    .om-mig-mobil .m-postkort img {
+        transform: translate(-30.93309px, -27.85146px) scale(0.23509027, 0.23509027);
+    }
+
+    .om-mig-mobil .m-postkort-titel {
+        width: 300px;
+        transform: translate(35px, 42px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 25px;
+    }
+
+    .om-mig-mobil .m-postkort-spoergsmaal {
+        width: 216px;
+        transform: translate(35px, 67px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 25px;
+    }
+
+    .om-mig-mobil .m-postkort-tekst {
+        width: 300px;
+        transform: translate(32px, 128px);
+    }
+
+    .om-mig-mobil .m-mail-titel {
+        width: 300px;
+        transform: translate(32px, 201px);
+        font-weight: 700;
+    }
+
+    .om-mig-mobil .m-mail {
+        width: 300px;
+        transform: translate(35px, 222px);
+        text-decoration: underline;
+    }
+
+    .om-mig-mobil .m-kontakt-stjerner {
+        width: 42.306px;
+        transform: translate(14px, 0px);
+        opacity: 0.9;
+        height: 54.53906px;
+    }
+
+    .om-mig-mobil .m-kontakt-stjerner img {
+        transform: translate(-24.62725px, -5.09711px) scale(0.04578025, 0.04578026);
+    }
+
+    .om-mig-mobil .m-lyseroed-naal {
+        width: 15.81836px;
+        transform: translate(192.25781px, 9.44531px);
+        height: 27.11719px;
+    }
+
+    .om-mig-mobil .m-lyseroed-naal img {
+        transform: translate(-11.29883px, -0.02147px) scale(0.01920801, 0.01920801);
+    }
+
+    .om-mig-mobil .m-aeble {
+        width: 39.60938px;
+        transform: translate(244.80861px, 204px) rotate(11.30428deg);
+        opacity: 0.8;
+        height: 34.73438px;
+    }
+
+    .om-mig-mobil .m-aeble img {
+        transform: translate(-8.83594px, -3.09715px) scale(0.02894531, 0.02894531);
+    }
+
+    .om-mig-mobil .m-lilla-diamant {
+        width: 14.55642px;
+        transform: translate(353.72382px, 237.17876px) rotate(165.75557deg);
+        height: 18.75539px;
+    }
+
+    .om-mig-mobil .m-lilla-diamant img {
+        transform: translate(-8.9578px, -2.24113px) scale(0.01623601, 0.01623601);
+    }
+
+    .om-mig-mobil .m-turkis-diamant {
+        width: 13.18308px;
+        transform: translate(344.17096px, 238.31909px) rotate(113.36351deg);
+        height: 18.45632px;
+    }
+
+    .om-mig-mobil .m-turkis-diamant img {
+        transform: translate(-9.49909px, -2.37295px) scale(0.01622246, 0.01622246);
+    }
+}
+
+@media (width < 390px) {
+    .om-mig-mobil {
+        zoom: calc(100vw / 390px);
+    }
+}
+
+@media (900px <= width < 1280px) {
+    body.om-mig {
+        width: 100%;
+    }
+
+    body.om-mig > .projekt {
+        width: 1280px;
+        zoom: calc(100vw / 1280px);
+    }
+}

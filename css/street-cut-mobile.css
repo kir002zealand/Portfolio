@@ -1,0 +1,677 @@
+.street-mobil {
+    display: none;
+}
+
+@media (width < 900px) {
+    body.street-cut {
+        width: 100%;
+    }
+
+    body.street-cut > :is(.projekt, .kontakt) {
+        display: none;
+    }
+
+    .street-mobil {
+        display: block;
+        position: relative;
+        overflow: hidden;
+        width: 390px;
+        height: 5285px;
+        margin-inline: auto;
+        background: #fff9f2;
+        font-size: 16px;
+        line-height: 21px;
+    }
+
+    .street-mobil .mobillag {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .street-mobil .mobilbillede {
+        overflow: hidden;
+    }
+
+    .street-mobil .mobilbillede img {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .street-mobil .mobilfyld {
+        object-fit: cover;
+    }
+
+    .street-mobil .mobilbillede:not(a) {
+        pointer-events: none;
+    }
+
+    .street-mobil ul {
+        margin: 0;
+        padding-left: 24px;
+    }
+
+    .street-mobil .m-afsnitsafstand {
+        margin-top: 21px;
+    }
+
+    .street-mobil a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    .street-mobil a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+
+    /* Placeringer målt fra mobilframens øverste venstre hjørne på Final. */
+    .street-mobil .m-kork {
+        width: 410.09183px;
+        transform: translate(-10px, -11px);
+        height: 289.93494px;
+    }
+
+    .street-mobil .m-kroellet-papir-1 {
+        width: 695px;
+        transform: translate(-26px, 914px) rotate(-90deg);
+        opacity: 0.8;
+        height: 491px;
+    }
+
+    .street-mobil .m-kroellet-papir-2 {
+        width: 695px;
+        transform: translate(-26px, 1569px) rotate(-90deg);
+        opacity: 0.8;
+        height: 491px;
+    }
+
+    .street-mobil .m-kroellet-papir-3 {
+        width: 695px;
+        transform: translate(-41px, 2230px) rotate(-90deg);
+        opacity: 0.8;
+        height: 491px;
+    }
+
+    .street-mobil .m-kroellet-papir-4 {
+        width: 695px;
+        transform: translate(-67px, 3101px) rotate(-90deg);
+        opacity: 0.8;
+        height: 491px;
+    }
+
+    .street-mobil .m-kroellet-papir-5 {
+        width: 695px;
+        transform: translate(-75px, 3702px) rotate(-90deg);
+        opacity: 0.8;
+        height: 491px;
+    }
+
+    .street-mobil .m-kroellet-papir-6 {
+        width: 695px;
+        transform: translate(-66px, 4370px) rotate(-90deg);
+        opacity: 0.8;
+        height: 491px;
+    }
+
+    .street-mobil .m-kroellet-papir-7 {
+        width: 820px;
+        transform: translate(-28px, 5028px) rotate(-90deg);
+        opacity: 0.8;
+        height: 580px;
+    }
+
+    .street-mobil .m-gul-bund {
+        width: 544.1687px;
+        transform: translate(485.78546px, 5136.1543px) rotate(175.74156deg);
+        height: 384.72726px;
+    }
+
+    .street-mobil .m-gult-hjoerne {
+        width: 309.66196px;
+        transform: translate(-100px, -90px) rotate(-2.73727deg);
+        height: 218.90448px;
+    }
+
+    .street-mobil .m-titel {
+        width: 355px;
+        transform: translate(21px, 151px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 38px;
+        font-size: 24px;
+    }
+
+    .street-mobil .m-navigation {
+        width: 343px;
+        transform: translate(47px, -11px);
+        height: 141.45425px;
+    }
+
+    .street-mobil .m-street-billet {
+        width: 126.89938px;
+        transform: translate(230.43654px, 14.35814px) rotate(90deg);
+        height: 57.34365px;
+    }
+
+    .street-mobil .m-street-billet img {
+        transform: translate(-15.93668px, -27.07921px) scale(0.07885541, 0.07885542);
+    }
+
+    .street-mobil .m-jul-billet {
+        width: 125.83747px;
+        transform: translate(176.27864px, 13.29456px) rotate(90deg);
+        height: 59.46749px;
+    }
+
+    .street-mobil .m-jul-billet img {
+        transform: translate(-14.87476px, -25.48607px) scale(0.07885542, 0.07885541);
+    }
+
+    .street-mobil .m-voksen-billet {
+        width: 124.77554px;
+        transform: translate(342.99994px, 14.35812px) rotate(90deg);
+        height: 57.87461px;
+    }
+
+    .street-mobil .m-voksen-billet img {
+        transform: translate(-15.93668px, -26.01703px) scale(0.07885541, 0.07885541);
+    }
+
+    .street-mobil .m-kulturnat-billet {
+        width: 125.83747px;
+        transform: translate(285.1254px, 13.29457px) rotate(90deg);
+        height: 54.68885px;
+    }
+
+    .street-mobil .m-kulturnat-billet img {
+        transform: translate(-14.99563px, -28.141px) scale(0.07897629, 0.07885541);
+    }
+
+    .street-mobil .m-naal-jul {
+        width: 18.7751px;
+        transform: translate(154.50935px, 15.42168px);
+        height: 13.27399px;
+    }
+
+    .street-mobil .m-naal-voksen {
+        width: 18.7751px;
+        transform: translate(322.82364px, 15.42168px);
+        height: 13.27399px;
+    }
+
+    .street-mobil .m-naal-kulturnat {
+        width: 18.7751px;
+        transform: translate(266.01086px, 15.42168px);
+        height: 13.27399px;
+    }
+
+    .street-mobil .m-naal-street {
+        width: 18.7751px;
+        transform: translate(211.85297px, 15.42168px);
+        height: 13.27399px;
+    }
+
+    .street-mobil .m-kia {
+        width: 75.92725px;
+        transform: translate(43.5387px, -0.00001px);
+        height: 139.11504px;
+    }
+
+    .street-mobil .m-kia img {
+        transform: translate(-66.49837px, -0.1052px) scale(0.1071914, 0.10718199);
+    }
+
+    .street-mobil .m-naal-kia {
+        width: 21.77911px;
+        transform: translate(73.80348px, 11.16745px);
+        height: 15.39783px;
+    }
+
+    .street-mobil .m-returbillet {
+        width: 94.69846px;
+        transform: translate(50.44118px, 15.42171px) rotate(90deg);
+        height: 50.44118px;
+    }
+
+    .street-mobil .m-returbillet img {
+        transform: translate(-6.91141px, -13.11659px) scale(0.05413939, 0.05413939);
+    }
+
+    .street-mobil .m-naal-retur {
+        width: 18.7751px;
+        transform: translate(16.45975px, 12.23101px);
+        height: 13.27399px;
+    }
+
+    .street-mobil .m-trailer-papir {
+        width: 384.34869px;
+        transform: translate(5.9999px, 2706.63376px) rotate(-0.83981deg);
+        height: 100.34719px;
+    }
+
+    .street-mobil .m-trailer-papir img {
+        transform: translate(-28.40015px, -106.44186px) scale(0.22152117, 0.22152116);
+    }
+
+    .street-mobil .m-trailer-tern {
+        width: 383.99185px;
+        transform: translate(383.93076px, 2585.44666px) rotate(-178.97841deg);
+        height: 103.61684px;
+    }
+
+    .street-mobil .m-trailer-tern img {
+        transform: translate(-28.85765px, -105.64855px) scale(0.21983773, 0.21983771);
+    }
+
+    .street-mobil .m-trailer-telefon {
+        width: 208.32024px;
+        transform: translate(1.9991px, 2733.32001px) rotate(-90deg);
+        height: 385.7782px;
+    }
+
+    .street-mobil .m-trailer-telefon img {
+        transform: translate(-208.32024px, -38.94431px) scale(0.32791147, 0.32791146);
+    }
+
+    .street-mobil .m-dinner-tern {
+        width: 441.98087px;
+        transform: translate(-13.45659px, 2354px) rotate(0.26106deg);
+        height: 119.26469px;
+    }
+
+    .street-mobil .m-dinner-tern img {
+        transform: translate(-33.21563px, -121.60321px) scale(0.2530368, 0.25303681);
+    }
+
+    .street-mobil .m-dinner-papir {
+        width: 523px;
+        transform: translate(-41px, 1788px);
+        height: 651px;
+    }
+
+    .street-mobil .m-dinner-papir img {
+        transform: translate(-308.57408px, -82.05504px) scale(0.56869434, 0.56898182);
+    }
+
+    .street-mobil .m-dinner-titel {
+        width: 335px;
+        transform: translate(35px, 1822px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .street-mobil .m-dinner-tekst {
+        width: 335px;
+        transform: translate(35px, 1867px);
+    }
+
+    .street-mobil .m-dinner-naal {
+        width: 42.60538px;
+        transform: translate(185.22197px, 1767px);
+        height: 58.80743px;
+    }
+
+    .street-mobil .m-dinner-naal img {
+        transform: translate(-19.98668px, 0px) scale(0.04158941, 0.04158941);
+    }
+
+    .street-mobil .m-laering-tern {
+        width: 379.98059px;
+        transform: translate(-14.51986px, 4389px) rotate(0.26106deg);
+        height: 102.53444px;
+    }
+
+    .street-mobil .m-laering-tern img {
+        transform: translate(-28.5562px, -104.54492px) scale(0.21754125, 0.21754124);
+    }
+
+    .street-mobil .m-laering-papir {
+        width: 464px;
+        transform: translate(-37px, 3881px);
+        height: 578px;
+    }
+
+    .street-mobil .m-laering-papir img {
+        transform: translate(-273.76362px, -72.85319px) scale(0.50453953, 0.50517895);
+    }
+
+    .street-mobil .m-laering-titel {
+        width: 335px;
+        transform: translate(30px, 3920px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .street-mobil .m-laering-tekst {
+        width: 335px;
+        transform: translate(30px, 3965px);
+    }
+
+    .street-mobil .m-laering-naal {
+        width: 42.60538px;
+        transform: translate(180.22202px, 3865px);
+        height: 58.80743px;
+    }
+
+    .street-mobil .m-laering-naal img {
+        transform: translate(-19.98668px, 0px) scale(0.04158941, 0.04158941);
+    }
+
+    .street-mobil .m-digital-papir {
+        width: 624px;
+        transform: translate(416px, 2812px) rotate(90deg);
+        height: 442px;
+    }
+
+    .street-mobil .m-digital-papir img {
+        transform: translate(-82.90156px, -55.02075px) scale(0.39896506, 0.39819352);
+    }
+
+    .street-mobil .m-digital-titel {
+        width: 335px;
+        transform: translate(30px, 2862px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .street-mobil .m-digital-tekst {
+        width: 335px;
+        transform: translate(30px, 2907px);
+    }
+
+    .street-mobil .m-digital-naal {
+        width: 42.15625px;
+        transform: translate(158.1875px, 2807px);
+        height: 58.1875px;
+    }
+
+    .street-mobil .m-digital-naal img {
+        transform: translate(-19.77599px, 0px) scale(0.04115099, 0.04115099);
+    }
+
+    .street-mobil .m-smiley {
+        width: 96.48437px;
+        transform: translate(294px, 3370px);
+        height: 89.0625px;
+    }
+
+    .street-mobil .m-smiley img {
+        transform: translate(-35.2539px, -15.04414px) scale(0.08164061, 0.08164063);
+    }
+
+    .street-mobil .m-kridt-papir {
+        width: 579px;
+        transform: translate(391px, 838px) rotate(90deg);
+        height: 404px;
+    }
+
+    .street-mobil .m-kridt-papir img {
+        transform: translate(-75.42574px, -50.29046px) scale(0.36385634, 0.36395969);
+    }
+
+    .street-mobil .m-kridt-titel {
+        width: 335px;
+        transform: translate(30px, 885px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .street-mobil .m-kridt-tekst {
+        width: 335px;
+        transform: translate(30px, 930px);
+    }
+
+    .street-mobil .m-kridt-naal {
+        width: 31.81604px;
+        transform: translate(190.07076px, 830px);
+        height: 43.91509px;
+    }
+
+    .street-mobil .m-kridt-naal img {
+        transform: translate(-14.92527px, 0px) scale(0.03105735, 0.03105735);
+    }
+
+    .street-mobil .m-rubin {
+        width: 60.07344px;
+        transform: translate(292px, 1355.30847px) rotate(-27.03825deg);
+        height: 42.47192px;
+    }
+
+    .street-mobil .m-kridtdag {
+        width: 260.20462px;
+        transform: translate(55px, 1457.18354px) rotate(-4.21405deg);
+        height: 311.03528px;
+    }
+
+    .street-mobil .m-kridtdag img {
+        transform: translate(-137.96897px, -31.6191px) scale(0.26383538, 0.26383539);
+    }
+
+    .street-mobil .m-tape-kridt {
+        width: 162.99403px;
+        transform: translate(89px, 1393px);
+        height: 115.23677px;
+    }
+
+    .street-mobil .m-smaragd {
+        width: 93.60395px;
+        transform: translate(260.05322px, 1694px) rotate(21.313deg);
+        height: 66.17799px;
+    }
+
+    .street-mobil .m-promovering {
+        width: 299.73138px;
+        transform: translate(44.18518px, 3469.04348px) rotate(3.104deg);
+        height: 354.30673px;
+    }
+
+    .street-mobil .m-promovering img {
+        transform: translate(-152.46453px, -32.91934px) scale(0.29713258, 0.29713253);
+    }
+
+    .street-mobil .m-tape-promovering {
+        width: 161.83905px;
+        transform: matrix(0.97713906, 0.21260118, -0.21219587, 0.97722715, 93.26305008, 3407);
+        height: 114.34323px;
+    }
+
+    .street-mobil .m-blomst {
+        width: 115.21466px;
+        transform: translate(247.61903px, 3715.4101px) rotate(21.24998deg);
+        height: 144.66805px;
+    }
+
+    .street-mobil .m-blomst img {
+        transform: translate(-59.77302px, -12.25953px) scale(0.11781349, 0.1178135);
+    }
+
+    .street-mobil .m-intro-tern {
+        width: 340.71536px;
+        transform: translate(-54.20106px, 731px) rotate(1.12117deg);
+        height: 91.93907px;
+    }
+
+    .street-mobil .m-intro-tern img {
+        transform: translate(-25.60535px, -93.7418px) scale(0.19506167, 0.19506167);
+    }
+
+    .street-mobil .m-intro-papir {
+        width: 271px;
+        transform: translate(-13.00002px, 260px);
+        height: 539px;
+    }
+
+    .street-mobil .m-intro-papir img {
+        transform: translate(-257.34636px, -68.26728px) scale(0.47428293, 0.47335604);
+    }
+
+    .street-mobil .m-intro-titel {
+        width: 335px;
+        transform: translate(14.99975px, 292px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .street-mobil .m-intro-tekst {
+        width: 234px;
+        transform: translate(14.99975px, 337px);
+    }
+
+    .street-mobil .m-intro-naal {
+        width: 34.20037px;
+        transform: translate(164.85538px, 237px);
+        height: 47.20614px;
+    }
+
+    .street-mobil .m-intro-naal img {
+        transform: translate(-16.04379px, 0px) scale(0.03338482, 0.03338482);
+    }
+
+    .street-mobil .m-pow {
+        width: 91.0019px;
+        transform: matrix(0.98865956, 0.15017401, -0.15004697, 0.98867887, 199.45524597, 735);
+        height: 96.33812px;
+    }
+
+    .street-mobil .m-pow img {
+        transform: translate(-33.45658px, -8.03621px) scale(0.07761927, 0.07760571);
+    }
+
+    .street-mobil .m-trailer-tekst {
+        width: 339px;
+        transform: translate(25px, 2727px);
+        font-weight: 700;
+    }
+
+    .street-mobil .m-aftermovie-papir {
+        width: 311.15741px;
+        transform: translate(57px, 4946.62622px) rotate(-3.80103deg);
+        height: 81.23814px;
+    }
+
+    .street-mobil .m-aftermovie-papir img {
+        transform: translate(-22.99193px, -86.17221px) scale(0.17933703, 0.17933704);
+    }
+
+    .street-mobil .m-aftermovie-telefon {
+        width: 251.32442px;
+        transform: translate(45px, 4493.25082px) rotate(-4.16454deg);
+        height: 465.41559px;
+    }
+
+    .street-mobil .m-aftermovie-telefon img {
+        transform: translate(-251.32442px, -46.9837px) scale(0.39560324, 0.39560324);
+    }
+
+    .street-mobil .m-aftermovie-tekst {
+        width: 198px;
+        transform: translate(115px, 4958.40845px) rotate(-3.59366deg);
+        font-weight: 700;
+    }
+
+    .street-mobil .m-filmstrimmel-bag {
+        width: 78.14514px;
+        transform: translate(259.08324px, 169.74058px) rotate(-8.84698deg);
+        height: 375.18073px;
+    }
+
+    .street-mobil .m-filmstrimmel-bag img {
+        transform: translate(-274.94992px, -23.52757px) scale(0.29908029, 0.29831382);
+    }
+
+    .street-mobil .m-filmstrimmel-front {
+        width: 72.26325px;
+        transform: translate(249px, 168.22554px);
+        height: 366.35788px;
+    }
+
+    .street-mobil .m-filmstrimmel-front img {
+        transform: translate(-260.62156px, -26.67654px) scale(0.29616087, 0.29640604);
+    }
+
+    .street-mobil .m-film-naal {
+        width: 29.8296px;
+        transform: translate(280.09px, 151px);
+        height: 41.17325px;
+    }
+
+    .street-mobil .m-film-naal img {
+        transform: translate(-13.99341px, 0px) scale(0.02911828, 0.02911828);
+    }
+
+    .street-mobil .m-kontakt {
+        width: 390px;
+        transform: translate(0px, 5048px);
+        height: 237px;
+        background: #9cb7e7;
+        overflow: hidden;
+    }
+
+    .street-mobil .m-kontaktkant {
+        width: 390px;
+        transform: translate(0px, 0px);
+        height: 18px;
+        background: #f7c9d4;
+    }
+
+    .street-mobil .m-kontaktkort {
+        width: 362px;
+        transform: translate(13px, 36px);
+        height: 165px;
+        background: #fffef6;
+        overflow: hidden;
+        box-shadow: inset 0 0 0 1px #e0cfc4a6;
+    }
+
+    .street-mobil .m-kontakttitel {
+        width: 304px;
+        transform: translate(28px, 33px);
+        line-height: 27px;
+        font-size: 21px;
+        font-weight: 700;
+    }
+
+    .street-mobil .m-kontakttekst {
+        width: 304px;
+        transform: translate(28px, 80px);
+        line-height: 20px;
+        font-size: 15px;
+    }
+
+    .street-mobil .m-kontaktmail {
+        width: 304px;
+        transform: translate(28px, 120px);
+        line-height: 20px;
+        font-size: 15px;
+        font-weight: 700;
+    }
+}
+
+@media (width < 390px) {
+    .street-mobil {
+        zoom: calc(100vw / 390px);
+    }
+}
+
+@media (900px <= width < 1280px) {
+    body.street-cut {
+        width: 100%;
+    }
+
+    body.street-cut > :is(.projekt, .kontakt) {
+        width: 1280px;
+        zoom: calc(100vw / 1280px);
+    }
+}

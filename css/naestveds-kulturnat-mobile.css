@@ -1,0 +1,703 @@
+.kulturnat-mobil {
+    display: none;
+}
+
+@media (width < 900px) {
+    body.naestveds-kulturnat {
+        width: 100%;
+    }
+
+    body.naestveds-kulturnat > :is(.projekt, .kontakt) {
+        display: none;
+    }
+
+    .kulturnat-mobil {
+        display: block;
+        position: relative;
+        overflow: hidden;
+        width: 390px;
+        height: 5699px;
+        margin-inline: auto;
+        background: #fff9f2;
+        font-size: 16px;
+        line-height: 21px;
+    }
+
+    .kulturnat-mobil .mobillag {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .kulturnat-mobil .mobilbillede {
+        overflow: hidden;
+    }
+
+    .kulturnat-mobil .mobilbillede img {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .kulturnat-mobil .mobilfyld {
+        object-fit: cover;
+    }
+
+    .kulturnat-mobil .mobilbillede:not(a) {
+        pointer-events: none;
+    }
+
+    .kulturnat-mobil ul {
+        margin: 0;
+        padding-left: 24px;
+    }
+
+    .kulturnat-mobil .m-afsnitsafstand {
+        margin-top: 21px;
+    }
+
+    .kulturnat-mobil a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    .kulturnat-mobil a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+
+    /* Teksten ligger over papirknappen. Klik på teksten rammer linket nedenunder. */
+    .kulturnat-mobil .m-webtekst {
+        pointer-events: none;
+    }
+
+    .kulturnat-mobil .m-webtekst p:not(.m-cta-tekst) {
+        pointer-events: auto;
+    }
+
+    /* Placeringer målt fra mobilframens øverste venstre hjørne på Final. */
+    .kulturnat-mobil .m-kork {
+        width: 416px;
+        transform: translate(-13px, -13px);
+        height: 294px;
+    }
+
+    .kulturnat-mobil .m-moenster-1 {
+        width: 641.54999px;
+        transform: translate(-1px, 880.54999px) rotate(-90deg);
+        opacity: 0.5;
+        height: 453.60001px;
+    }
+
+    .kulturnat-mobil .m-moenster-2 {
+        width: 641.54999px;
+        transform: translate(-1px, 1522.55005px) rotate(-90deg);
+        opacity: 0.5;
+        height: 453.60001px;
+    }
+
+    .kulturnat-mobil .m-moenster-3 {
+        width: 641.54999px;
+        transform: translate(0px, 2164.55005px) rotate(-90deg);
+        opacity: 0.5;
+        height: 453.60001px;
+    }
+
+    .kulturnat-mobil .m-moenster-4 {
+        width: 641.54999px;
+        transform: translate(-20px, 3047.55005px) rotate(-90deg);
+        opacity: 0.5;
+        height: 453.60001px;
+    }
+
+    .kulturnat-mobil .m-moenster-5 {
+        width: 641.54999px;
+        transform: translate(-1px, 4227.5498px) rotate(-90deg);
+        opacity: 0.5;
+        height: 453.60001px;
+    }
+
+    .kulturnat-mobil .m-moenster-6 {
+        width: 641.54999px;
+        transform: translate(-1px, 4879.5498px) rotate(-90deg);
+        opacity: 0.5;
+        height: 453.60001px;
+    }
+
+    .kulturnat-mobil .m-moenster-7 {
+        width: 641.54999px;
+        transform: translate(0px, 5590.5498px) rotate(-90deg);
+        opacity: 0.5;
+        height: 453.60001px;
+    }
+
+    .kulturnat-mobil .m-titel {
+        width: 197px;
+        transform: translate(16px, 169px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 35px;
+        font-size: 24px;
+    }
+
+    .kulturnat-mobil .m-papir-bund {
+        width: 440px;
+        transform: translate(34px, 5512.64209px) rotate(-43.10031deg);
+        height: 242.47906px;
+    }
+
+    .kulturnat-mobil .m-papir-bund img {
+        transform: translate(-28.77916px, -56.75042px) scale(0.24914768, 0.24914768);
+    }
+
+    .kulturnat-mobil .m-program {
+        width: 213.08267px;
+        transform: translate(60.4941px, 768.91114px) rotate(7.01127deg);
+        height: 258.00839px;
+    }
+
+    .kulturnat-mobil .m-program img {
+        transform: translate(-108.62103px, -21.22854px) scale(0.21189674, 0.21191584);
+    }
+
+    .kulturnat-mobil .m-tape-program {
+        width: 163.55365px;
+        transform: translate(90.89531px, 758px) rotate(5.45939deg);
+        height: 58.55593px;
+    }
+
+    .kulturnat-mobil .m-tape-program img {
+        transform: translate(-0.09472px, -28.94144px) scale(0.08187155, 0.08187111);
+    }
+
+    .kulturnat-mobil .m-open-mic {
+        width: 206.32829px;
+        transform: translate(165.31097px, 4397.57351px) rotate(7.7206deg);
+        height: 247.95558px;
+    }
+
+    .kulturnat-mobil .m-open-mic img {
+        transform: translate(-111.38804px, -25.33853px) scale(0.21183734, 0.21183705);
+    }
+
+    .kulturnat-mobil .m-tape-open-mic {
+        width: 128.39008px;
+        transform: translate(209.96747px, 4395px) rotate(6.57482deg);
+        height: 45.96676px;
+    }
+
+    .kulturnat-mobil .m-tape-open-mic img {
+        transform: translate(-0.07436px, -22.7192px) scale(0.0642694, 0.06426932);
+    }
+
+    .kulturnat-mobil .m-intro-tern {
+        width: 462.21411px;
+        transform: translate(-45.99996px, 443.20575px) rotate(-7.10942deg);
+        height: 141.28815px;
+    }
+
+    .kulturnat-mobil .m-intro-tern img {
+        transform: translate(-30.27603px, -113.14455px) scale(0.26138309, 0.26138305);
+    }
+
+    .kulturnat-mobil .m-intro-papir {
+        width: 601px;
+        transform: translate(-45.68408px, 449.30664px);
+        height: 307px;
+    }
+
+    .kulturnat-mobil .m-intro-papir img {
+        transform: translate(-354.73661px, -94.32457px) scale(0.65377074, 0.65403378);
+    }
+
+    .kulturnat-mobil .m-intro-titel {
+        width: 345px;
+        transform: translate(23.78661px, 496.31773px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .kulturnat-mobil .m-intro-tekst {
+        width: 345px;
+        transform: translate(23.87524px, 529.26382px);
+    }
+
+    .kulturnat-mobil .m-stjerner {
+        width: 114.64305px;
+        transform: translate(278.31592px, 717.30679px);
+        height: 81.05264px;
+    }
+
+    .kulturnat-mobil .m-intro-naal {
+        width: 70px;
+        transform: translate(161.31592px, 441.30664px);
+        height: 49px;
+    }
+
+    .kulturnat-mobil .m-rolle-tern {
+        width: 515.21368px;
+        transform: translate(-73px, 1358.6163px) rotate(-2.96126deg);
+        height: 157.48891px;
+    }
+
+    .kulturnat-mobil .m-rolle-tern img {
+        transform: translate(-33.74762px, -126.11824px) scale(0.29135447, 0.29135446);
+    }
+
+    .kulturnat-mobil .m-rolle-papir {
+        width: 515px;
+        transform: translate(-86px, 1055px);
+        height: 387px;
+    }
+
+    .kulturnat-mobil .m-rolle-papir img {
+        transform: translate(-303.97563px, -80.82938px) scale(0.56021952, 0.56045993);
+    }
+
+    .kulturnat-mobil .m-rolle-titel {
+        width: 345px;
+        transform: translate(27px, 1105px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .kulturnat-mobil .m-rolle-tekst {
+        width: 345px;
+        transform: translate(24px, 1135px);
+    }
+
+    .kulturnat-mobil .m-rolle-naal {
+        width: 76px;
+        transform: translate(163px, 1051px);
+        height: 54px;
+    }
+
+    .kulturnat-mobil .m-ideer-baggrund {
+        width: 465.77661px;
+        transform: translate(9.20159px, 2367px) rotate(16.89464deg);
+        height: 286.59674px;
+    }
+
+    .kulturnat-mobil .m-ideer-baggrund img {
+        transform: translate(0px, 0px) scale(0.25671695, 0.25671696);
+    }
+
+    .kulturnat-mobil .m-ideer-papir {
+        width: 658.69049px;
+        transform: translate(-57.98582px, 1855px) rotate(2.19174deg);
+        height: 758.66199px;
+    }
+
+    .kulturnat-mobil .m-ideer-papir img {
+        transform: translate(-388.78808px, -103.34305px) scale(0.71652674, 0.71656666);
+    }
+
+    .kulturnat-mobil .m-ideer-tekst {
+        width: 345px;
+        transform: translate(26.91303px, 1947px);
+    }
+
+    .kulturnat-mobil .m-ideer-naal {
+        width: 73px;
+        transform: translate(170.91302px, 1849px);
+        height: 52px;
+    }
+
+    .kulturnat-mobil .m-diamant {
+        width: 85px;
+        transform: translate(286.91296px, 2593px);
+        height: 60px;
+    }
+
+    .kulturnat-mobil .m-ideer-titel {
+        width: 345px;
+        transform: translate(30.91303px, 1918px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .kulturnat-mobil .m-web-papir {
+        width: 983px;
+        transform: translate(618.00006px, 2675px) rotate(90deg);
+        height: 685px;
+    }
+
+    .kulturnat-mobil .m-web-papir img {
+        transform: translate(-128.17231px, -85.26971px) scale(0.61683128, 0.61710986);
+    }
+
+    .kulturnat-mobil .m-markedsfoering-tern {
+        width: 478.56979px;
+        transform: translate(-46.62355px, 3967px) rotate(3.28256deg);
+        height: 146.2877px;
+    }
+
+    .kulturnat-mobil .m-markedsfoering-tern img {
+        transform: translate(-31.34737px, -117.14823px) scale(0.27063227, 0.27063223);
+    }
+
+    .kulturnat-mobil .m-markedsfoering-papir {
+        width: 462.08594px;
+        transform: translate(459.02301px, 3621.39258px) rotate(94.27296deg);
+        height: 461.59137px;
+    }
+
+    .kulturnat-mobil .m-markedsfoering-papir img {
+        transform: translate(-86.47834px, -57.45951px) scale(0.41617841, 0.41584319);
+    }
+
+    .kulturnat-mobil .m-tape-markedsfoering {
+        width: 174.6492px;
+        transform: matrix(0.97426474, 0.22540687, -0.22483699, 0.97439641, 179.15936279, 3564);
+        height: 76.3195px;
+    }
+
+    .kulturnat-mobil .m-tape-markedsfoering img {
+        transform: translate(-12.73484px, -33.40795px) scale(0.10005944, 0.09994219);
+    }
+
+    .kulturnat-mobil .m-digital-titel {
+        width: 345px;
+        transform: matrix(1, 0, -0.01116103, 0.99993771, 20.73661804, 2763);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .kulturnat-mobil .m-link-papir {
+        width: 151.52353px;
+        transform: translate(10.52242px, 3534.58466px) rotate(1.05711deg);
+        height: 39.56033px;
+    }
+
+    .kulturnat-mobil .m-link-papir img {
+        transform: translate(-11.19632px, -41.96306px) scale(0.0873313, 0.0873313);
+    }
+
+    .kulturnat-mobil .m-webtekst {
+        width: 345px;
+        transform: translate(25.99999px, 2829px);
+    }
+
+    .kulturnat-mobil .m-markedsfoering {
+        width: 345px;
+        transform: translate(32.99999px, 3678px);
+    }
+
+    .kulturnat-mobil .m-digital-naal {
+        width: 102px;
+        transform: translate(193px, 2691px);
+        height: 72px;
+    }
+
+    .kulturnat-mobil .m-papir-top {
+        width: 360px;
+        transform: translate(-95px, 30px) rotate(-36.79981deg);
+        height: 198.39195px;
+    }
+
+    .kulturnat-mobil .m-papir-top img {
+        transform: translate(-23.54659px, -46.43216px) scale(0.2038481, 0.20384809);
+    }
+
+    .kulturnat-mobil .m-laering-baggrund {
+        width: 454.03799px;
+        transform: translate(-30.53529px, 5104.99902px) rotate(4.62701deg);
+        height: 279.37387px;
+    }
+
+    .kulturnat-mobil .m-laering-baggrund img {
+        transform: translate(0px, 0px) scale(0.25024711, 0.25024712);
+    }
+
+    .kulturnat-mobil .m-laering-papir {
+        width: 514.48657px;
+        transform: translate(-105.99995px, 4714.32114px) rotate(-4.83012deg);
+        height: 708.59698px;
+    }
+
+    .kulturnat-mobil .m-laering-papir img {
+        transform: translate(-303.67259px, -80.71866px) scale(0.55966101, 0.5596922);
+    }
+
+    .kulturnat-mobil .m-laering-titel {
+        width: 345px;
+        transform: translate(42.92804px, 4772.99778px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .kulturnat-mobil .m-laering-tekst {
+        width: 345px;
+        transform: translate(42.92897px, 4805.99776px);
+    }
+
+    .kulturnat-mobil .m-laering-naal {
+        width: 78.05633px;
+        transform: translate(140.41859px, 4710.00491px);
+        height: 55.18583px;
+    }
+
+    .kulturnat-mobil .m-stjerne {
+        width: 132.15033px;
+        transform: matrix(0.98806733, 0.15402229, -0.15532629, 0.98786324, 256.90924072, 5251.99902344);
+        height: 141.51678px;
+    }
+
+    .kulturnat-mobil .m-stjerne img {
+        transform: translate(-48.44441px, -11.17238px) scale(0.11451958, 0.11456823);
+    }
+
+    .kulturnat-mobil .m-aeble {
+        width: 113.35332px;
+        transform: translate(10px, 4400.67188px) rotate(-8.96898deg);
+        height: 99.66331px;
+    }
+
+    .kulturnat-mobil .m-aeble img {
+        transform: translate(-25.18963px, -8.82212px) scale(0.08296149, 0.08296149);
+    }
+
+    .kulturnat-mobil .m-erfaringer-papir {
+        width: 287.54895px;
+        transform: translate(34.92506px, 4303.99976px) rotate(0.70573deg);
+        height: 75.07436px;
+    }
+
+    .kulturnat-mobil .m-erfaringer-papir img {
+        transform: translate(-21.24746px, -79.63407px) scale(0.16573019, 0.1657302);
+    }
+
+    .kulturnat-mobil .m-telefon-erfaringer {
+        width: 210.02515px;
+        transform: translate(0px, 4343.02515px) rotate(-90deg);
+        height: 388.93546px;
+    }
+
+    .kulturnat-mobil .m-telefon-erfaringer img {
+        transform: translate(-210.02515px, -39.26303px) scale(0.33059513, 0.33059513);
+    }
+
+    .kulturnat-mobil .m-erfaringer-tekst {
+        width: 261px;
+        transform: translate(47px, 4334.00049px);
+        font-weight: 700;
+    }
+
+    .kulturnat-mobil .m-telefon-aftermovie {
+        width: 195px;
+        transform: translate(24.97294px, 1493px) rotate(3.01173deg);
+        height: 361.11111px;
+    }
+
+    .kulturnat-mobil .m-telefon-aftermovie img {
+        transform: translate(-195px, -36.45417px) scale(0.30694443, 0.30694444);
+    }
+
+    .kulturnat-mobil .m-aftermovie-papir {
+        width: 174.17906px;
+        transform: matrix(0.99963629, 0.02696998, -0.02704133, 0.99963433, 210.23002625, 1579.52734375);
+        height: 45.48215px;
+    }
+
+    .kulturnat-mobil .m-aftermovie-papir img {
+        transform: translate(-12.87038px, -48.24454px) scale(0.10038892, 0.10040399);
+    }
+
+    .kulturnat-mobil .m-aftermovie-tekst {
+        width: 155px;
+        transform: translate(219.7155px, 1591px) rotate(1.70817deg);
+        line-height: 24px;
+        font-size: 18.17901px;
+        font-weight: 700;
+    }
+
+    .kulturnat-mobil .m-promovering {
+        width: 162.56778px;
+        transform: translate(203px, 243.55307px) rotate(-5.12343deg);
+        height: 202.47963px;
+    }
+
+    .kulturnat-mobil .m-promovering img {
+        transform: translate(-96.30262px, -20.12955px) scale(0.1722766, 0.17222641);
+    }
+
+    .kulturnat-mobil .m-tape-promovering {
+        width: 118.27536px;
+        transform: translate(222.95592px, 222.4458px) rotate(-5.06684deg);
+        height: 42.3455px;
+    }
+
+    .kulturnat-mobil .m-tape-promovering img {
+        transform: translate(-0.0685px, -20.92939px) scale(0.05920618, 0.05920618);
+    }
+
+    .kulturnat-mobil .m-street-billet {
+        width: 131.42531px;
+        transform: translate(278.29698px, 7.18541px) rotate(90deg);
+        height: 59.38884px;
+    }
+
+    .kulturnat-mobil .m-street-billet img {
+        transform: translate(-16.50507px, -28.045px) scale(0.08166783, 0.08166783);
+    }
+
+    .kulturnat-mobil .m-jul-billet {
+        width: 130.32553px;
+        transform: translate(224.22128px, 3.62783px) rotate(90deg);
+        height: 61.58843px;
+    }
+
+    .kulturnat-mobil .m-jul-billet img {
+        transform: translate(-15.40528px, -26.39504px) scale(0.08166784, 0.08166783);
+    }
+
+    .kulturnat-mobil .m-voksen-billet {
+        width: 129.22572px;
+        transform: translate(389.72458px, 4.74747px) rotate(90deg);
+        height: 59.93874px;
+    }
+
+    .kulturnat-mobil .m-voksen-billet img {
+        transform: translate(-16.50507px, -26.94494px) scale(0.08166783, 0.08166782);
+    }
+
+    .kulturnat-mobil .m-kulturnat-billet {
+        width: 130.32552px;
+        transform: translate(332.89362px, 3.62783px) rotate(90deg);
+        height: 56.63936px;
+    }
+
+    .kulturnat-mobil .m-kulturnat-billet img {
+        transform: translate(-15.53046px, -29.14466px) scale(0.08179301, 0.08166783);
+    }
+
+    .kulturnat-mobil .m-naal-jul {
+        width: 19.44472px;
+        transform: translate(201.04285px, 3.78004px);
+        height: 13.74742px;
+    }
+
+    .kulturnat-mobil .m-naal-voksen {
+        width: 19.44472px;
+        transform: translate(369.22205px, 3.78004px);
+        height: 13.74742px;
+    }
+
+    .kulturnat-mobil .m-naal-kulturnat {
+        width: 19.44472px;
+        transform: translate(312.45474px, 3.78004px);
+        height: 13.74742px;
+    }
+
+    .kulturnat-mobil .m-naal-street {
+        width: 19.44472px;
+        transform: translate(258.34032px, 3.78004px);
+        height: 13.74742px;
+    }
+
+    .kulturnat-mobil .m-kia {
+        width: 78.63422px;
+        transform: translate(89.11929px, -13px);
+        height: 144.07478px;
+    }
+
+    .kulturnat-mobil .m-kia img {
+        transform: translate(-68.86919px, -0.10895px) scale(0.11101302, 0.11100325);
+    }
+
+    .kulturnat-mobil .m-naal-kia {
+        width: 22.55588px;
+        transform: translate(120.347px, -0.73981px);
+        height: 15.947px;
+    }
+
+    .kulturnat-mobil .m-returbillet {
+        width: 97.88161px;
+        transform: translate(99.13654px, 5.31504px) rotate(90deg);
+        height: 52.13668px;
+    }
+
+    .kulturnat-mobil .m-returbillet img {
+        transform: translate(-7.14373px, -13.55748px) scale(0.0559592, 0.0559592);
+    }
+
+    .kulturnat-mobil .m-naal-retur {
+        width: 19.44472px;
+        transform: translate(63.10413px, 0.36005px);
+        height: 13.74742px;
+    }
+
+    .kulturnat-mobil .m-kontakt {
+        width: 390px;
+        transform: translate(0px, 5462px);
+        height: 237px;
+        background: #9cb7e7;
+        overflow: hidden;
+    }
+
+    .kulturnat-mobil .m-kontaktkant {
+        width: 390px;
+        transform: translate(0px, 0px);
+        height: 18px;
+        background: #f7c9d4;
+    }
+
+    .kulturnat-mobil .m-kontaktkort {
+        width: 362px;
+        transform: translate(13px, 36px);
+        height: 165px;
+        background: #fffef6;
+        overflow: hidden;
+        box-shadow: inset 0 0 0 1px #e0cfc4a6;
+    }
+
+    .kulturnat-mobil .m-kontakttitel {
+        width: 304px;
+        transform: translate(28px, 33px);
+        line-height: 27px;
+        font-size: 21px;
+        font-weight: 700;
+    }
+
+    .kulturnat-mobil .m-kontakttekst {
+        width: 304px;
+        transform: translate(28px, 80px);
+        line-height: 20px;
+        font-size: 15px;
+    }
+
+    .kulturnat-mobil .m-kontaktmail {
+        width: 304px;
+        transform: translate(28px, 120px);
+        line-height: 20px;
+        font-size: 15px;
+        font-weight: 700;
+    }
+}
+
+@media (width < 390px) {
+    .kulturnat-mobil {
+        zoom: calc(100vw / 390px);
+    }
+}
+
+@media (900px <= width < 1280px) {
+    body.naestveds-kulturnat {
+        width: 100%;
+    }
+
+    body.naestveds-kulturnat > :is(.projekt, .kontakt) {
+        width: 1280px;
+        zoom: calc(100vw / 1280px);
+    }
+}

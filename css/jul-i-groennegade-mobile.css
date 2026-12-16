@@ -1,0 +1,224 @@
+.jul-mobil {
+    display: none;
+}
+
+@media (width < 900px) {
+    body.jul-i-groennegade {
+        width: 100%;
+    }
+
+    body.jul-i-groennegade > .projekt,
+    body.jul-i-groennegade > .kontakt {
+        display: none;
+    }
+
+    .jul-mobil {
+        display: block;
+        position: relative;
+        overflow: hidden;
+        width: 390px;
+        height: 4908px;
+        margin-inline: auto;
+        background: #fff9f2;
+        font-size: 16px;
+        line-height: 21px;
+    }
+
+    .jul-mobil .mobillag {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .jul-mobil .mobilbillede {
+        overflow: hidden;
+        object-fit: cover;
+    }
+
+    .jul-mobil .mobilbillede img {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .jul-mobil :is(h1, h2:not(.kontakttitel)) {
+        font-family: "Oi", serif;
+        font-weight: 400;
+    }
+
+    .jul-mobil .mobillag > * + * {
+        margin-top: 21px;
+    }
+
+    .jul-mobil .mobil-opgaver ul {
+        margin: 0;
+        padding-left: 24px;
+    }
+
+    .jul-mobil .mobil-julekontakt {
+        position: absolute;
+        inset: 4671px 0 0;
+        overflow: hidden;
+    }
+
+    .jul-mobil .kontaktkort-mobil {
+        box-shadow: inset 0 0 0 1px #e0cfc4a6;
+    }
+
+    .jul-mobil a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    .jul-mobil a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+
+    /* Teksten ligger over papirknapperne uden at blokere klik. */
+    .jul-mobil :is(.webdesign, .mobil-cta-label, .udendoers-tekst) {
+        pointer-events: none;
+    }
+
+    .jul-mobil .webdesign p {
+        pointer-events: auto;
+    }
+
+    .jul-mobil .mobil-cta-label {
+        font-weight: 700;
+        white-space: nowrap;
+    }
+
+    .jul-mobil .indendoers-tekst { transform: translate(10px, 2544px); }
+    .jul-mobil .inspiration-tekst { transform: translate(10px, 2586px); }
+    .jul-mobil .om-tekst { transform: translate(239px, 2586px); }
+
+    /* Mobilframens lag i den rækkefølge, de er placeret på Final. */
+    .jul-mobil .striber-1 { width: 548.37347px; transform: translate(387.69604px, 237.65625px) rotate(89.73793deg); height: 387.70004px; opacity: 0.2; }
+    .jul-mobil .striber-2 { width: 548.37347px; transform: translate(390.13354px, 786.09375px) rotate(89.73793deg); height: 387.70004px; opacity: 0.2; }
+    .jul-mobil .striber-3 { width: 548.37347px; transform: translate(393.69604px, 1334px) rotate(89.73793deg); height: 387.70004px; opacity: 0.2; }
+    .jul-mobil .striber-4 { width: 548.37347px; transform: translate(389.69604px, 2639px) rotate(89.73793deg); height: 387.70004px; opacity: 0.2; }
+    .jul-mobil .striber-5 { width: 548.37347px; transform: translate(392.69604px, 3187px) rotate(89.73793deg); height: 387.70004px; opacity: 0.2; }
+    .jul-mobil .striber-6 { width: 548.37347px; transform: translate(387.69604px, 3735px) rotate(89.73793deg); height: 387.70004px; opacity: 0.2; }
+    .jul-mobil .striber-7 { width: 548.37347px; transform: translate(390.69604px, 4283px) rotate(89.73793deg); height: 387.70004px; opacity: 0.2; }
+    .jul-mobil .kork { width: 411.13422px; transform: translate(399.86084px, 249.84375px) rotate(-180deg); height: 290.67188px; }
+    .jul-mobil .tern-bund { width: 461.98724px; transform: translate(-36px, 4378px); height: 326.625px; }
+    .jul-mobil .tern-hjoerne img { transform: matrix(0, 0.20855628, -0.20855628, 0, 294.89857686, -104.30962575); }
+    .jul-mobil .tern-hjoerne { width: 204.15045px; transform: translate(-11.43213px, -119.4375px) rotate(29.5874deg); height: 208.4933px; }
+    .jul-mobil .titel { width: 373.24219px; transform: translate(8px, 152px); font-size: 24px; line-height: 38px; text-align: center; }
+    .jul-mobil .promo-papir img { transform: translate(-18.17734px, -67.88709px) scale(0.14178325, 0.14128302); }
+    .jul-mobil .promo-papir { width: 246px; transform: translate(132px, 4393px); height: 64px; }
+    .jul-mobil .promo-tekst { width: 162px; transform: translate(196px, 4401px); font-size: 16px; line-height: 21px; font-weight: 700; }
+    .jul-mobil .telefon img { transform: translate(-172.05769px, -32.16535px) scale(0.27083155, 0.27083259); }
+    .jul-mobil .telefon { width: 172.05769px; transform: translate(18px, 4333.49512px) rotate(-4.16456deg); height: 318.62659px; }
+    .jul-mobil .street-billet img { transform: translate(-16.50507px, -28.045px) scale(0.08166783, 0.08166783); }
+    .jul-mobil .street-billet { width: 131.42531px; transform: translate(278.297px, 7.18555px) rotate(90deg); height: 59.38884px; }
+    .jul-mobil .jul-billet img { transform: translate(-15.40528px, -26.39504px) scale(0.08166784, 0.08166783); }
+    .jul-mobil .jul-billet { width: 130.32553px; transform: translate(224.22131px, 3.62793px) rotate(90deg); height: 61.58843px; }
+    .jul-mobil .voksen-billet img { transform: translate(-16.50507px, -26.94494px) scale(0.08166783, 0.08166782); }
+    .jul-mobil .voksen-billet { width: 129.22572px; transform: translate(389.72461px, 4.74756px) rotate(90deg); height: 59.93874px; }
+    .jul-mobil .kulturnat-billet img { transform: translate(-15.53046px, -29.14466px) scale(0.08179301, 0.08166783); }
+    .jul-mobil .kulturnat-billet { width: 130.32552px; transform: translate(332.89355px, 3.62793px) rotate(90deg); height: 56.63936px; }
+    .jul-mobil .naal-jul { width: 19.44472px; transform: translate(201.04285px, 3.78027px); height: 13.74742px; }
+    .jul-mobil .naal-voksen { width: 19.44472px; transform: translate(369.22205px, 3.78027px); height: 13.74742px; }
+    .jul-mobil .naal-kulturnat { width: 19.44472px; transform: translate(312.45471px, 3.78027px); height: 13.74742px; }
+    .jul-mobil .naal-street { width: 19.44472px; transform: translate(258.34033px, 3.78027px); height: 13.74742px; }
+    .jul-mobil .kia img { transform: translate(-68.86919px, -0.10895px) scale(0.11101302, 0.11100325); }
+    .jul-mobil .kia { width: 78.63422px; transform: translate(89.11926px, -13px); height: 144.07478px; }
+    .jul-mobil .naal-kia { width: 22.55588px; transform: translate(120.34705px, -0.73975px); height: 15.947px; }
+    .jul-mobil .returbillet img { transform: translate(-7.14373px, -13.55748px) scale(0.0559592, 0.0559592); }
+    .jul-mobil .returbillet { width: 97.88161px; transform: translate(99.1366px, 5.31494px) rotate(90deg); height: 52.13668px; }
+    .jul-mobil .naal-retur { width: 19.44472px; transform: translate(63.10413px, 0.35986px); height: 13.74742px; }
+    .jul-mobil .julemand img { transform: translate(-80.3203px, -18.33259px) scale(0.15743428, 0.15743279); }
+    .jul-mobil .julemand { width: 154.80997px; transform: translate(48.43262px, 507.65234px) rotate(3.19625deg); height: 187.10876px; }
+    .jul-mobil .tape-julemand img { transform: translate(-7.76529px, -22.65586px) scale(0.05730143, 0.05730091); }
+    .jul-mobil .tape-julemand { width: 100.22427px; transform: translate(79.12048px, 490px) rotate(8.8412deg); height: 36.09577px; }
+    .jul-mobil .intro-papir img { transform: translate(-390.38471px, -244.44087px) scale(0.50953755, 0.50871739); }
+    .jul-mobil .intro-papir { width: 559.01001px; transform: translate(-16.0376px, 277px) rotate(2.72664deg); height: 230.44463px; }
+    .jul-mobil .intro-titel { width: 204.3391px; transform: translate(26.85901px, 320px) rotate(2deg); font-size: 19px; line-height: 30px; }
+    .jul-mobil .intro-tekst { width: 349.48666px; transform: translate(22.69861px, 345.37891px) rotate(2deg); font-size: 16px; line-height: 21px; }
+    .jul-mobil .intro-naal img { transform: translate(-21.75px, -0.0628px) scale(0.03625, 0.03615672); }
+    .jul-mobil .intro-naal { width: 29px; transform: translate(229px, 301px); height: 51px; }
+    .jul-mobil .gult-papir img { transform: translate(0px, 0px) scale(0.10187173, 0.10187174); }
+    .jul-mobil .gult-papir { width: 184.83185px; transform: translate(291.54712px, 164px) rotate(16.95065deg); height: 113.72879px; }
+    .jul-mobil .kamera img { transform: translate(-11.58318px, -25.28824px) scale(0.1119204, 0.1119204); }
+    .jul-mobil .kamera { width: 199.85869px; transform: translate(155.19995px, 189px) rotate(3.80507deg); height: 108.49471px; }
+    .jul-mobil .ideer-papir img { transform: translate(-270.23705px, -71.8312px) scale(0.49804016, 0.49806779); }
+    .jul-mobil .ideer-papir { width: 457.8396px; transform: translate(-3.13013px, 1152.54492px) rotate(1.69939deg); height: 568.85645px; }
+    .jul-mobil .ideer-titel { width: 325.58627px; transform: translate(33.86401px, 1185.29004px) rotate(2deg); font-size: 21px; line-height: 33px; }
+    .jul-mobil .ideer-tekst { width: 328.59518px; transform: translate(28.24658px, 1217.31055px) rotate(2deg); font-size: 16px; line-height: 21px; }
+    .jul-mobil .ideer-naal img { transform: translate(-25.72146px, -0.08162px) scale(0.04699112, 0.04699112); }
+    .jul-mobil .ideer-naal { width: 41.0554px; transform: translate(202.72827px, 1128px) rotate(8.02747deg); height: 66.2822px; }
+    .jul-mobil .rolle-tern img { transform: translate(-24.91353px, -95.69305px) scale(0.22500044, 0.22499881); }
+    .jul-mobil .rolle-tern { width: 395.20273px; transform: translate(390.20276px, 703px) matrix(-1, 0, 0, 1, 0, 0); height: 120.54839px; }
+    .jul-mobil .rolle-papir img { transform: translate(-222.32623px, -63.04587px) scale(0.41043816, 0.41083001); }
+    .jul-mobil .rolle-papir { width: 366px; transform: translate(12px, 735px); height: 405px; }
+    .jul-mobil .rolle-titel { width: 149.07153px; transform: translate(99.75671px, 768.29248px) rotate(-1.99998deg); font-size: 19px; line-height: 30px; }
+    .jul-mobil .rolle-tekst { width: 317.46368px; transform: translate(40.79822px, 797.25195px) rotate(-1.99998deg); font-size: 16px; line-height: 21px; }
+    .jul-mobil .rolle-naal img { transform: translate(-23.58314px, -0.07075px) scale(0.04073451, 0.04073423); }
+    .jul-mobil .rolle-naal { width: 34.30274px; transform: translate(82.02942px, 732.479px) matrix(-0.98713708, 0.15987638, 0.15987888, 0.9871366, 0, 0); height: 57.4567px; }
+    .jul-mobil .stjerne img { transform: translate(-30.12782px, -8.77073px) scale(0.0771485, 0.07709169); }
+    .jul-mobil .stjerne { width: 94.04136px; transform: translate(305px, 1113.94336px) matrix(0.9904834, -0.13763253, 0.13708872, 0.99055874, 0, 0); height: 88.96027px; }
+    .jul-mobil .smaragd { width: 78.71593px; transform: translate(317.24231px, 1663px) rotate(12.97928deg); height: 55.65215px; }
+    .jul-mobil .laering-papir img { transform: translate(-245.40576px, -65.2302px) scale(0.4522767, 0.45229734); }
+    .jul-mobil .laering-papir { width: 415.77005px; transform: translate(-2.58704px, 3781px) rotate(1.69938deg); height: 503.05435px; }
+    .jul-mobil .laering-titel { width: 313.74405px; transform: translate(29.77148px, 3823.93066px) rotate(2.99997deg); font-size: 21px; line-height: 33px; }
+    .jul-mobil .laering-tekst { width: 351.83044px; transform: translate(28.43872px, 3859.81152px) rotate(2.99997deg); font-size: 16px; line-height: 21px; }
+    .jul-mobil .laering-naal { width: 58.90887px; transform: translate(172.59827px, 3782.28223px); height: 41.64816px; }
+    .jul-mobil .rubin img { transform: translate(-28.19288px, -11.69416px) scale(0.05958949, 0.0595889); }
+    .jul-mobil .rubin { width: 61.51173px; transform: translate(312.29248px, 4093.68359px); height: 65.99631px; }
+    .jul-mobil .digital-baggrund img { transform: translate(-423.0897px, -208.37706px) scale(0.43436119, 0.43366331); }
+    .jul-mobil .digital-baggrund { width: 386.23285px; transform: translate(82.24854px, 1699px) rotate(8.39712deg); height: 196.44577px; }
+    .jul-mobil .web-papir img { transform: translate(-131.30165px, -87.26141px) scale(0.63189125, 0.63152411); }
+    .jul-mobil .web-papir { width: 1007px; transform: translate(486px, 1713px) rotate(90deg); height: 701px; }
+    .jul-mobil .markedsfoering-papir img { transform: translate(-76.2842px, -50.68597px) scale(0.36711894, 0.36682206); }
+    .jul-mobil .markedsfoering-papir { width: 413.07217px; transform: translate(413.80225px, 2649.33789px) rotate(94.27295deg); height: 407.17728px; }
+    .jul-mobil .papir-inspiration img { transform: translate(-14.57292px, -54.63108px) scale(0.11366874, 0.11369531); }
+    .jul-mobil .papir-inspiration { width: 197.22011px; transform: translate(7px, 2581.67871px) rotate(-2.52221deg); height: 51.503px; }
+    .jul-mobil .papir-udendoers img { transform: translate(-14.09063px, -52.82586px) scale(0.10990687, 0.10993839); }
+    .jul-mobil .papir-udendoers { width: 190.69312px; transform: translate(390.40601px, 2571.18359px) matrix(-0.99845892, 0.05549694, -0.05562854, -0.99845153, 0, 0); height: 49.80115px; }
+    .jul-mobil .papir-om img { transform: translate(-12.50022px, -46.86559px) scale(0.09750169, 0.09753419); }
+    .jul-mobil .papir-om { width: 169.16959px; transform: translate(214px, 2580.21484px) rotate(-3.80105deg); height: 44.18216px; }
+    .jul-mobil .papir-indendoers img { transform: translate(-14.07536px, -52.76635px) scale(0.10978782, 0.10981453); }
+    .jul-mobil .papir-indendoers { width: 190.48656px; transform: translate(191.90601px, 2580.39551px) matrix(-0.99970752, -0.0241845, 0.02407145, -0.9997102, 0, 0); height: 49.74504px; }
+    .jul-mobil .digital-titel { width: 397.30417px; transform: translate(8.40552px, 1794.5498px) matrix(0.99999994, 0, -0.01116132, 0.99993771, 0, 0); font-size: 21px; line-height: 33px; }
+    .jul-mobil .webdesign { width: 363.80075px; transform: translate(18.59668px, 1830px) matrix(1, 0, -0.01116127, 0.99993771, 0, 0); font-size: 16px; line-height: 21px; }
+    .jul-mobil .digital-naal img { transform: translate(-32.55246px, -0.09766px) scale(0.05622697, 0.05622715); }
+    .jul-mobil .digital-naal { width: 47.34903px; transform: translate(231.0752px, 1713px) matrix(-1, 0, 0, 1, 0, 0); height: 79.30988px; }
+    .jul-mobil .markedsfoering { width: 316.45532px; transform: translate(44.09766px, 2675px) rotate(1.86657deg); font-size: 16px; line-height: 21px; }
+    .jul-mobil .tape-markedsfoering img { transform: translate(-9.41596px, -24.70143px) scale(0.07398252, 0.07389603); }
+    .jul-mobil .tape-markedsfoering { width: 129.13313px; transform: translate(180.6875px, 2613px) matrix(0.97426456, 0.22540754, -0.22483632, 0.97439659, 0, 0); height: 56.4297px; }
+    .jul-mobil .udendoers-tekst { width: 178.02156px; transform: translate(208.24561px, 2547px) matrix(1, 0, -0.01116127, 0.99993771, 0, 0); font-size: 16px; line-height: 21px; font-weight: 700; }
+    .jul-mobil .design-papir img { transform: translate(-253.35463px, -67.34371px) scale(0.46692628, 0.46695214); }
+    .jul-mobil .design-papir { width: 429.23715px; transform: translate(-13.87866px, 3333.66211px) rotate(1.69939deg); height: 444.84622px; }
+    .jul-mobil .design-titel { width: 346.04852px; transform: translate(34.30005px, 3367.51953px); font-size: 21px; line-height: 33px; }
+    .jul-mobil .design-tekst { width: 333.427px; transform: translate(26.95374px, 3436.83203px); font-size: 16px; line-height: 21px; }
+    .jul-mobil .design-naal { width: 86.78667px; transform: translate(152.38611px, 3309px); height: 61.35817px; }
+    .jul-mobil .stande img { transform: translate(-98.1539px, -22.15611px) scale(0.19331249, 0.1932868); }
+    .jul-mobil .stande { width: 188.93474px; transform: translate(59.6012px, 3069.58984px) matrix(0.99447048, 0.10501675, -0.10491074, 0.99448168, 0, 0); height: 229.91684px; }
+    .jul-mobil .tape-stande img { transform: translate(-9.48114px, -29.69796px) scale(0.07762681, 0.07762701); }
+    .jul-mobil .tape-stande { width: 136.88391px; transform: translate(90.54956px, 3058.61523px) rotate(4.7165deg); height: 38.51722px; }
+    .jul-mobil .kontakt-bund { width: 390px; transform: translate(0px, 0px); height: 237px; background: #9cb7e7; }
+    .jul-mobil .kontaktkant { width: 390px; transform: translate(0px, 0px); height: 18px; background: #f7c9d4; }
+    .jul-mobil .kontaktkort-mobil { width: 362px; transform: translate(13px, 36px); height: 165px; background: #fffef6; }
+    .jul-mobil .kontakttitel { width: 304px; transform: translate(41px, 69px); font-size: 21px; line-height: 27px; font-weight: 700; }
+    .jul-mobil .kontakttekst { width: 304px; transform: translate(41px, 116px); font-size: 15px; line-height: 20px; }
+    .jul-mobil .kontaktmail { width: 304px; transform: translate(41px, 156px); font-size: 15px; line-height: 20px; font-weight: 700; }
+}
+
+@media (width < 390px) {
+    .jul-mobil {
+        zoom: calc(100vw / 390px);
+    }
+}
+
+@media (900px <= width < 1280px) {
+    body.jul-i-groennegade {
+        width: 100%;
+    }
+
+    body.jul-i-groennegade > :is(.projekt, .kontakt) {
+        width: 1280px;
+        zoom: calc(100vw / 1280px);
+    }
+}

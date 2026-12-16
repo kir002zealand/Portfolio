@@ -1,0 +1,578 @@
+.voksen-mobil {
+    display: none;
+}
+
+@media (width < 900px) {
+    body.voksen-crap {
+        width: 100%;
+    }
+
+    body.voksen-crap > :is(.projekt, .kontakt) {
+        display: none;
+    }
+
+    .voksen-mobil {
+        display: block;
+        position: relative;
+        overflow: hidden;
+        width: 390px;
+        height: 3948px;
+        margin-inline: auto;
+        background: #fff9f2;
+        font-size: 16px;
+        line-height: 21px;
+    }
+
+    .voksen-mobil .mobillag {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .voksen-mobil .mobilbillede {
+        overflow: hidden;
+    }
+
+    .voksen-mobil .mobilbillede img {
+        position: absolute;
+        inset: 0 auto auto 0;
+        transform-origin: top left;
+    }
+
+    .voksen-mobil .mobilfyld {
+        object-fit: cover;
+    }
+
+    .voksen-mobil .mobilbillede:not(a) {
+        pointer-events: none;
+    }
+
+    .voksen-mobil .m-afsnitsafstand {
+        margin-top: 21px;
+    }
+
+    .voksen-mobil a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    .voksen-mobil a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+
+    /* De overlappende kopier fra Final er dekorative. Originalteksten kan stadig markeres. */
+    .voksen-mobil .m-dekorativ-kopi {
+        pointer-events: none;
+        user-select: none;
+    }
+
+    /* Placeringer målt fra mobilframens øverste venstre hjørne på Final. */
+    .voksen-mobil .m-kork {
+        width: 414px;
+        transform: translate(-11px, -11px);
+        height: 293px;
+    }
+
+    .voksen-mobil .m-zigzag-1 {
+        width: 552px;
+        transform: translate(0px, 3711px) rotate(-90deg);
+        opacity: 0.4;
+        height: 390px;
+    }
+
+    .voksen-mobil .m-zigzag-2 {
+        width: 546px;
+        transform: translate(0px, 2926px) rotate(-90deg);
+        opacity: 0.4;
+        height: 390px;
+    }
+
+    .voksen-mobil .m-zigzag-2 img {
+        transform: translate(-0.00797px, 0px) scale(0.27559782, 0.2758133);
+    }
+
+    .voksen-mobil .m-zigzag-3 {
+        width: 546px;
+        transform: translate(3px, 2061px) rotate(-90deg);
+        opacity: 0.4;
+        height: 390px;
+    }
+
+    .voksen-mobil .m-zigzag-3 img {
+        transform: translate(-0.00797px, 0px) scale(0.27559782, 0.2758133);
+    }
+
+    .voksen-mobil .m-zigzag-4 {
+        width: 546px;
+        transform: translate(0px, 1515px) rotate(-90deg);
+        opacity: 0.4;
+        height: 390px;
+    }
+
+    .voksen-mobil .m-zigzag-4 img {
+        transform: translate(-0.00797px, 0px) scale(0.27559782, 0.2758133);
+    }
+
+    .voksen-mobil .m-zigzag-5 {
+        width: 546px;
+        transform: translate(0px, 969px) rotate(-90deg);
+        opacity: 0.4;
+        height: 390px;
+    }
+
+    .voksen-mobil .m-zigzag-5 img {
+        transform: translate(-0.00797px, 0px) scale(0.27559782, 0.2758133);
+    }
+
+    .voksen-mobil .m-zigzag-6 {
+        width: 546px;
+        transform: translate(1px, 796px) rotate(-90deg);
+        opacity: 0.4;
+        height: 390px;
+    }
+
+    .voksen-mobil .m-zigzag-6 img {
+        transform: translate(-0.00797px, 0px) scale(0.27559782, 0.2758133);
+    }
+
+    .voksen-mobil .m-tern-hjoerne {
+        width: 299.871px;
+        transform: translate(-60px, -20px);
+        height: 131.88045px;
+    }
+
+    .voksen-mobil .m-tern-hjoerne img {
+        transform: translate(-22.1655px, -56.5202px) scale(0.17210101, 0.17210102);
+    }
+
+    .voksen-mobil .m-titel {
+        width: 355px;
+        transform: translate(20px, 171px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 38px;
+        font-size: 24px;
+    }
+
+    .voksen-mobil .m-navigation {
+        width: 343px;
+        transform: translate(47px, -11px);
+        height: 141.45425px;
+    }
+
+    .voksen-mobil .m-street-billet {
+        width: 126.89938px;
+        transform: translate(230.43654px, 14.35814px) rotate(90deg);
+        height: 57.34365px;
+    }
+
+    .voksen-mobil .m-street-billet img {
+        transform: translate(-15.93668px, -27.07921px) scale(0.07885541, 0.07885542);
+    }
+
+    .voksen-mobil .m-jul-billet {
+        width: 125.83747px;
+        transform: translate(176.27864px, 13.29456px) rotate(90deg);
+        height: 59.46749px;
+    }
+
+    .voksen-mobil .m-jul-billet img {
+        transform: translate(-14.87476px, -25.48607px) scale(0.07885542, 0.07885541);
+    }
+
+    .voksen-mobil .m-voksen-billet {
+        width: 124.77554px;
+        transform: translate(342.99994px, 14.35812px) rotate(90deg);
+        height: 57.87461px;
+    }
+
+    .voksen-mobil .m-voksen-billet img {
+        transform: translate(-15.93668px, -26.01703px) scale(0.07885541, 0.07885541);
+    }
+
+    .voksen-mobil .m-kulturnat-billet {
+        width: 125.83747px;
+        transform: translate(285.1254px, 13.29457px) rotate(90deg);
+        height: 54.68885px;
+    }
+
+    .voksen-mobil .m-kulturnat-billet img {
+        transform: translate(-14.99563px, -28.141px) scale(0.07897629, 0.07885541);
+    }
+
+    .voksen-mobil .m-naal-jul {
+        width: 18.7751px;
+        transform: translate(154.50935px, 15.42168px);
+        height: 13.27399px;
+    }
+
+    .voksen-mobil .m-naal-voksen {
+        width: 18.7751px;
+        transform: translate(322.82364px, 15.42168px);
+        height: 13.27399px;
+    }
+
+    .voksen-mobil .m-naal-kulturnat {
+        width: 18.7751px;
+        transform: translate(266.01086px, 15.42168px);
+        height: 13.27399px;
+    }
+
+    .voksen-mobil .m-naal-street {
+        width: 18.7751px;
+        transform: translate(211.85297px, 15.42168px);
+        height: 13.27399px;
+    }
+
+    .voksen-mobil .m-kia {
+        width: 75.92725px;
+        transform: translate(43.5387px, -0.00001px);
+        height: 139.11504px;
+    }
+
+    .voksen-mobil .m-kia img {
+        transform: translate(-66.49837px, -0.1052px) scale(0.1071914, 0.10718199);
+    }
+
+    .voksen-mobil .m-naal-kia {
+        width: 21.77911px;
+        transform: translate(73.80348px, 11.16745px);
+        height: 15.39783px;
+    }
+
+    .voksen-mobil .m-returbillet {
+        width: 94.69846px;
+        transform: translate(50.44118px, 15.42171px) rotate(90deg);
+        height: 50.44118px;
+    }
+
+    .voksen-mobil .m-returbillet img {
+        transform: translate(-6.91141px, -13.11659px) scale(0.05413939, 0.05413939);
+    }
+
+    .voksen-mobil .m-naal-retur {
+        width: 18.7751px;
+        transform: translate(16.45975px, 12.23101px);
+        height: 13.27399px;
+    }
+
+    .voksen-mobil .m-hus-baggrund {
+        width: 324.05887px;
+        transform: translate(68px, 2534.31409px) rotate(-6.43421deg);
+        height: 155.3147px;
+    }
+
+    .voksen-mobil .m-hus-baggrund img {
+        transform: translate(0px, -36.89746px) scale(0.16202943, 0.16202943);
+    }
+
+    .voksen-mobil .m-hus-papir {
+        width: 484.59644px;
+        transform: translate(-39px, 2044.10974px) rotate(-1.55024deg);
+        height: 609.6319px;
+    }
+
+    .voksen-mobil .m-hus-papir img {
+        transform: translate(-286.03011px, -76.05046px) scale(0.52714638, 0.52732354);
+    }
+
+    .voksen-mobil .m-hus-titel {
+        width: 335px;
+        transform: translate(30px, 2090.99933px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .voksen-mobil .m-hus-tekst {
+        width: 335px;
+        transform: translate(30px, 2135.99933px);
+    }
+
+    .voksen-mobil .m-hus-naal {
+        width: 48px;
+        transform: translate(174px, 2022px);
+        height: 57px;
+    }
+
+    .voksen-mobil .m-hus-naal img {
+        transform: translate(-15.7423px, 0px) scale(0.04051649, 0.04031117);
+    }
+
+    .voksen-mobil .m-bidrag-papir {
+        width: 532px;
+        transform: translate(410px, 947px) rotate(90deg);
+        height: 442px;
+    }
+
+    .voksen-mobil .m-bidrag-papir img {
+        transform: translate(-82.83101px, -55.02075px) scale(0.39862556, 0.39819352);
+    }
+
+    .voksen-mobil .m-bidrag-titel {
+        width: 335px;
+        transform: translate(30px, 1007px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .voksen-mobil .m-bidrag-tekst {
+        width: 335px;
+        transform: translate(30px, 1052px);
+    }
+
+    .voksen-mobil .m-bidrag-naal {
+        width: 31.91292px;
+        transform: translate(137.80037px, 954.42439px);
+        height: 38.08962px;
+    }
+
+    .voksen-mobil .m-bidrag-naal img {
+        transform: translate(-10.46631px, 0px) scale(0.02693749, 0.0269375);
+    }
+
+    .voksen-mobil .m-hjerte {
+        width: 81px;
+        transform: translate(264px, 1436px);
+        height: 85px;
+    }
+
+    .voksen-mobil .m-hjerte img {
+        transform: translate(-21px, -0.19908px) scale(0.06075, 0.06039474);
+    }
+
+    .voksen-mobil .m-tern-bund {
+        width: 329.77478px;
+        transform: translate(394.77478px, 3720.03174px) rotate(180deg);
+        height: 145.03185px;
+    }
+
+    .voksen-mobil .m-tern-bund img {
+        transform: translate(-24.37589px, -62.15651px) scale(0.18926329, 0.1892633);
+    }
+
+    .voksen-mobil .m-computer {
+        width: 169.55145px;
+        transform: translate(233px, 197px);
+        height: 155.19789px;
+    }
+
+    .voksen-mobil .m-computer img {
+        transform: translate(-45.30343px, -14.97413px) scale(0.13030343, 0.13030344);
+    }
+
+    .voksen-mobil .m-intro-baggrund {
+        width: 313px;
+        transform: translate(-21px, 761px);
+        height: 221px;
+    }
+
+    .voksen-mobil .m-intro-papir {
+        width: 448px;
+        transform: translate(-21px, 352px);
+        height: 562px;
+    }
+
+    .voksen-mobil .m-intro-papir img {
+        transform: translate(-264.42929px, -70.30416px) scale(0.48733659, 0.4874795);
+    }
+
+    .voksen-mobil .m-intro-titel {
+        width: 335px;
+        transform: translate(35px, 412px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .voksen-mobil .m-intro-tekst {
+        width: 335px;
+        transform: translate(35px, 457px);
+    }
+
+    .voksen-mobil .m-intro-naal {
+        width: 43px;
+        transform: translate(160px, 348px);
+        height: 52px;
+    }
+
+    .voksen-mobil .m-intro-naal img {
+        transform: translate(-14.10248px, 0px) scale(0.03629602, 0.03677511);
+    }
+
+    .voksen-mobil .m-udrab {
+        width: 119.74266px;
+        transform: translate(0px, 312px);
+        height: 99.53917px;
+    }
+
+    .voksen-mobil .m-udrab img {
+        transform: translate(-21.18903px, -0.04977px) scale(0.07046585, 0.07046585);
+    }
+
+    .voksen-mobil .m-laering-papir {
+        width: 497.18463px;
+        transform: translate(-34.58465px, 2675px) rotate(2.13832deg);
+        height: 600.75244px;
+    }
+
+    .voksen-mobil .m-laering-papir img {
+        transform: translate(-293.46022px, -78.02598px) scale(0.54083988, 0.54102157);
+    }
+
+    .voksen-mobil .m-laering-titel {
+        width: 335px;
+        transform: translate(29px, 2726px);
+        font-family: "Oi", serif;
+        font-weight: 400;
+        line-height: 33px;
+        font-size: 21px;
+    }
+
+    .voksen-mobil .m-laering-tekst {
+        width: 335px;
+        transform: translate(29px, 2771px);
+    }
+
+    .voksen-mobil .m-laering-naal {
+        width: 47.45806px;
+        transform: translate(178.95376px, 2666px);
+        height: 56.64349px;
+    }
+
+    .voksen-mobil .m-laering-naal img {
+        transform: translate(-15.56456px, 0px) scale(0.04005904, 0.04005905);
+    }
+
+    .voksen-mobil .m-diamant {
+        width: 76.36678px;
+        transform: translate(306px, 3262.74261px) rotate(-40.64455deg);
+        height: 53.99131px;
+    }
+
+    .voksen-mobil .m-aabning-telefon {
+        width: 250.6228px;
+        transform: translate(30.97218px, 1500px);
+        height: 464.11627px;
+    }
+
+    .voksen-mobil .m-aabning-telefon img {
+        transform: translate(-250.6228px, -46.85254px) scale(0.39449884, 0.39449882);
+    }
+
+    .voksen-mobil .m-aabning-papir {
+        width: 226.75395px;
+        transform: translate(42.91035px, 1950.80096px) rotate(-0.2394deg);
+        height: 59.20177px;
+    }
+
+    .voksen-mobil .m-aabning-papir img {
+        transform: translate(-16.75522px, -62.79744px) scale(0.1306907, 0.1306907);
+    }
+
+    .voksen-mobil .m-aabning-tekst {
+        width: 412px;
+        transform: translate(-45px, 1964px);
+        line-height: 27px;
+        font-size: 21px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .voksen-mobil .m-guide-papir {
+        width: 374.93686px;
+        transform: translate(8.03488px, 3330px) rotate(0.02042deg);
+        height: 97.88992px;
+    }
+
+    .voksen-mobil .m-guide-papir img {
+        transform: translate(-27.7047px, -103.83534px) scale(0.21609662, 0.21609661);
+    }
+
+    .voksen-mobil .m-guide-telefon {
+        width: 210px;
+        transform: translate(0px, 3304px);
+        height: 388.88889px;
+    }
+
+    .voksen-mobil .m-guide-telefon img {
+        transform: translate(-210px, -39.25833px) scale(0.33055554, 0.33055555);
+    }
+
+    .voksen-mobil .m-guide-tekst {
+        width: 167px;
+        transform: translate(210px, 3346px);
+        line-height: 27px;
+        font-size: 21px;
+        font-weight: 700;
+    }
+
+    .voksen-mobil .m-kontakt {
+        width: 390px;
+        transform: translate(0px, 3711px);
+        height: 237px;
+        background: #9cb7e7;
+        overflow: hidden;
+    }
+
+    .voksen-mobil .m-kontaktkant {
+        width: 390px;
+        transform: translate(0px, 0px);
+        height: 18px;
+        background: #f7c9d4;
+    }
+
+    .voksen-mobil .m-kontaktkort {
+        width: 362px;
+        transform: translate(13px, 36px);
+        height: 165px;
+        background: #fffef6;
+        overflow: hidden;
+        box-shadow: inset 0 0 0 1px #e0cfc4a6;
+    }
+
+    .voksen-mobil .m-kontakttitel {
+        width: 304px;
+        transform: translate(28px, 33px);
+        line-height: 27px;
+        font-size: 21px;
+        font-weight: 700;
+    }
+
+    .voksen-mobil .m-kontakttekst {
+        width: 304px;
+        transform: translate(28px, 80px);
+        line-height: 20px;
+        font-size: 15px;
+    }
+
+    .voksen-mobil .m-kontaktmail {
+        width: 304px;
+        transform: translate(28px, 120px);
+        line-height: 20px;
+        font-size: 15px;
+        font-weight: 700;
+    }
+}
+
+@media (width < 390px) {
+    .voksen-mobil {
+        zoom: calc(100vw / 390px);
+    }
+}
+
+@media (900px <= width < 1280px) {
+    body.voksen-crap {
+        width: 100%;
+    }
+
+    body.voksen-crap > :is(.projekt, .kontakt) {
+        width: 1280px;
+        zoom: calc(100vw / 1280px);
+    }
+}
