@@ -39,7 +39,6 @@ main.projekt {
 .projekt .anmeldelser {
     font-family: Inter, sans-serif;
     font-variation-settings: "opsz" 14;
-    color: #8c3d59;
 }
 
 .anmeldelser .anmeldelser-titel {
@@ -58,10 +57,6 @@ main.projekt {
     color: #5777a9;
 }
 
-.om-mig h1.tekstkontrast {
-    color: #501b32;
-}
-
 .anmeldelse .citat {
     font-size: 21px;
     line-height: 25px;
@@ -71,12 +66,6 @@ main.projekt {
 .anmeldelse .afsender {
     font-size: 16px;
     line-height: 19px;
-}
-
-.anmeldelse-ven .afsender,
-.anmeldelse-mor .citat,
-.anmeldelse-chef .citat {
-    color: #9a3f5c;
 }
 
 .projekt .postkort-titel {

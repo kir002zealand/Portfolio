@@ -38,11 +38,6 @@ h1, h2, p, blockquote {
     font-weight: 700;
 }
 
-/* Mørkere nuance af tekstfarven til de mest mættede papirbaggrunde. */
-.tekstkontrast {
-    color: #752b45;
-}
-
 .spring-link {
     position: fixed;
     inset: 12px auto auto 12px;
