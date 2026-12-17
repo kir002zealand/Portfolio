@@ -127,22 +127,70 @@ nav[aria-label="Portfolio"] > a[data-billet]:focus-visible {
     .billet-papir.gynger {
         animation: billetgynge var(--billet-varighed) ease-in-out;
     }
+
+    .billet-papir.gynger-automatisk {
+        --billet-vip: 11deg;
+        animation: billetvip 1550ms ease-in-out;
+    }
+
+    @media (width < 360px) {
+        .billet-papir.gynger-automatisk {
+            --billet-vip: 8deg;
+        }
+    }
 }
 
 @keyframes billetgynge {
-    0%, 100% { rotate: 0deg; }
+    0% { rotate: var(--billet-startvinkel, 0deg); }
+    100% { rotate: 0deg; }
     16% { rotate: var(--billet-udsving); }
     40% { rotate: calc(var(--billet-udsving) * -0.55); }
     63% { rotate: calc(var(--billet-udsving) * 0.26); }
     83% { rotate: calc(var(--billet-udsving) * -0.09); }
 }
 
+@keyframes billetvip {
+    0%, 100% { rotate: 0deg; }
+    14% { rotate: var(--billet-vip); }
+    33% { rotate: calc(var(--billet-vip) * -0.94); }
+    51% { rotate: calc(var(--billet-vip) * 0.62); }
+    67% { rotate: calc(var(--billet-vip) * -0.38); }
+    81% { rotate: calc(var(--billet-vip) * 0.19); }
+    93% { rotate: calc(var(--billet-vip) * -0.07); }
+}
+
 /* Portrættets link bevarer sit klikområde og den oprindelige placering. */
+@property --nav-kort-udtraek {
+    syntax: "<length>";
+    inherits: true;
+    initial-value: 0px;
+}
+
 nav[aria-label="Portfolio"] > a.nav-portraet {
     overflow: visible;
     --portraet-skala: 1.04;
     --portraet-varighed: 350ms;
     --portraet-skygge: 0 5px 6px rgb(60 36 23 / 18%);
+    --nav-kort-traeklaengde: 52px;
+}
+
+/* Snoren starter under den faste grønne nål og følger kortets udtræk. */
+.nav-portraet::before {
+    content: "";
+    position: absolute;
+    top: 17%;
+    left: 54%;
+    width: 1.5px;
+    height: max(0px, var(--nav-kort-udtraek));
+    background: #50352b;
+    opacity: .8;
+    pointer-events: none;
+}
+
+@media (width < 900px) {
+    nav[aria-label="Portfolio"] > a.nav-portraet {
+        --nav-kort-traeklaengde: 20px;
+    }
 }
 
 .nav-portraet-billede {
@@ -150,6 +198,7 @@ nav[aria-label="Portfolio"] > a.nav-portraet {
     inset: 0;
     overflow: hidden;
     pointer-events: none;
+    translate: 0 var(--nav-kort-udtraek);
     /* Løftet tager udgangspunkt ved den separate grønne tegnestift. */
     transform-origin: 53% 16%;
 }
@@ -162,16 +211,19 @@ nav[aria-label="Portfolio"] > a.nav-portraet:focus-visible {
 @media (prefers-reduced-motion: no-preference) {
     .nav-portraet-billede {
         transition: scale var(--portraet-varighed) ease-out,
+                    transform var(--portraet-varighed) ease-out,
                     filter var(--portraet-varighed) ease-out;
     }
 
     .nav-portraet:focus-visible > .nav-portraet-billede {
+        transform: translateY(-2px);
         scale: var(--portraet-skala);
         filter: drop-shadow(var(--portraet-skygge));
     }
 
     @media (hover: hover) and (pointer: fine) {
         .nav-portraet:hover > .nav-portraet-billede {
+            transform: translateY(-2px);
             scale: var(--portraet-skala);
             filter: drop-shadow(var(--portraet-skygge));
         }
