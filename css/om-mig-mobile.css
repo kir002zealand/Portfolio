@@ -301,7 +301,7 @@
         line-height: 29px;
         font-size: 24px;
         font-weight: 700;
-        color: #9cb7e7;
+        color: #5777a9;
     }
 
     .om-mig-mobil .m-citat-chef {
@@ -337,7 +337,7 @@
 
     .om-mig-mobil .m-afsender-pink {
         width: 305px;
-        transform: translate(20px, 125px);
+        transform: translate(20px, 155px);
         font-family: Inter, sans-serif;
         line-height: 19px;
     }
@@ -361,6 +361,10 @@
         font-family: Inter, sans-serif;
         line-height: 19px;
         color: #8c3d59;
+    }
+
+    .om-mig-mobil .m-anmeldelse-mor .m-afsender {
+        transform: translate(20px, 216px);
     }
 
     .om-mig-mobil .m-anmeldelse-kollega {

@@ -53,6 +53,7 @@
     .jul-mobil .mobil-opgaver ul {
         margin: 0;
         padding-left: 24px;
+        white-space: normal;
     }
 
     .jul-mobil .mobil-julekontakt {

@@ -55,7 +55,11 @@ main.projekt {
     font-size: 27px;
     line-height: 33px;
     font-weight: 700;
-    color: #9cb7e7;
+    color: #5777a9;
+}
+
+.om-mig h1.tekstkontrast {
+    color: #501b32;
 }
 
 .anmeldelse .citat {
@@ -81,6 +85,10 @@ main.projekt {
 }
 
 .projekt .postkort-spoergsmaal {
+    position: absolute;
+    margin: 0;
+    font-family: "Oi", serif;
+    font-weight: 400;
     font-size: 22px;
     line-height: 35px;
 }
@@ -218,6 +226,18 @@ main.projekt {
     left: 22px;
     top: 113px;
     width: 435px;
+}
+
+.anmeldelse-ven .afsender {
+    top: 133px;
+}
+
+.anmeldelse-mor .citat {
+    top: 47px;
+}
+
+.anmeldelse-mor .afsender {
+    top: 153px;
 }
 
 .anmeldelse-mor {

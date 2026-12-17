@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://xn--kiapzealnd-45a.dk/sitemap.xml

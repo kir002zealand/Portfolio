@@ -28,8 +28,54 @@ body {
     font-synthesis: none;
 }
 
-h1, h2, p {
+h1, h2, p, blockquote {
     margin: 0;
+}
+
+.underoverskrift {
+    margin: 0;
+    font: inherit;
+    font-weight: 700;
+}
+
+/* Mørkere nuance af tekstfarven til de mest mættede papirbaggrunde. */
+.tekstkontrast {
+    color: #752b45;
+}
+
+.spring-link {
+    position: fixed;
+    inset: 12px auto auto 12px;
+    z-index: 1000;
+    padding: 10px 16px;
+    background: #fff9f2;
+    color: #632740;
+    transform: translateY(calc(-100% - 16px));
+}
+
+.spring-link:focus {
+    transform: none;
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.spring-link-mobil {
+    display: none;
+}
+
+@media (width < 900px) {
+    .spring-link-desktop { display: none; }
+    .spring-link-mobil { display: block; }
+}
+
+.kontaktlink {
+    color: inherit;
+    text-decoration: inherit;
+}
+
+.kontaktlink:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
 }
 
 img {

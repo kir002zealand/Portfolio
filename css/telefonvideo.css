@@ -69,6 +69,7 @@
 .telefon-video-fejl a:focus-visible {
     outline: 2px solid #fff;
     outline-offset: -5px;
+    box-shadow: inset 0 0 0 5px #632740;
 }
 
 .telefon-video-play {
@@ -107,7 +108,23 @@
     filter: drop-shadow(0 1px 3px #0009);
 }
 
+.telefon-video .telefon-video-undertekster {
+    left: 8px;
+    bottom: 8px;
+    min-width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    background: #222e;
+    font: 700 14px "DM Sans", sans-serif;
+}
+
+.telefon-video-undertekster[aria-pressed="true"] {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 .telefon-video-fullscreen[hidden],
+.telefon-video-undertekster[hidden],
 .telefon-video-fejl[hidden],
 .telefon-video-cover[hidden],
 .telefon-video-afspiller[hidden] {
@@ -139,6 +156,38 @@
 
 .telefon-video-fejl a {
     color: inherit;
+}
+
+.telefon-video .telefon-video-fejl a:focus-visible {
+    outline: 2px solid #632740;
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+.telefon-video-fallback {
+    position: absolute;
+    pointer-events: auto;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    display: grid;
+    min-height: 36px;
+    place-items: center;
+    padding: 6px 8px;
+    border-radius: 4px;
+    background: #fff9f2;
+    color: #632740;
+    font: 600 12px/1.35 "DM Sans", sans-serif;
+    text-align: center;
+}
+
+[data-orientering="liggende"] .telefon-video-fallback {
+    rotate: 90deg;
+}
+
+.telefon-video-fallback:focus-visible {
+    outline: 2px solid #632740;
+    outline-offset: 2px;
 }
 
 [data-vimeo] .telefon-video:fullscreen {

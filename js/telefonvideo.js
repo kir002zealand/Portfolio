@@ -78,6 +78,7 @@
             visning.cover.hidden = true;
             visning.afspiller.hidden = false;
             visning.fullscreen.hidden = false;
+            visning.undertekster.hidden = !visning.tekstspor;
         }
     }
 
@@ -106,6 +107,9 @@
         visning.afspiller.hidden = true;
         visning.cover.hidden = false;
         visning.fullscreen.hidden = true;
+        visning.undertekster.hidden = true;
+        visning.undertekster.setAttribute("aria-pressed", "false");
+        visning.tekstspor = undefined;
         visning.video.removeAttribute("data-vist");
         if (visning.medie.seneste === visning) visning.medie.seneste = undefined;
     }
@@ -158,7 +162,16 @@
                 pauseVedSkift(visning);
             }
         });
+        player.on("texttrackchange", ({ language }) => {
+            visning.undertekster.setAttribute("aria-pressed", String(Boolean(language)));
+        });
         await medTidsfrist(player.ready());
+        player.getTextTracks().then((spor) => {
+            if (visning.player !== player) return;
+            const tekstspor = spor.filter(({ kind }) => kind === "captions" || kind === "subtitles");
+            visning.tekstspor = tekstspor.find(({ language }) => /^da(?:-|$)/i.test(language)) ?? tekstspor[0];
+            if (visning.tekstspor && visning.video.hasAttribute("data-vist")) visning.undertekster.hidden = false;
+        }).catch(() => {});
         return player;
     }
 
@@ -296,6 +309,10 @@
         const vimeoLink = document.createElement("a");
         const play = knap("telefon-video-play", `Afspil – ${titel}`);
         const fullscreen = knap("telefon-video-fullscreen", `Fuld skærm – ${titel}`);
+        const undertekster = knap("telefon-video-undertekster", `Undertekster – ${titel}`);
+        undertekster.textContent = "CC";
+        undertekster.setAttribute("aria-pressed", "false");
+        undertekster.hidden = true;
 
         skaerm.className = "telefon-skaerm";
         video.className = "telefon-video";
@@ -313,11 +330,11 @@
         fullscreen.hidden = true;
         fejl.hidden = true;
         fejl.append(fejltekst, vimeoLink);
-        video.append(afspiller, cover, play, fullscreen, fejl);
+        video.append(afspiller, cover, play, undertekster, fullscreen, fejl);
         skaerm.append(video);
         telefon.append(skaerm);
 
-        const visning = { skaerm, video, cover, afspiller, play, fullscreen, fejl, fejltekst, medie, titel };
+        const visning = { skaerm, video, cover, afspiller, play, undertekster, fullscreen, fejl, fejltekst, medie, titel };
         visninger.push(visning);
         naerViewport.observe(skaerm);
         medie.thumbnail.then((adresse) => {
@@ -331,6 +348,18 @@
             oensket = oensket === visning ? undefined : visning;
             if (oensket) visVentetid(oensket, true);
             opdaterAfspilning();
+        });
+        undertekster.addEventListener("click", async () => {
+            const { player, tekstspor } = visning;
+            if (!player || !tekstspor) return;
+            const aktivtSpor = undertekster.getAttribute("aria-pressed") === "true";
+            try {
+                if (aktivtSpor) await player.disableTextTrack();
+                else await player.enableTextTrack(tekstspor.language, tekstspor.kind);
+                undertekster.setAttribute("aria-pressed", String(!aktivtSpor));
+            } catch {
+                visFejl(visning, "Underteksterne kunne ikke vises her.");
+            }
         });
         fullscreen.addEventListener("click", () => skiftFuldskaerm(visning));
     }

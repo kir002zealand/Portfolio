@@ -16,7 +16,7 @@ for (const polaroid of document.querySelectorAll(".polaroid-link")) {
         const anmodning = { polaroid };
         aabning = anmodning;
         stortFoto.src = polaroid.href;
-        stortFoto.alt = polaroid.getAttribute("aria-label").replace("Forstør ", "");
+        stortFoto.alt = polaroid.querySelector("img").alt;
 
         try {
             await stortFoto.decode();
