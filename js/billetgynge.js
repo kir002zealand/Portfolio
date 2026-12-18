@@ -21,7 +21,8 @@
     const billetter = [...document.querySelectorAll('nav[aria-label="Portfolio"] > a[data-billet]')];
     const idKort = [...document.querySelectorAll('nav[aria-label="Portfolio"] > a.nav-portraet')];
     const billettyper = [...new Set(billetter.map((billet) => billet.dataset.billet))];
-    const foersteForsinkelse = 5000;
+    const foersteForsinkelse = 1000;
+    const forsinkelseVedGenoptagelse = 5000;
     const interval = 10000;
     const kortInterval = 15000;
     const proevIgenEfter = 150;
@@ -183,6 +184,7 @@
         const { signal } = livscyklus;
         const synlige = new Set();
         let timer;
+        let foersteVipPlanlagt = false;
         let automatisk;
         let tilbageTilRo;
 
@@ -193,7 +195,8 @@
         }
 
         function kanPlanlaegge() {
-            return !signal.aborted && synlige.size > 0 && !document.hidden && bevaegelse.matches;
+            return !signal.aborted && document.readyState === "complete" &&
+                synlige.size > 0 && !document.hidden && bevaegelse.matches;
         }
 
         function planlaeg(forsinkelse, tidspunkt = performance.now() + forsinkelse) {
@@ -254,7 +257,10 @@
                 return;
             }
             if (automatisk && !synlige.has(automatisk.billet)) stopVip();
-            planlaeg(foersteForsinkelse);
+            if (timer === undefined) {
+                planlaeg(foersteVipPlanlagt ? forsinkelseVedGenoptagelse : foersteForsinkelse);
+                foersteVipPlanlagt = true;
+            }
         }
 
         function startBrugervip(billet) {
@@ -320,6 +326,9 @@
             }, { threshold: 0.6 });
             for (const billet of billetter) observer.observe(billet);
 
+            if (document.readyState !== "complete") {
+                window.addEventListener("load", synkroniser, { once: true, signal });
+            }
             document.addEventListener("visibilitychange", synkroniser, { signal });
             bevaegelse.addEventListener("change", synkroniser, { signal });
             stopIdKort = startIdKort(signal);
